@@ -1,0 +1,1228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="4096">
+<style>@font-face{font-family:'Rubik Mono One';font-weight:normal;font-style:normal;src:url("data:application/font-woff;charset=utf-8;base64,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")format("woff");}</style>
+<style>text{font-family:'Rubik Mono One';font-weight:normal;font-style:normal;}</style>
+<text transform="translate(1149,2651)" font-size="350" style="fill:#8840c1">это</text>
+<text transform="translate(1377,1233)" font-size="325" style="fill:#c434d1">Ок</text>
+<text transform="translate(1844,3031)" font-size="305" style="fill:#8840c1">щас</text>
+<text transform="translate(1471,2020)" font-size="298" style="fill:#c434d1">будем</text>
+<text transform="translate(1594,1551)" font-size="276" style="fill:#ff0303">бля</text>
+<text transform="translate(1966,1210)" font-size="276" style="fill:#8840c1">ещё</text>
+<text transform="translate(2009,2285)" font-size="268" style="fill:#8840c1">будет</text>
+<text transform="translate(2072,2789)" font-size="260" style="fill:#c434d1">Всем</text>
+<text transform="translate(2680,1573)" font-size="251" style="fill:#ff0303">хз</text>
+<text transform="translate(902,2245)" font-size="251" style="fill:#ff0303">маш</text>
+<text transform="translate(927,1923)" font-size="251" style="fill:#ff0303">чо</text>
+<text transform="translate(2353,1766)" font-size="242" style="fill:#8840c1">буду</text>
+<text transform="translate(2156,2533)" font-size="242" style="fill:#c434d1">Капец</text>
+<text transform="translate(1341,1763)" font-size="242" style="fill:#ef1564">Пипец</text>
+<text transform="translate(1062,2815)" font-size="231" style="fill:#ef1564">Ужас</text>
+<text transform="translate(1198,2400)" font-size="221" style="fill:#c434d1">Кира</text>
+<text transform="translate(2736,2081)" font-size="211" style="fill:#8840c1">Это</text>
+<text transform="translate(1712,3220)" font-size="211" style="fill:#c434d1">кира</text>
+<text transform="translate(1016,1557)" font-size="200" style="fill:#ff0303">ем</text>
+<text transform="translate(1668,981)" font-size="177" style="fill:#e026ac">Тогда</text>
+<text transform="translate(1288,2978)" font-size="148" style="fill:#c434d1">майн</text>
+<text transform="translate(1064,2640) rotate(-90)" font-size="148" style="fill:#8840c1">кто</text>
+<text transform="translate(1229,1337)" font-size="145" style="fill:#8840c1">сегодня</text>
+<text transform="translate(2298,1533)" font-size="145" style="fill:#e026ac">Ещё</text>
+<text transform="translate(2497,1383)" font-size="144" style="fill:#ef1564">Окей</text>
+<text transform="translate(834,2042)" font-size="144" style="fill:#ef1564">Жесть</text>
+<text transform="translate(2434,2604)" font-size="100" style="fill:#ef1564">Нормасик</text>
+<text transform="translate(2861,1895)" font-size="92" style="fill:#ff0303">тебе</text>
+<text transform="translate(1564,3056)" font-size="92" style="fill:#ff0303">ок</text>
+<text transform="translate(1138,2600) rotate(-90)" font-size="92" style="fill:#8840c1">ваще</text>
+<text transform="translate(1616,2203)" font-size="92" style="fill:#ff0303">какой</text>
+<text transform="translate(3242,2298) rotate(-90)" font-size="92" style="fill:#8840c1">че</text>
+<text transform="translate(878,1742)" font-size="92" style="fill:#c434d1">Завтра</text>
+<text transform="translate(917,1633)" font-size="92" style="fill:#8840c1">чтобы</text>
+<text transform="translate(1384,1538)" font-size="92" style="fill:#c434d1">Че</text>
+<text transform="translate(1007,1405)" font-size="55" style="fill:#ff0303">@ToDoFuKen_05</text>
+<text transform="translate(2860,2359)" font-size="55" style="fill:#ff0303">сама</text>
+<text transform="translate(2055,2516)" font-size="55" style="fill:#ff0303">фу</text>
+<text transform="translate(1607,2137)" font-size="55" style="fill:#8840c1">такое</text>
+<text transform="translate(1977,3279)" font-size="55" style="fill:#ff0303">рамис</text>
+<text transform="translate(1996,2342)" font-size="55" style="fill:#ff0303">прогульщик</text>
+<text transform="translate(1430,1002)" font-size="55" style="fill:#ff0303">завтра</text>
+<text transform="translate(2098,1589)" font-size="55" style="fill:#ff0303">обжимался</text>
+<text transform="translate(1682,2860)" font-size="55" style="fill:#8840c1">лох</text>
+<text transform="translate(2068,2571)" font-size="55" style="fill:#ff0303">этот</text>
+<text transform="translate(2405,2076)" font-size="55" style="fill:#e026ac">дома</text>
+<text transform="translate(2047,1809)" font-size="55" style="fill:#8840c1">Можно</text>
+<text transform="translate(2698,1228) rotate(-90)" font-size="55" style="fill:#8840c1">пока</text>
+<text transform="translate(1211,1167)" font-size="55" style="fill:#8840c1">Бля</text>
+<text transform="translate(1599,2391) rotate(-90)" font-size="55" style="fill:#8840c1">телефон</text>
+<text transform="translate(2651,2886)" font-size="55" style="fill:#8840c1">деньги</text>
+<text transform="translate(2700,2969)" font-size="55" style="fill:#8840c1">кого</text>
+<text transform="translate(2685,2828)" font-size="48" style="fill:#ff0303">спроси</text>
+<text transform="translate(2302,1326)" font-size="48" style="fill:#ff0303">даун</text>
+<text transform="translate(2435,3074)" font-size="48" style="fill:#ff0303">спасибо</text>
+<text transform="translate(1119,2864)" font-size="48" style="fill:#ff0303">@Ramsisss</text>
+<text transform="translate(2715,1265)" font-size="48" style="fill:#ff0303">рано</text>
+<text transform="translate(1473,3132)" font-size="48" style="fill:#8840c1">голова</text>
+<text transform="translate(902,1934) rotate(-90)" font-size="48" style="fill:#8840c1">всё</text>
+<text transform="translate(2617,3021)" font-size="48" style="fill:#e026ac">пойду</text>
+<text transform="translate(1858,2756)" font-size="48" style="fill:#ff0303">мир</text>
+<text transform="translate(2198,1304)" font-size="48" style="fill:#ff0303">ща</text>
+<text transform="translate(2493,1261)" font-size="48" style="fill:#ff0303">пипец</text>
+<text transform="translate(1522,955)" font-size="48" style="fill:#e026ac">две</text>
+<text transform="translate(1459,1470)" font-size="48" style="fill:#ff0303">при</text>
+<text transform="translate(1632,2090)" font-size="48" style="fill:#c434d1">видели</text>
+<text transform="translate(2288,1421)" font-size="48" style="fill:#ff0303">деревню</text>
+<text transform="translate(1857,3271)" font-size="48" style="fill:#e026ac">лан</text>
+<text transform="translate(1777,2243)" font-size="48" style="fill:#ff0303">играть</text>
+<text transform="translate(1139,1231)" font-size="48" style="fill:#8840c1">мя</text>
+<text transform="translate(2519,3125)" font-size="48" style="fill:#ff0303">про</text>
+<text transform="translate(1354,3014)" font-size="48" style="fill:#8840c1">салик</text>
+<text transform="translate(3057,2355)" font-size="48" style="fill:#ff0303">сижу</text>
+<text transform="translate(2106,1258)" font-size="48" style="fill:#ff0303">пиздец</text>
+<text transform="translate(1878,2806)" font-size="48" style="fill:#ff0303">воюет</text>
+<text transform="translate(2130,3068)" font-size="48" style="fill:#ff0303">сатана</text>
+<text transform="translate(881,1673)" font-size="48" style="fill:#ff0303">скинуть</text>
+<text transform="translate(1660,1799)" font-size="48" style="fill:#ff0303">ответы</text>
+<text transform="translate(2727,1185)" font-size="48" style="fill:#8840c1">всех</text>
+<text transform="translate(901,2455) rotate(-90)" font-size="48" style="fill:#8840c1">выпадет</text>
+<text transform="translate(2968,1811)" font-size="48" style="fill:#8840c1">Салават</text>
+<text transform="translate(1364,1580)" font-size="48" style="fill:#8840c1">судьба</text>
+<text transform="translate(1950,2410)" font-size="48" style="fill:#8840c1">нами</text>
+<text transform="translate(2297,2841)" font-size="48" style="fill:#e026ac">18</text>
+<text transform="translate(1884,2716)" font-size="48" style="fill:#8840c1">умер</text>
+<text transform="translate(2472,2940)" font-size="48" style="fill:#8840c1">школу</text>
+<text transform="translate(1689,2054)" font-size="48" style="fill:#8840c1">Зачем</text>
+<text transform="translate(2807,1219)" font-size="48" style="fill:#e026ac">Нам</text>
+<text transform="translate(2552,2358)" font-size="48" style="fill:#8840c1">написал</text>
+<text transform="translate(1925,844)" font-size="48" style="fill:#e026ac">немного</text>
+<text transform="translate(2956,2723)" font-size="48" style="fill:#8840c1">Ща</text>
+<text transform="translate(2463,3165)" font-size="48" style="fill:#e026ac">10</text>
+<text transform="translate(1896,2091)" font-size="48" style="fill:#8840c1">зачем</text>
+<text transform="translate(944,2564) rotate(-90)" font-size="48" style="fill:#8840c1">просто</text>
+<text transform="translate(2836,1929)" font-size="48" style="fill:#e026ac">Рома</text>
+<text transform="translate(1312,3058)" font-size="48" style="fill:#8840c1">мои</text>
+<text transform="translate(2012,2444)" font-size="48" style="fill:#8840c1">вещи</text>
+<text transform="translate(2577,1800)" font-size="48" style="fill:#c434d1">могу</text>
+<text transform="translate(1259,1112)" font-size="48" style="fill:#e026ac">Ура</text>
+<text transform="translate(1416,3093)" font-size="48" style="fill:#c434d1">Спасибо</text>
+<text transform="translate(1362,1442)" font-size="48" style="fill:#c434d1">ко</text>
+<text transform="translate(1593,3185)" font-size="48" style="fill:#c434d1">Ого</text>
+<text transform="translate(2161,1352)" font-size="48" style="fill:#e026ac">Лан</text>
+<text transform="translate(1622,1591)" font-size="40" style="fill:#ff0303">вчера</text>
+<text transform="translate(1344,1921)" font-size="40" style="fill:#ff0303">твоя</text>
+<text transform="translate(2683,2319)" font-size="40" style="fill:#ff0303">сука</text>
+<text transform="translate(2116,2089)" font-size="40" style="fill:#ff0303">салават</text>
+<text transform="translate(2709,2925)" font-size="40" style="fill:#ff0303">кинула</text>
+<text transform="translate(1927,2291)" font-size="40" style="fill:#ff0303">тот</text>
+<text transform="translate(2842,2315)" font-size="39" style="fill:#ff0303">@Salik678</text>
+<text transform="translate(2241,2582)" font-size="39" style="fill:#ff0303">тобой</text>
+<text transform="translate(1722,3031)" font-size="39" style="fill:#ff0303">рот</text>
+<text transform="translate(1826,1590)" font-size="39" style="fill:#ff0303">закрой</text>
+<text transform="translate(1386,1803)" font-size="39" style="fill:#ff0303">тупой</text>
+<text transform="translate(1988,1238) rotate(-90)" font-size="39" style="fill:#ff0303">коммунизма</text>
+<text transform="translate(848,2282) rotate(-90)" font-size="39" style="fill:#ff0303">ТВАЯ</text>
+<text transform="translate(2555,1565)" font-size="39" style="fill:#ff0303">всем</text>
+<text transform="translate(2391,1805)" font-size="39" style="fill:#ff0303">похкй</text>
+<text transform="translate(2292,1370)" font-size="39" style="fill:#ff0303">нахуй</text>
+<text transform="translate(1073,1362)" font-size="27" style="fill:#ff0303">скибидифортнайт</text>
+<text transform="translate(1362,1828)" font-size="27" style="fill:#ff0303">ним</text>
+<text transform="translate(2615,2094)" font-size="27" style="fill:#ff0303">глюкоза</text>
+<text transform="translate(2440,2809)" font-size="27" style="fill:#ff0303">сказала</text>
+<text transform="translate(2700,1119)" font-size="27" style="fill:#ff0303">иди</text>
+<text transform="translate(2011,2371)" font-size="27" style="fill:#ff0303">нашёл</text>
+<text transform="translate(1218,1229)" font-size="27" style="fill:#ff0303">делать</text>
+<text transform="translate(1379,2063)" font-size="27" style="fill:#ff0303">деревня</text>
+<text transform="translate(1147,2894)" font-size="27" style="fill:#ff0303">причём</text>
+<text transform="translate(1018,2651)" font-size="27" style="fill:#ff0303">случайно</text>
+<text transform="translate(2272,1005)" font-size="27" style="fill:#ff0303">ой</text>
+<text transform="translate(1812,3054)" font-size="27" style="fill:#ff0303">таки</text>
+<text transform="translate(1392,2648)" font-size="27" style="fill:#ff0303">умеет</text>
+<text transform="translate(3000,2465) rotate(-90)" font-size="27" style="fill:#ff0303">бс</text>
+<text transform="translate(2260,2048)" font-size="27" style="fill:#ff0303">бывает</text>
+<text transform="translate(2261,3250)" font-size="27" style="fill:#ff0303">пошли</text>
+<text transform="translate(2732,1869)" font-size="27" style="fill:#ff0303">11</text>
+<text transform="translate(1661,2765) rotate(-90)" font-size="27" style="fill:#ff0303">твои</text>
+<text transform="translate(1425,2532)" font-size="27" style="fill:#ff0303">рыжий</text>
+<text transform="translate(914,2066)" font-size="27" style="fill:#ff0303">заставил</text>
+<text transform="translate(1207,1186)" font-size="27" style="fill:#ff0303">вроде</text>
+<text transform="translate(2534,1584)" font-size="27" style="fill:#ff0303">пихдец</text>
+<text transform="translate(2015,2651)" font-size="27" style="fill:#ff0303">ЭТО</text>
+<text transform="translate(1962,1782)" font-size="27" style="fill:#ff0303">НАШ</text>
+<text transform="translate(2436,2711)" font-size="27" style="fill:#ff0303">Маша</text>
+<text transform="translate(1496,1394) rotate(-90)" font-size="27" style="fill:#ff0303">суд</text>
+<text transform="translate(1084,1276)" font-size="27" style="fill:#ff0303">какая</text>
+<text transform="translate(1698,2580) rotate(-90)" font-size="27" style="fill:#ff0303">мной</text>
+<text transform="translate(2429,3188)" font-size="27" style="fill:#ff0303">кому</text>
+<text transform="translate(1200,2064)" font-size="27" style="fill:#ff0303">алгебре</text>
+<text transform="translate(2030,2597)" font-size="27" style="fill:#ff0303">общался</text>
+<text transform="translate(1467,2039)" font-size="27" style="fill:#ff0303">несешь</text>
+<text transform="translate(2319,1011)" font-size="27" style="fill:#ff0303">можно</text>
+<text transform="translate(1588,919)" font-size="27" style="fill:#ff0303">сомно</text>
+<text transform="translate(1899,1356)" font-size="27" style="fill:#ff0303">полностью</text>
+<text transform="translate(2447,965)" font-size="27" style="fill:#ff0303">наверное</text>
+<text transform="translate(1711,3246)" font-size="27" style="fill:#ff0303">сильно</text>
+<text transform="translate(1055,2282)" font-size="27" style="fill:#ff0303">очень</text>
+<text transform="translate(3155,2113)" font-size="27" style="fill:#8840c1">болит</text>
+<text transform="translate(2958,2644)" font-size="27" style="fill:#8840c1">надеюсь</text>
+<text transform="translate(2771,1815)" font-size="27" style="fill:#8840c1">покрасит</text>
+<text transform="translate(2168,1741) rotate(-90)" font-size="27" style="fill:#8840c1">волосы</text>
+<text transform="translate(1743,2006) rotate(-90)" font-size="27" style="fill:#8840c1">Больше</text>
+<text transform="translate(2928,2285) rotate(-90)" font-size="27" style="fill:#8840c1">Выздоравливай</text>
+<text transform="translate(1440,3053)" font-size="27" style="fill:#8840c1">найти</text>
+<text transform="translate(1082,1316)" font-size="27" style="fill:#8840c1">читай</text>
+<text transform="translate(3197,1756) rotate(-90)" font-size="27" style="fill:#8840c1">вылетело</text>
+<text transform="translate(3153,2143)" font-size="27" style="fill:#8840c1">больше</text>
+<text transform="translate(2395,905)" font-size="27" style="fill:#8840c1">хочу</text>
+<text transform="translate(2655,1027)" font-size="27" style="fill:#8840c1">нам</text>
+<text transform="translate(3060,1918)" font-size="27" style="fill:#8840c1">Спокойной</text>
+<text transform="translate(1208,1661)" font-size="27" style="fill:#8840c1">нас</text>
+<text transform="translate(2964,2675)" font-size="27" style="fill:#8840c1">Каждый</text>
+<text transform="translate(1606,2239)" font-size="27" style="fill:#8840c1">кушаешь</text>
+<text transform="translate(1488,2844)" font-size="27" style="fill:#8840c1">пойдёшь</text>
+<text transform="translate(910,1935)" font-size="27" style="fill:#8840c1">цены</text>
+<text transform="translate(1677,1163) rotate(-90)" font-size="27" style="fill:#8840c1">нашел</text>
+<text transform="translate(2804,1594)" font-size="27" style="fill:#8840c1">помнишь</text>
+<text transform="translate(1145,2541)" font-size="27" style="fill:#8840c1">побед</text>
+<text transform="translate(2111,2814)" font-size="27" style="fill:#8840c1">решётку</text>
+<text transform="translate(1855,2118)" font-size="27" style="fill:#8840c1">сколько</text>
+<text transform="translate(1006,2728)" font-size="27" style="fill:#8840c1">сиды</text>
+<text transform="translate(2204,1216) rotate(-90)" font-size="27" style="fill:#8840c1">попробуй</text>
+<text transform="translate(2287,1287)" font-size="27" style="fill:#8840c1">деревней</text>
+<text transform="translate(2712,1089)" font-size="27" style="fill:#8840c1">200</text>
+<text transform="translate(3049,2082)" font-size="27" style="fill:#8840c1">ток</text>
+<text transform="translate(1889,2677)" font-size="27" style="fill:#8840c1">спокойно</text>
+<text transform="translate(2252,2605)" font-size="27" style="fill:#8840c1">равно</text>
+<text transform="translate(1359,1875)" font-size="27" style="fill:#8840c1">номер</text>
+<text transform="translate(1758,854)" font-size="27" style="fill:#8840c1">рабочий</text>
+<text transform="translate(2720,1061)" font-size="27" style="fill:#8840c1">ищи</text>
+<text transform="translate(3069,2263)" font-size="27" style="fill:#8840c1">норм</text>
+<text transform="translate(910,1550)" font-size="27" style="fill:#8840c1">туда</text>
+<text transform="translate(2702,1147)" font-size="27" style="fill:#8840c1">большая</text>
+<text transform="translate(1655,2635)" font-size="27" style="fill:#8840c1">блять</text>
+<text transform="translate(2626,2065)" font-size="27" style="fill:#8840c1">такой</text>
+<text transform="translate(2020,2471)" font-size="27" style="fill:#8840c1">Почему</text>
+<text transform="translate(1343,1850)" font-size="27" style="fill:#8840c1">иногда</text>
+<text transform="translate(910,1899)" font-size="27" style="fill:#8840c1">закон</text>
+<text transform="translate(1071,1341)" font-size="27" style="fill:#8840c1">остался</text>
+<text transform="translate(3189,1868)" font-size="27" style="fill:#8840c1">хп</text>
+<text transform="translate(1430,2568)" font-size="27" style="fill:#8840c1">мало</text>
+<text transform="translate(1450,2504)" font-size="27" style="fill:#8840c1">того</text>
+<text transform="translate(2252,2293) rotate(-90)" font-size="27" style="fill:#8840c1">этого</text>
+<text transform="translate(1677,3215)" font-size="27" style="fill:#8840c1">16</text>
+<text transform="translate(1774,1001)" font-size="27" style="fill:#8840c1">потратил</text>
+<text transform="translate(1417,2624)" font-size="27" style="fill:#8840c1">баллы</text>
+<text transform="translate(2142,2361)" font-size="27" style="fill:#8840c1">пирожок</text>
+<text transform="translate(1134,1870) rotate(-90)" font-size="27" style="fill:#8840c1">взять</text>
+<text transform="translate(1908,3055)" font-size="27" style="fill:#8840c1">рожок</text>
+<text transform="translate(2437,938)" font-size="27" style="fill:#8840c1">другой</text>
+<text transform="translate(3159,1593) rotate(-90)" font-size="27" style="fill:#8840c1">маша</text>
+<text transform="translate(1647,2609)" font-size="27" style="fill:#8840c1">идешь</text>
+<text transform="translate(1156,2922)" font-size="27" style="fill:#8840c1">уроке</text>
+<text transform="translate(2065,1578) rotate(-90)" font-size="27" style="fill:#8840c1">поднимать</text>
+<text transform="translate(1473,1428)" font-size="27" style="fill:#8840c1">поздно</text>
+<text transform="translate(2570,1774) rotate(-90)" font-size="27" style="fill:#8840c1">увидел</text>
+<text transform="translate(1425,2591)" font-size="27" style="fill:#8840c1">деньв</text>
+<text transform="translate(1194,2413) rotate(-90)" font-size="27" style="fill:#8840c1">сказал</text>
+<text transform="translate(2056,3239)" font-size="27" style="fill:#c434d1">написать</text>
+<text transform="translate(1687,2391)" font-size="27" style="fill:#c434d1">Кто</text>
+<text transform="translate(2966,2768)" font-size="27" style="fill:#c434d1">Тутя</text>
+<text transform="translate(2492,2034) rotate(-90)" font-size="27" style="fill:#c434d1">спокойной</text>
+<text transform="translate(3140,1775)" font-size="27" style="fill:#c434d1">ночи</text>
+<text transform="translate(2767,1812) rotate(-90)" font-size="27" style="fill:#c434d1">сладких</text>
+<text transform="translate(2625,2044)" font-size="27" style="fill:#c434d1">снов</text>
+<text transform="translate(1240,1208)" font-size="27" style="fill:#c434d1">копилку</text>
+<text transform="translate(2728,1889)" font-size="27" style="fill:#c434d1">откуда</text>
+<text transform="translate(2596,2846)" font-size="25" style="fill:#c434d1">8150810962987124925</text>
+<text transform="translate(3055,2697)" font-size="25" style="fill:#c434d1">Хз</text>
+<text transform="translate(1746,2588) rotate(-90)" font-size="25" style="fill:#c434d1">вводишь</text>
+<text transform="translate(1297,1296)" font-size="25" style="fill:#c434d1">Мой</text>
+<text transform="translate(1554,1786)" font-size="25" style="fill:#c434d1">пишет</text>
+<text transform="translate(2007,1008)" font-size="25" style="fill:#c434d1">клубе</text>
+<text transform="translate(911,2263)" font-size="25" style="fill:#c434d1">Рамис</text>
+<text transform="translate(1982,2762)" font-size="25" style="fill:#e026ac">утро</text>
+<text transform="translate(1912,2024)" font-size="25" style="fill:#e026ac">мак</text>
+<text transform="translate(2210,853)" font-size="25" style="fill:#e026ac">Питере</text>
+<text transform="translate(2458,2096)" font-size="25" style="fill:#e026ac">Топор</text>
+<text transform="translate(2250,2057) rotate(-90)" font-size="25" style="fill:#e026ac">Подписаться</text>
+<text transform="translate(2392,3111)" font-size="25" style="fill:#e026ac">рублей</text>
+<text transform="translate(2988,1829)" font-size="25" style="fill:#e026ac">коробки</text>
+<text transform="translate(2442,2360)" font-size="25" style="fill:#e026ac">Блин</text>
+<text transform="translate(937,1501)" font-size="25" style="fill:#e026ac">Норм</text>
+<text transform="translate(814,2078)" font-size="25" style="fill:#e026ac">мамы</text>
+<text transform="translate(3004,2622)" font-size="25" style="fill:#e026ac">тысяч</text>
+<text transform="translate(3139,2315)" font-size="25" style="fill:#e026ac">покаду</text>
+<text transform="translate(3172,1890)" font-size="25" style="fill:#ef1564">Ебать</text>
+<text transform="translate(1852,1113)" font-size="19" style="fill:#ff0303">корицу</text>
+<text transform="translate(3093,1468) rotate(-90)" font-size="19" style="fill:#ff0303">легче</text>
+<text transform="translate(1483,3158)" font-size="19" style="fill:#ff0303">можешь</text>
+<text transform="translate(2575,3144)" font-size="19" style="fill:#ff0303">5сек</text>
+<text transform="translate(2517,1275)" font-size="19" style="fill:#ff0303">скидывал</text>
+<text transform="translate(976,2683)" font-size="19" style="fill:#ff0303">злюсь</text>
+<text transform="translate(1154,1290)" font-size="19" style="fill:#ff0303">упала</text>
+<text transform="translate(2601,2002)" font-size="19" style="fill:#ff0303">зря</text>
+<text transform="translate(1255,2994)" font-size="19" style="fill:#ff0303">воланд</text>
+<text transform="translate(2018,3294)" font-size="19" style="fill:#ff0303">бегемот</text>
+<text transform="translate(2940,2096)" font-size="19" style="fill:#ff0303">взорвали</text>
+<text transform="translate(3170,1727) rotate(-90)" font-size="19" style="fill:#ff0303">мама</text>
+<text transform="translate(2967,2795)" font-size="19" style="fill:#ff0303">жопой</text>
+<text transform="translate(1594,1355)" font-size="19" style="fill:#ff0303">читаешь</text>
+<text transform="translate(2777,1866)" font-size="19" style="fill:#ff0303">макара</text>
+<text transform="translate(1754,3069)" font-size="19" style="fill:#ff0303">научила</text>
+<text transform="translate(1107,1251)" font-size="19" style="fill:#ff0303">говорить</text>
+<text transform="translate(1030,2759)" font-size="19" style="fill:#ff0303">крым</text>
+<text transform="translate(2131,1306)" font-size="19" style="fill:#ff0303">наш</text>
+<text transform="translate(2700,1222)" font-size="19" style="fill:#ff0303">тег</text>
+<text transform="translate(2680,1590)" font-size="19" style="fill:#ff0303">чд</text>
+<text transform="translate(805,2129)" font-size="19" style="fill:#ff0303">буднм</text>
+<text transform="translate(1833,2683)" font-size="19" style="fill:#ff0303">бсл</text>
+<text transform="translate(3069,2170)" font-size="19" style="fill:#ff0303">пизднц</text>
+<text transform="translate(1308,1061)" font-size="19" style="fill:#ff0303">пацан</text>
+<text transform="translate(2098,1272)" font-size="19" style="fill:#ff0303">захожу</text>
+<text transform="translate(2747,1926)" font-size="19" style="fill:#ff0303">дауны</text>
+<text transform="translate(2466,2242) rotate(-90)" font-size="19" style="fill:#ff0303">прошла</text>
+<text transform="translate(1873,3235)" font-size="19" style="fill:#ff0303">слава</text>
+<text transform="translate(2127,2299)" font-size="19" style="fill:#ff0303">богу</text>
+<text transform="translate(803,2109)" font-size="19" style="fill:#ff0303">пошёл</text>
+<text transform="translate(1765,2999)" font-size="19" style="fill:#ff0303">пень</text>
+<text transform="translate(1448,2547)" font-size="19" style="fill:#ff0303">ужаса</text>
+<text transform="translate(2736,1836)" font-size="19" style="fill:#ff0303">уебище</text>
+<text transform="translate(2876,1258)" font-size="19" style="fill:#ff0303">учись</text>
+<text transform="translate(2946,1655)" font-size="19" style="fill:#ff0303">ИДИ</text>
+<text transform="translate(1912,1800)" font-size="19" style="fill:#ff0303">РУССКИЙ</text>
+<text transform="translate(2965,1701)" font-size="19" style="fill:#ff0303">УЧИ</text>
+<text transform="translate(2352,1884)" font-size="19" style="fill:#ff0303">историю</text>
+<text transform="translate(2737,2701) rotate(-90)" font-size="19" style="fill:#ff0303">ранр</text>
+<text transform="translate(3115,2228)" font-size="19" style="fill:#ff0303">позорится</text>
+<text transform="translate(2983,1379)" font-size="19" style="fill:#ff0303">отстал</text>
+<text transform="translate(1046,1938)" font-size="19" style="fill:#ff0303">бравл</text>
+<text transform="translate(1347,1935)" font-size="19" style="fill:#ff0303">долбоебка</text>
+<text transform="translate(1205,2958)" font-size="19" style="fill:#ff0303">говно</text>
+<text transform="translate(1653,3148)" font-size="19" style="fill:#ff0303">вами</text>
+<text transform="translate(1555,1758) rotate(-90)" font-size="19" style="fill:#ff0303">биол</text>
+<text transform="translate(1089,2608)" font-size="19" style="fill:#ff0303">бяло</text>
+<text transform="translate(2570,3035)" font-size="19" style="fill:#ff0303">читаю</text>
+<text transform="translate(1691,2650)" font-size="19" style="fill:#ff0303">можем</text>
+<text transform="translate(1551,1804)" font-size="19" style="fill:#ff0303">новый</text>
+<text transform="translate(3007,1591)" font-size="19" style="fill:#ff0303">создать</text>
+<text transform="translate(2298,2302)" font-size="19" style="fill:#ff0303">интересный</text>
+<text transform="translate(1671,2954) rotate(-90)" font-size="19" style="fill:#ff0303">мип</text>
+<text transform="translate(1574,1887)" font-size="19" style="fill:#ff0303">красивый</text>
+<text transform="translate(919,1527)" font-size="19" style="fill:#ff0303">чоэто</text>
+<text transform="translate(2352,1549)" font-size="19" style="fill:#ff0303">инраю</text>
+<text transform="translate(1758,2730)" font-size="19" style="fill:#ff0303">деревн</text>
+<text transform="translate(2645,3106)" font-size="19" style="fill:#ff0303">наху</text>
+<text transform="translate(2119,1286)" font-size="19" style="fill:#ff0303">надт</text>
+<text transform="translate(856,1869) rotate(-90)" font-size="19" style="fill:#ff0303">зайдешь</text>
+<text transform="translate(1142,2514)" font-size="19" style="fill:#ff0303">одной</text>
+<text transform="translate(2365,1259)" font-size="19" style="fill:#ff0303">деревни</text>
+<text transform="translate(1331,2194) rotate(-90)" font-size="19" style="fill:#ff0303">хуцня</text>
+<text transform="translate(1998,2733)" font-size="19" style="fill:#ff0303">люблю</text>
+<text transform="translate(1182,2938)" font-size="19" style="fill:#ff0303">разных</text>
+<text transform="translate(1686,2370)" font-size="19" style="fill:#ff0303">сучек</text>
+<text transform="translate(2883,1234)" font-size="19" style="fill:#ff0303">вопрос</text>
+<text transform="translate(1843,3015) rotate(-90)" font-size="19" style="fill:#ff0303">обезьяны</text>
+<text transform="translate(2000,3236)" font-size="19" style="fill:#ff0303">том</text>
+<text transform="translate(1039,2259)" font-size="19" style="fill:#ff0303">правильная</text>
+<text transform="translate(1356,1456)" font-size="19" style="fill:#ff0303">версия</text>
+<text transform="translate(2456,1225)" font-size="19" style="fill:#ff0303">написана</text>
+<text transform="translate(2453,1208) rotate(-90)" font-size="19" style="fill:#ff0303">скибидмфортнайт</text>
+<text transform="translate(1931,1994)" font-size="19" style="fill:#ff0303">над</text>
+<text transform="translate(2342,1960)" font-size="19" style="fill:#ff0303">поугарай</text>
+<text transform="translate(2113,2164)" font-size="19" style="fill:#ff0303">стульями</text>
+<text transform="translate(2950,2747)" font-size="19" style="fill:#ff0303">начнётся</text>
+<text transform="translate(2299,2799) rotate(-90)" font-size="19" style="fill:#ff0303">пиздулина</text>
+<text transform="translate(2529,3088)" font-size="19" style="fill:#ff0303">разговаривает</text>
+<text transform="translate(862,2289) rotate(-90)" font-size="19" style="fill:#ff0303">общаешься</text>
+<text transform="translate(1989,1230)" font-size="19" style="fill:#ff0303">женский</text>
+<text transform="translate(2219,1914) rotate(-90)" font-size="19" style="fill:#ff0303">юмор</text>
+<text transform="translate(3139,1829)" font-size="19" style="fill:#ff0303">любых</text>
+<text transform="translate(958,2632) rotate(-90)" font-size="19" style="fill:#ff0303">обстоятельствах</text>
+<text transform="translate(2773,1280)" font-size="19" style="fill:#ff0303">маугли</text>
+<text transform="translate(2847,1488)" font-size="19" style="fill:#ff0303">глицин</text>
+<text transform="translate(1653,1232) rotate(-90)" font-size="19" style="fill:#ff0303">ХЫХВХХВЫХФХФХХЦ</text>
+<text transform="translate(2575,1395)" font-size="17" style="fill:#ff0303">ЫХХВХУХКХКХХКХКХХКХУХХК</text>
+<text transform="translate(2406,3125)" font-size="17" style="fill:#ff0303">ПЛЕЧО</text>
+<text transform="translate(1155,2826)" font-size="16" style="fill:#ff0303">ВДЭЫХЫХАЖВБЖЫХЫХВЭВЭ</text>
+<text transform="translate(2163,3212)" font-size="16" style="fill:#ff0303">СМЕШНО</text>
+<text transform="translate(3233,2405) rotate(-90)" font-size="16" style="fill:#ff0303">УГРОЗ</text>
+<text transform="translate(1444,3028)" font-size="16" style="fill:#ff0303">работай</text>
+<text transform="translate(2920,1394)" font-size="16" style="fill:#ff0303">включаешь</text>
+<text transform="translate(1909,2257)" font-size="16" style="fill:#ff0303">коорды</text>
+<text transform="translate(1129,2098) rotate(-90)" font-size="16" style="fill:#ff0303">код</text>
+<text transform="translate(1550,2051)" font-size="16" style="fill:#ff0303">генерации</text>
+<text transform="translate(1391,2422)" font-size="16" style="fill:#ff0303">дп</text>
+<text transform="translate(1782,1424)" font-size="16" style="fill:#ff0303">уф</text>
+<text transform="translate(1233,1672)" font-size="16" style="fill:#ff0303">ФУУУУУУУ</text>
+<text transform="translate(2331,2421)" font-size="16" style="fill:#ff0303">КАКОЙ</text>
+<text transform="translate(2311,1384)" font-size="16" style="fill:#ff0303">ПРИКОЛЬНЫЙ</text>
+<text transform="translate(1140,1938)" font-size="16" style="fill:#ff0303">скибилифортнайт</text>
+<text transform="translate(2988,1355)" font-size="16" style="fill:#ff0303">занята</text>
+<text transform="translate(2933,2818)" font-size="16" style="fill:#ff0303">жёсткие</text>
+<text transform="translate(1913,3070)" font-size="16" style="fill:#ff0303">варежки</text>
+<text transform="translate(872,1634)" font-size="16" style="fill:#ff0303">айфон</text>
+<text transform="translate(2626,2822)" font-size="16" style="fill:#ff0303">эмз</text>
+<text transform="translate(1863,1140)" font-size="16" style="fill:#ff0303">питер</text>
+<text transform="translate(2999,1928)" font-size="11" style="fill:#ff0303">ЫХХВХВХВХЫХВХХВХЫХФХФХЙХЦХУЦХ</text>
+<text transform="translate(2317,2851)" font-size="11" style="fill:#ff0303">тыкнула</text>
+<text transform="translate(2591,2015)" font-size="11" style="fill:#ff0303">мозгов</text>
+<text transform="translate(2607,2730)" font-size="11" style="fill:#ff0303">блондинок</text>
+<text transform="translate(1546,1328)" font-size="11" style="fill:#ff0303">круто</text>
+<text transform="translate(2792,1100)" font-size="11" style="fill:#ff0303">умр</text>
+<text transform="translate(2118,2914) rotate(-90)" font-size="11" style="fill:#ff0303">угадай</text>
+<text transform="translate(2964,1266)" font-size="11" style="fill:#ff0303">кем</text>
+<text transform="translate(2283,2614)" font-size="11" style="fill:#ff0303">играла</text>
+<text transform="translate(2656,1413)" font-size="11" style="fill:#ff0303">силы</text>
+<text transform="translate(1905,1192)" font-size="11" style="fill:#ff0303">каток</text>
+<text transform="translate(2842,1504)" font-size="11" style="fill:#ff0303">выиграли</text>
+<text transform="translate(1894,2049)" font-size="11" style="fill:#ff0303">одна</text>
+<text transform="translate(1988,853)" font-size="11" style="fill:#ff0303">сплошная</text>
+<text transform="translate(3204,1840)" font-size="11" style="fill:#ff0303">ошибка</text>
+<text transform="translate(2613,2903)" font-size="11" style="fill:#ff0303">физике</text>
+<text transform="translate(2409,3158)" font-size="11" style="fill:#ff0303">делали</text>
+<text transform="translate(3106,2283)" font-size="11" style="fill:#ff0303">прошлым</text>
+<text transform="translate(1858,2544)" font-size="11" style="fill:#ff0303">уркоом</text>
+<text transform="translate(972,2666)" font-size="11" style="fill:#ff0303">браво</text>
+<text transform="translate(2908,2421)" font-size="11" style="fill:#ff0303">млжри</text>
+<text transform="translate(2316,2860)" font-size="11" style="fill:#ff0303">квест</text>
+<text transform="translate(880,1762) rotate(-90)" font-size="11" style="fill:#ff0303">мужик</text>
+<text transform="translate(1248,1419)" font-size="11" style="fill:#ff0303">этажа</text>
+<text transform="translate(2317,2541)" font-size="11" style="fill:#ff0303">смотрит</text>
+<text transform="translate(1940,2302)" font-size="11" style="fill:#ff0303">мда</text>
+<text transform="translate(1296,1653)" font-size="11" style="fill:#ff0303">капец</text>
+<text transform="translate(1285,1121)" font-size="11" style="fill:#ff0303">сдклпл</text>
+<text transform="translate(3100,2575)" font-size="11" style="fill:#ff0303">кидала</text>
+<text transform="translate(2496,2028)" font-size="11" style="fill:#ff0303">человечески</text>
+<text transform="translate(1579,896)" font-size="11" style="fill:#ff0303">попросили</text>
+<text transform="translate(1209,2396) rotate(-90)" font-size="11" style="fill:#ff0303">10классницу</text>
+<text transform="translate(2634,2666)" font-size="11" style="fill:#ff0303">которые</text>
+<text transform="translate(1218,2969)" font-size="11" style="fill:#ff0303">уронил</text>
+<text transform="translate(2377,3055)" font-size="11" style="fill:#ff0303">голову</text>
+<text transform="translate(2662,3034)" font-size="11" style="fill:#ff0303">поднимаю</text>
+<text transform="translate(1002,2499)" font-size="11" style="fill:#ff0303">скажи</text>
+<text transform="translate(3010,1310)" font-size="11" style="fill:#ff0303">лицо</text>
+<text transform="translate(2459,2690)" font-size="11" style="fill:#ff0303">чзавьта</text>
+<text transform="translate(1501,2862)" font-size="11" style="fill:#ff0303">дура</text>
+<text transform="translate(993,2697)" font-size="11" style="fill:#ff0303">НАТАШКА</text>
+<text transform="translate(2328,2359)" font-size="11" style="fill:#ff0303">НИКОЛАВЕНА</text>
+<text transform="translate(2741,1906)" font-size="11" style="fill:#ff0303">ДЕВОЧКАМ</text>
+<text transform="translate(1386,1960)" font-size="11" style="fill:#ff0303">ШТОРКИ</text>
+<text transform="translate(2454,1546)" font-size="11" style="fill:#ff0303">СШИТЬ</text>
+<text transform="translate(3026,1775)" font-size="11" style="fill:#ff0303">ТЕХНОЛОГИИ</text>
+<text transform="translate(1726,2422)" font-size="11" style="fill:#ff0303">отшит</text>
+<text transform="translate(2396,3083)" font-size="11" style="fill:#ff0303">адвоктпруа</text>
+<text transform="translate(3093,2273)" font-size="11" style="fill:#ff0303">выбирайт</text>
+<text transform="translate(1773,1556)" font-size="11" style="fill:#ff0303">скорее</text>
+<text transform="translate(1113,1464)" font-size="11" style="fill:#ff0303">всего</text>
+<text transform="translate(2155,3192)" font-size="11" style="fill:#ff0303">презентация</text>
+<text transform="translate(3087,1494)" font-size="11" style="fill:#ff0303">эьо</text>
+<text transform="translate(2422,2271)" font-size="11" style="fill:#ff0303">неи</text>
+<text transform="translate(1571,1478)" font-size="11" style="fill:#ff0303">слив</text>
+<text transform="translate(2818,2163)" font-size="11" style="fill:#ff0303">школьный</text>
+<text transform="translate(2207,2122)" font-size="11" style="fill:#ff0303">пишите</text>
+<text transform="translate(2991,1903)" font-size="11" style="fill:#ff0303">плюс</text>
+<text transform="translate(1971,2300)" font-size="11" style="fill:#ff0303">бесплатно</text>
+<text transform="translate(2086,1147)" font-size="11" style="fill:#ff0303">поздравляю</text>
+<text transform="translate(1659,2870)" font-size="11" style="fill:#ff0303">подорву</text>
+<text transform="translate(1269,3018)" font-size="11" style="fill:#ff0303">весь</text>
+<text transform="translate(1643,2987)" font-size="11" style="fill:#ff0303">день</text>
+<text transform="translate(3047,2709)" font-size="11" style="fill:#ff0303">памис</text>
+<text transform="translate(2129,2378)" font-size="11" style="fill:#ff0303">#####</text>
+<text transform="translate(2631,998)" font-size="11" style="fill:#ff0303">махмутом</text>
+<text transform="translate(2342,2952)" font-size="11" style="fill:#ff0303">####</text>
+<text transform="translate(1729,3039)" font-size="11" style="fill:#ff0303">пизди</text>
+<text transform="translate(1617,2214)" font-size="11" style="fill:#ff0303">хуйню</text>
+<text transform="translate(3077,1477)" font-size="11" style="fill:#ff0303">убоать</text>
+<text transform="translate(2704,1200)" font-size="11" style="fill:#ff0303">прочитает</text>
+<text transform="translate(2856,1825)" font-size="11" style="fill:#ff0303">мим</text>
+<text transform="translate(3190,2492) rotate(-90)" font-size="11" style="fill:#ff0303">оригинале</text>
+<text transform="translate(2642,2972)" font-size="11" style="fill:#ff0303">тому</text>
+<text transform="translate(1700,1824)" font-size="11" style="fill:#ff0303">скину</text>
+<text transform="translate(1407,1971)" font-size="11" style="fill:#ff0303">русский</text>
+<text transform="translate(865,1810)" font-size="11" style="fill:#ff0303">приду</text>
+<text transform="translate(2685,2251)" font-size="11" style="fill:#ff0303">хаа</text>
+<text transform="translate(2422,3200)" font-size="11" style="fill:#ff0303">заставит</text>
+<text transform="translate(2098,2043)" font-size="11" style="fill:#ff0303">злой</text>
+<text transform="translate(2684,2106)" font-size="11" style="fill:#ff0303">бвл</text>
+<text transform="translate(1515,1141) rotate(-90)" font-size="11" style="fill:#ff0303">кирпич</text>
+<text transform="translate(2343,2803)" font-size="11" style="fill:#ff0303">оч</text>
+<text transform="translate(1538,1497)" font-size="11" style="fill:#ff0303">рыжего</text>
+<text transform="translate(1943,1930)" font-size="11" style="fill:#ff0303">попроси</text>
+<text transform="translate(2320,2432)" font-size="11" style="fill:#ff0303">фоткал</text>
+<text transform="translate(1910,2037)" font-size="11" style="fill:#ff0303">поьзлому</text>
+<text transform="translate(1924,3286)" font-size="11" style="fill:#ff0303">лохи</text>
+<text transform="translate(1213,1565)" font-size="11" style="fill:#ff0303">достаточно</text>
+<text transform="translate(1667,2401)" font-size="11" style="fill:#ff0303">поверил</text>
+<text transform="translate(2387,2281)" font-size="11" style="fill:#8840c1">поиграем</text>
+<text transform="translate(956,1480)" font-size="11" style="fill:#8840c1">повезет</text>
+<text transform="translate(2329,2551)" font-size="11" style="fill:#8840c1">Почти</text>
+<text transform="translate(2323,983)" font-size="11" style="fill:#8840c1">Эхх</text>
+<text transform="translate(1349,1538)" font-size="11" style="fill:#8840c1">выиграю</text>
+<text transform="translate(968,2644)" font-size="11" style="fill:#8840c1">идете</text>
+<text transform="translate(2366,2999)" font-size="11" style="fill:#8840c1">сее</text>
+<text transform="translate(1371,1187) rotate(-90)" font-size="11" style="fill:#8840c1">никто</text>
+<text transform="translate(1570,3195)" font-size="11" style="fill:#8840c1">походу</text>
+<text transform="translate(2543,3155)" font-size="11" style="fill:#8840c1">разница</text>
+<text transform="translate(2135,2848)" font-size="11" style="fill:#8840c1">Лох</text>
+<text transform="translate(1757,3261)" font-size="11" style="fill:#8840c1">Заходим</text>
+<text transform="translate(2199,3015)" font-size="11" style="fill:#8840c1">после</text>
+<text transform="translate(3202,1666)" font-size="11" style="fill:#8840c1">20</text>
+<text transform="translate(1280,2872)" font-size="11" style="fill:#8840c1">закружиоась</text>
+<text transform="translate(2523,3182)" font-size="11" style="fill:#8840c1">ивсе</text>
+<text transform="translate(1192,1483) rotate(-90)" font-size="11" style="fill:#8840c1">поплыло</text>
+<text transform="translate(1016,2414)" font-size="11" style="fill:#8840c1">чвток</text>
+<text transform="translate(1860,2770)" font-size="11" style="fill:#8840c1">соболезную</text>
+<text transform="translate(2626,2797)" font-size="11" style="fill:#8840c1">лечись</text>
+<text transform="translate(1127,1993)" font-size="11" style="fill:#8840c1">ветеринары</text>
+<text transform="translate(990,2392)" font-size="11" style="fill:#8840c1">сказали</text>
+<text transform="translate(1721,3050)" font-size="11" style="fill:#8840c1">шансов</text>
+<text transform="translate(1007,1920)" font-size="11" style="fill:#8840c1">Всё</text>
+<text transform="translate(1096,1285)" font-size="11" style="fill:#8840c1">злая</text>
+<text transform="translate(2670,1493) rotate(-90)" font-size="11" style="fill:#8840c1">Урааааа</text>
+<text transform="translate(2752,3037)" font-size="11" style="fill:#8840c1">вмку</text>
+<text transform="translate(2812,2771)" font-size="11" style="fill:#8840c1">довести</text>
+<text transform="translate(3077,2197)" font-size="11" style="fill:#8840c1">Щасек</text>
+<text transform="translate(2196,2302)" font-size="11" style="fill:#8840c1">Уберу</text>
+<text transform="translate(2700,1277)" font-size="11" style="fill:#8840c1">стою</text>
+<text transform="translate(2450,1339)" font-size="11" style="fill:#8840c1">возле</text>
+<text transform="translate(2384,3033)" font-size="11" style="fill:#8840c1">палика</text>
+<text transform="translate(2259,2549)" font-size="11" style="fill:#8840c1">азика</text>
+<text transform="translate(2688,1037)" font-size="11" style="fill:#8840c1">которач</text>
+<text transform="translate(1868,2131)" font-size="11" style="fill:#8840c1">пижаме</text>
+<text transform="translate(1307,1583)" font-size="11" style="fill:#8840c1">балкон</text>
+<text transform="translate(1785,978)" font-size="11" style="fill:#8840c1">выйдет</text>
+<text transform="translate(2455,1656)" font-size="11" style="fill:#8840c1">покурить</text>
+<text transform="translate(1055,1415)" font-size="11" style="fill:#8840c1">парень</text>
+<text transform="translate(2756,2978)" font-size="11" style="fill:#8840c1">оказывается</text>
+<text transform="translate(1899,3140) rotate(-90)" font-size="11" style="fill:#8840c1">девушка</text>
+<text transform="translate(1443,1984)" font-size="11" style="fill:#8840c1">Блять</text>
+<text transform="translate(1753,1938) rotate(-90)" font-size="11" style="fill:#8840c1">Отдельно</text>
+<text transform="translate(2367,2802)" font-size="11" style="fill:#8840c1">ДЯЬ</text>
+<text transform="translate(1767,1936) rotate(-90)" font-size="11" style="fill:#8840c1">хцйня</text>
+<text transform="translate(1495,1315) rotate(-90)" font-size="11" style="fill:#8840c1">плчеиу</text>
+<text transform="translate(1012,1785)" font-size="11" style="fill:#8840c1">Иду</text>
+<text transform="translate(2212,829)" font-size="11" style="fill:#8840c1">смешнее</text>
+<text transform="translate(2744,1229)" font-size="11" style="fill:#8840c1">читается</text>
+<text transform="translate(809,2052)" font-size="11" style="fill:#8840c1">заходите</text>
+<text transform="translate(1530,1365) rotate(-90)" font-size="11" style="fill:#8840c1">Чет</text>
+<text transform="translate(2469,1290)" font-size="11" style="fill:#8840c1">Позже</text>
+<text transform="translate(980,2219)" font-size="11" style="fill:#8840c1">напишу</text>
+<text transform="translate(1553,1288)" font-size="11" style="fill:#8840c1">артем</text>
+<text transform="translate(1713,1807)" font-size="11" style="fill:#8840c1">построили</text>
+<text transform="translate(2090,2828)" font-size="11" style="fill:#8840c1">тото</text>
+<text transform="translate(1978,1853)" font-size="11" style="fill:#8840c1">дом</text>
+<text transform="translate(2519,2372)" font-size="11" style="fill:#8840c1">Артём</text>
+<text transform="translate(1338,1888)" font-size="11" style="fill:#8840c1">скибидифотрнатй</text>
+<text transform="translate(3284,2105) rotate(-90)" font-size="11" style="fill:#8840c1">скибидискибидифортнайт</text>
+<text transform="translate(1112,2626)" font-size="11" style="fill:#8840c1">старый</text>
+<text transform="translate(2125,2407)" font-size="11" style="fill:#8840c1">хрен</text>
+<text transform="translate(1838,1808)" font-size="11" style="fill:#8840c1">Спать</text>
+<text transform="translate(1868,825)" font-size="11" style="fill:#8840c1">пора</text>
+<text transform="translate(2933,2272)" font-size="11" style="fill:#8840c1">лошок</text>
+<text transform="translate(2930,2170)" font-size="11" style="fill:#8840c1">удалила</text>
+<text transform="translate(2931,2213)" font-size="11" style="fill:#8840c1">никогла</text>
+<text transform="translate(2249,1222)" font-size="11" style="fill:#8840c1">коммунизме</text>
+<text transform="translate(2616,2961)" font-size="11" style="fill:#8840c1">поймёшь</text>
+<text transform="translate(2579,2037)" font-size="11" style="fill:#8840c1">наша</text>
+<text transform="translate(2806,2226)" font-size="11" style="fill:#8840c1">ХХВХАХХАЕ</text>
+<text transform="translate(1852,1425) rotate(-90)" font-size="11" style="fill:#8840c1">ХВХХВХХВХЫХЫХВХХВ</text>
+<text transform="translate(1962,1920) rotate(-90)" font-size="11" style="fill:#8840c1">учи</text>
+<text transform="translate(1449,2478) rotate(-90)" font-size="11" style="fill:#8840c1">Сегодня</text>
+<text transform="translate(2256,3258)" font-size="11" style="fill:#8840c1">Получилось</text>
+<text transform="translate(1426,2732)" font-size="11" style="fill:#8840c1">десять</text>
+<text transform="translate(1760,1951)" font-size="11" style="fill:#8840c1">25</text>
+<text transform="translate(1106,1515)" font-size="11" style="fill:#8840c1">рангов</text>
+<text transform="translate(2049,2705)" font-size="11" style="fill:#8840c1">Кого</text>
+<text transform="translate(1829,1507) rotate(-90)" font-size="11" style="fill:#8840c1">следующего</text>
+<text transform="translate(3039,2021)" font-size="11" style="fill:#8840c1">спать</text>
+<text transform="translate(2563,2458) rotate(-90)" font-size="11" style="fill:#8840c1">клан</text>
+<text transform="translate(836,2089)" font-size="11" style="fill:#8840c1">9а</text>
+<text transform="translate(903,2277)" font-size="11" style="fill:#8840c1">Какую</text>
+<text transform="translate(2716,1585)" font-size="11" style="fill:#8840c1">фигню</text>
+<text transform="translate(2575,1701)" font-size="11" style="fill:#8840c1">несет</text>
+<text transform="translate(2079,940)" font-size="11" style="fill:#8840c1">физра</text>
+<text transform="translate(1882,1070)" font-size="11" style="fill:#8840c1">классом</text>
+<text transform="translate(2045,2524)" font-size="11" style="fill:#8840c1">докапывается</text>
+<text transform="translate(2157,3124)" font-size="11" style="fill:#8840c1">Иам</text>
+<text transform="translate(2849,1466)" font-size="11" style="fill:#8840c1">Поздравляю</text>
+<text transform="translate(2263,3229)" font-size="11" style="fill:#8840c1">ХСХПХЕХАХПХСХМ</text>
+<text transform="translate(1421,2876)" font-size="11" style="fill:#8840c1">те</text>
+<text transform="translate(902,2308)" font-size="11" style="fill:#8840c1">идея</text>
+<text transform="translate(1367,1465)" font-size="11" style="fill:#8840c1">позоришься</text>
+<text transform="translate(928,1561)" font-size="11" style="fill:#8840c1">Главное</text>
+<text transform="translate(2538,2322)" font-size="11" style="fill:#8840c1">заглавной</text>
+<text transform="translate(1456,1709) rotate(-90)" font-size="11" style="fill:#8840c1">вику</text>
+<text transform="translate(1544,2187) rotate(-90)" font-size="11" style="fill:#8840c1">афигел</text>
+<text transform="translate(973,1435)" font-size="11" style="fill:#8840c1">хочешь</text>
+<text transform="translate(1966,2363)" font-size="11" style="fill:#8840c1">Чкго</text>
+<text transform="translate(910,1779) rotate(-90)" font-size="11" style="fill:#8840c1">No</text>
+<text transform="translate(1573,2063)" font-size="11" style="fill:#8840c1">Викой</text>
+<text transform="translate(2136,1012)" font-size="11" style="fill:#8840c1">Согласна</text>
+<text transform="translate(1342,1033)" font-size="11" style="fill:#8840c1">Начнешь</text>
+<text transform="translate(1298,1072)" font-size="11" style="fill:#8840c1">нигде</text>
+<text transform="translate(1757,2409)" font-size="11" style="fill:#8840c1">столовке</text>
+<text transform="translate(2361,2093)" font-size="11" style="fill:#8840c1">получается</text>
+<text transform="translate(1007,2402)" font-size="11" style="fill:#8840c1">кикну</text>
+<text transform="translate(1198,1699) rotate(-90)" font-size="11" style="fill:#8840c1">Окинаву</text>
+<text transform="translate(1707,1844)" font-size="11" style="fill:#8840c1">роллы</text>
+<text transform="translate(2067,1649)" font-size="11" style="fill:#8840c1">поесть</text>
+<text transform="translate(1759,2746)" font-size="11" style="fill:#8840c1">ценам</text>
+<text transform="translate(2976,2493) rotate(-90)" font-size="11" style="fill:#8840c1">Тыэам</text>
+<text transform="translate(2326,2056)" font-size="11" style="fill:#8840c1">повысили</text>
+<text transform="translate(2076,3180) rotate(-90)" font-size="11" style="fill:#8840c1">куртке</text>
+<text transform="translate(1529,3170)" font-size="11" style="fill:#8840c1">чтоль</text>
+<text transform="translate(2786,2093)" font-size="11" style="fill:#8840c1">Весело</text>
+<text transform="translate(1649,940)" font-size="11" style="fill:#8840c1">закону</text>
+<text transform="translate(2210,2146)" font-size="11" style="fill:#8840c1">зайдем</text>
+<text transform="translate(1350,1635) rotate(-90)" font-size="11" style="fill:#8840c1">чучут</text>
+<text transform="translate(2954,1670)" font-size="11" style="fill:#8840c1">урока</text>
+<text transform="translate(1812,2814)" font-size="11" style="fill:#8840c1">чекните</text>
+<text transform="translate(1557,2237) rotate(-90)" font-size="11" style="fill:#8840c1">какие</text>
+<text transform="translate(2298,1808)" font-size="11" style="fill:#8840c1">полезный</text>
+<text transform="translate(3119,2238)" font-size="11" style="fill:#8840c1">будкт</text>
+<text transform="translate(2902,2482)" font-size="11" style="fill:#8840c1">секрет</text>
+<text transform="translate(1233,1844) rotate(-90)" font-size="11" style="fill:#8840c1">типа</text>
+<text transform="translate(2681,2159)" font-size="11" style="fill:#8840c1">тя</text>
+<text transform="translate(2677,2205)" font-size="11" style="fill:#8840c1">нало</text>
+<text transform="translate(983,2525)" font-size="11" style="fill:#8840c1">пойдём</text>
+<text transform="translate(2850,1776)" font-size="11" style="fill:#8840c1">вишня</text>
+<text transform="translate(937,2372)" font-size="11" style="fill:#8840c1">мой</text>
+<text transform="translate(3136,1584) rotate(-90)" font-size="11" style="fill:#8840c1">1167036896</text>
+<text transform="translate(2613,2073)" font-size="11" style="fill:#8840c1">953714194</text>
+<text transform="translate(1025,1565)" font-size="11" style="fill:#8840c1">1701653900</text>
+<text transform="translate(2089,1321)" font-size="11" style="fill:#8840c1">подойдет</text>
+<text transform="translate(2055,916)" font-size="11" style="fill:#8840c1">пошлите</text>
+<text transform="translate(1142,2077)" font-size="11" style="fill:#8840c1">мин</text>
+<text transform="translate(1962,1694) rotate(-90)" font-size="11" style="fill:#8840c1">разберусь</text>
+<text transform="translate(1360,1018)" font-size="11" style="fill:#8840c1">отдельно</text>
+<text transform="translate(1017,2267)" font-size="11" style="fill:#8840c1">кире</text>
+<text transform="translate(3150,2090)" font-size="11" style="fill:#8840c1">коричневую</text>
+<text transform="translate(1005,2508)" font-size="11" style="fill:#8840c1">панду</text>
+<text transform="translate(2298,1494) rotate(-90)" font-size="11" style="fill:#8840c1">Нихуясе</text>
+<text transform="translate(1086,2038) rotate(-90)" font-size="11" style="fill:#8840c1">сожжет</text>
+<text transform="translate(2785,1698) rotate(-90)" font-size="11" style="fill:#8840c1">покрасид</text>
+<text transform="translate(826,2140)" font-size="11" style="fill:#8840c1">Честно</text>
+<text transform="translate(1360,1544)" font-size="8" style="fill:#8840c1">ХХВБХЛПХЕШЖХЖЛАЖАОХБРВРВ0БР0БОА0ЮОБОВ</text>
+<text transform="translate(2271,976) rotate(-90)" font-size="8" style="fill:#8840c1">ХВХАХВВХХЧВХП</text>
+<text transform="translate(811,1930)" font-size="8" style="fill:#8840c1">нахкц</text>
+<text transform="translate(2258,2054)" font-size="8" style="fill:#8840c1">арсееия</text>
+<text transform="translate(2621,1808)" font-size="8" style="fill:#8840c1">ХСХХСАХХСХБЯЛ</text>
+<text transform="translate(2774,2893)" font-size="8" style="fill:#8840c1">скбидискибидифортнафт</text>
+<text transform="translate(1593,3205)" font-size="8" style="fill:#8840c1">перекаечннпя</text>
+<text transform="translate(2954,2249)" font-size="8" style="fill:#8840c1">удаляй</text>
+<text transform="translate(1945,2337)" font-size="8" style="fill:#8840c1">англ</text>
+<text transform="translate(2537,1619)" font-size="8" style="fill:#8840c1">скинул</text>
+<text transform="translate(1539,1647)" font-size="8" style="fill:#8840c1">тг</text>
+<text transform="translate(1417,3121) rotate(-90)" font-size="8" style="fill:#8840c1">начинает</text>
+<text transform="translate(2530,2394)" font-size="8" style="fill:#8840c1">снимать</text>
+<text transform="translate(1103,2615)" font-size="8" style="fill:#8840c1">мо</text>
+<text transform="translate(2556,3166)" font-size="8" style="fill:#8840c1">вансы</text>
+<text transform="translate(1424,1659)" font-size="8" style="fill:#8840c1">Еблуша</text>
+<text transform="translate(3123,2588)" font-size="8" style="fill:#8840c1">жесть</text>
+<text transform="translate(873,1795)" font-size="8" style="fill:#8840c1">нежный</text>
+<text transform="translate(2834,1121)" font-size="8" style="fill:#8840c1">мине</text>
+<text transform="translate(1921,1159)" font-size="8" style="fill:#8840c1">класс</text>
+<text transform="translate(1536,1525)" font-size="8" style="fill:#8840c1">деревенями</text>
+<text transform="translate(3038,2033)" font-size="8" style="fill:#8840c1">найдешь</text>
+<text transform="translate(3220,2331)" font-size="8" style="fill:#8840c1">пойдем</text>
+<text transform="translate(2007,1014)" font-size="8" style="fill:#8840c1">возможности</text>
+<text transform="translate(2055,948)" font-size="8" style="fill:#8840c1">пиздуем</text>
+<text transform="translate(1855,3140)" font-size="8" style="fill:#8840c1">кино</text>
+<text transform="translate(2461,1015)" font-size="8" style="fill:#8840c1">ХЧХВХВХВХВВХХВХАХААХХВХААВХА</text>
+<text transform="translate(2788,1114)" font-size="8" style="fill:#8840c1">влс</text>
+<text transform="translate(1416,1362)" font-size="8" style="fill:#8840c1">бонусный</text>
+<text transform="translate(2041,2628)" font-size="8" style="fill:#8840c1">сундук</text>
+<text transform="translate(1639,3192)" font-size="8" style="fill:#8840c1">Заготовки</text>
+<text transform="translate(1987,1814)" font-size="8" style="fill:#8840c1">ввожк</text>
+<text transform="translate(3237,2282)" font-size="8" style="fill:#8840c1">Гений</text>
+<text transform="translate(1697,1847) rotate(-90)" font-size="8" style="fill:#8840c1">создам</text>
+<text transform="translate(2190,2599)" font-size="8" style="fill:#8840c1">Настоящий</text>
+<text transform="translate(2035,2740)" font-size="8" style="fill:#8840c1">друг</text>
+<text transform="translate(2397,873)" font-size="8" style="fill:#8840c1">добавил</text>
+<text transform="translate(1077,2829)" font-size="8" style="fill:#8840c1">спуки</text>
+<text transform="translate(2985,1321)" font-size="8" style="fill:#8840c1">мансион</text>
+<text transform="translate(1191,2041)" font-size="8" style="fill:#8840c1">хата</text>
+<text transform="translate(868,1786)" font-size="8" style="fill:#8840c1">ждите</text>
+<text transform="translate(1374,1770)" font-size="8" style="fill:#8840c1">ФУУУ</text>
+<text transform="translate(2058,2033)" font-size="8" style="fill:#8840c1">Йоу</text>
+<text transform="translate(1946,1484) rotate(-90)" font-size="8" style="fill:#8840c1">детскте</text>
+<text transform="translate(1915,1090)" font-size="8" style="fill:#8840c1">кароче</text>
+<text transform="translate(2109,1352)" font-size="8" style="fill:#8840c1">знате</text>
+<text transform="translate(1428,1008)" font-size="8" style="fill:#8840c1">игру</text>
+<text transform="translate(2936,2187)" font-size="8" style="fill:#8840c1">дамб</text>
+<text transform="translate(2467,1239)" font-size="8" style="fill:#8840c1">вэйс</text>
+<text transform="translate(2235,3267)" font-size="8" style="fill:#8840c1">ту</text>
+<text transform="translate(1837,2695)" font-size="8" style="fill:#8840c1">дай</text>
+<text transform="translate(2060,1712)" font-size="8" style="fill:#8840c1">ХХЦОЕОПЦХУЛР</text>
+<text transform="translate(2882,1571)" font-size="8" style="fill:#8840c1">харош</text>
+<text transform="translate(1184,1562) rotate(-90)" font-size="8" style="fill:#8840c1">Заебтсь</text>
+<text transform="translate(2738,2985)" font-size="8" style="fill:#8840c1">0АХЕХКАХВАХА</text>
+<text transform="translate(1503,3140)" font-size="8" style="fill:#8840c1">проигонорил</text>
+<text transform="translate(2384,2712)" font-size="8" style="fill:#8840c1">сту</text>
+<text transform="translate(1163,2000)" font-size="8" style="fill:#8840c1">взяла</text>
+<text transform="translate(1079,2821)" font-size="8" style="fill:#8840c1">нее</text>
+<text transform="translate(2563,1148)" font-size="8" style="fill:#8840c1">автоприцелом</text>
+<text transform="translate(2480,2949)" font-size="8" style="fill:#8840c1">убила</text>
+<text transform="translate(2122,1341)" font-size="8" style="fill:#8840c1">двоих</text>
+<text transform="translate(2054,966)" font-size="8" style="fill:#8840c1">салику</text>
+<text transform="translate(2779,1085)" font-size="8" style="fill:#8840c1">придти</text>
+<text transform="translate(858,1680)" font-size="8" style="fill:#8840c1">омон</text>
+<text transform="translate(2596,1224)" font-size="8" style="fill:#8840c1">приедет</text>
+<text transform="translate(1937,808)" font-size="8" style="fill:#8840c1">ХАХАХЧЗВХВХХВВХАХВВХВ</text>
+<text transform="translate(2309,1550) rotate(-90)" font-size="8" style="fill:#8840c1">ХХУХПХВЕХЕХАХВХХВХА</text>
+<text transform="translate(1548,1354)" font-size="8" style="fill:#8840c1">тока</text>
+<text transform="translate(2723,1097)" font-size="8" style="fill:#8840c1">домой</text>
+<text transform="translate(3248,2204)" font-size="8" style="fill:#8840c1">еду</text>
+<text transform="translate(2614,1403)" font-size="8" style="fill:#8840c1">таксиста</text>
+<text transform="translate(2648,2431)" font-size="8" style="fill:#8840c1">другим</text>
+<text transform="translate(2098,924)" font-size="8" style="fill:#8840c1">добрый</text>
+<text transform="translate(2415,3226)" font-size="8" style="fill:#8840c1">физ</text>
+<text transform="translate(1849,1816)" font-size="8" style="fill:#8840c1">долго</text>
+<text transform="translate(1696,2985)" font-size="8" style="fill:#8840c1">дохододила</text>
+<text transform="translate(3039,2717)" font-size="8" style="fill:#8840c1">отсылка</text>
+<text transform="translate(823,2025) rotate(-90)" font-size="8" style="fill:#8840c1">Мегафоновцы</text>
+<text transform="translate(2652,1595)" font-size="8" style="fill:#8840c1">гении</text>
+<text transform="translate(1138,2450)" font-size="8" style="fill:#8840c1">Спок</text>
+<text transform="translate(1959,2351)" font-size="8" style="fill:#8840c1">чёт</text>
+<text transform="translate(955,1445)" font-size="8" style="fill:#8840c1">непонятно</text>
+<text transform="translate(2502,1471) rotate(-90)" font-size="8" style="fill:#8840c1">твт</text>
+<text transform="translate(2977,2391)" font-size="8" style="fill:#8840c1">cos</text>
+<text transform="translate(3058,1996)" font-size="8" style="fill:#8840c1">альфа</text>
+<text transform="translate(3081,2416) rotate(-90)" font-size="8" style="fill:#8840c1">Некит</text>
+<text transform="translate(2525,973)" font-size="8" style="fill:#8840c1">бесючий</text>
+<text transform="translate(1079,1293)" font-size="8" style="fill:#8840c1">нормальный</text>
+<text transform="translate(2171,1769)" font-size="8" style="fill:#8840c1">перебор</text>
+<text transform="translate(1016,2422)" font-size="8" style="fill:#8840c1">Спокойно</text>
+<text transform="translate(1574,1591)" font-size="8" style="fill:#8840c1">слушаю</text>
+<text transform="translate(1772,2345) rotate(-90)" font-size="8" style="fill:#8840c1">запись</text>
+<text transform="translate(2314,3208)" font-size="8" style="fill:#8840c1">Петра</text>
+<text transform="translate(1914,2813)" font-size="8" style="fill:#8840c1">Пётр</text>
+<text transform="translate(2641,2978)" font-size="8" style="fill:#8840c1">рассказывает</text>
+<text transform="translate(1848,3151)" font-size="8" style="fill:#8840c1">Фарадея</text>
+<text transform="translate(2382,3065)" font-size="8" style="fill:#8840c1">идет</text>
+<text transform="translate(2151,854)" font-size="8" style="fill:#8840c1">выскочка</text>
+<text transform="translate(2934,2233)" font-size="8" style="fill:#8840c1">Никиты</text>
+<text transform="translate(2732,3050)" font-size="8" style="fill:#8840c1">рассказал</text>
+<text transform="translate(2613,2809)" font-size="8" style="fill:#8840c1">нокаут</text>
+<text transform="translate(1739,1709) rotate(-90)" font-size="8" style="fill:#8840c1">играем</text>
+<text transform="translate(1876,2516)" font-size="8" style="fill:#8840c1">лолой</text>
+<text transform="translate(2611,1862) rotate(-90)" font-size="8" style="fill:#8840c1">которой</text>
+<text transform="translate(3039,2054)" font-size="8" style="fill:#8840c1">лоу</text>
+<text transform="translate(902,2147) rotate(-90)" font-size="8" style="fill:#8840c1">кольта</text>
+<text transform="translate(1647,1634) rotate(-90)" font-size="8" style="fill:#8840c1">фулл</text>
+<text transform="translate(976,1421)" font-size="8" style="fill:#8840c1">промкзал</text>
+<text transform="translate(1615,2671)" font-size="8" style="fill:#8840c1">обычной</text>
+<text transform="translate(2872,1368) rotate(-90)" font-size="8" style="fill:#8840c1">атакой</text>
+<text transform="translate(2092,2853)" font-size="8" style="fill:#8840c1">ультой</text>
+<text transform="translate(2957,2776)" font-size="8" style="fill:#8840c1">проиграли</text>
+<text transform="translate(2616,2869)" font-size="8" style="fill:#8840c1">15</text>
+<text transform="translate(1981,2740)" font-size="8" style="fill:#8840c1">апреле</text>
+<text transform="translate(1179,1496) rotate(-90)" font-size="8" style="fill:#8840c1">пизлец</text>
+<text transform="translate(2108,1083)" font-size="8" style="fill:#8840c1">криворукий</text>
+<text transform="translate(2544,1629)" font-size="8" style="fill:#8840c1">орет</text>
+<text transform="translate(1290,2113) rotate(-90)" font-size="8" style="fill:#8840c1">Коала</text>
+<text transform="translate(1059,1634)" font-size="8" style="fill:#8840c1">Нита</text>
+<text transform="translate(2465,2328)" font-size="8" style="fill:#8840c1">недавно</text>
+<text transform="translate(1076,2628)" font-size="8" style="fill:#8840c1">лега</text>
+<text transform="translate(3169,1592) rotate(-90)" font-size="8" style="fill:#8840c1">гипер</text>
+<text transform="translate(1942,1947)" font-size="8" style="fill:#8840c1">булла</text>
+<text transform="translate(2890,1445) rotate(-90)" font-size="8" style="fill:#8840c1">съел</text>
+<text transform="translate(2544,1086)" font-size="8" style="fill:#8840c1">ХКХЕХАХАХСХАХАА</text>
+<text transform="translate(2082,808)" font-size="8" style="fill:#8840c1">температура</text>
+<text transform="translate(2083,987)" font-size="8" style="fill:#8840c1">Кидок</text>
+<text transform="translate(1554,1278)" font-size="8" style="fill:#8840c1">маме</text>
+<text transform="translate(3198,2444)" font-size="8" style="fill:#8840c1">папе</text>
+<text transform="translate(3199,2121)" font-size="8" style="fill:#8840c1">Салавату</text>
+<text transform="translate(2630,2985)" font-size="8" style="fill:#8840c1">рожка</text>
+<text transform="translate(2014,2768)" font-size="8" style="fill:#8840c1">бесплатных</text>
+<text transform="translate(2580,2309)" font-size="8" style="fill:#8840c1">дурак</text>
+<text transform="translate(1609,2687)" font-size="8" style="fill:#8840c1">Взял</text>
+<text transform="translate(1858,1559)" font-size="8" style="fill:#8840c1">давать</text>
+<text transform="translate(1966,2652)" font-size="8" style="fill:#8840c1">Сначала</text>
+<text transform="translate(1289,1640)" font-size="8" style="fill:#8840c1">взял</text>
+<text transform="translate(2901,1828)" font-size="8" style="fill:#8840c1">посмотреть</text>
+<text transform="translate(1861,1351)" font-size="8" style="fill:#8840c1">акции</text>
+<text transform="translate(3117,2182)" font-size="8" style="fill:#8840c1">минут</text>
+<text transform="translate(1637,1809)" font-size="8" style="fill:#8840c1">Чтобы</text>
+<text transform="translate(2423,2225)" font-size="8" style="fill:#8840c1">маке</text>
+<text transform="translate(2403,2032)" font-size="8" style="fill:#8840c1">проснулся</text>
+<text transform="translate(865,2417) rotate(-90)" font-size="8" style="fill:#8840c1">ваши</text>
+<text transform="translate(2934,2023)" font-size="8" style="fill:#8840c1">дела</text>
+<text transform="translate(3197,1897)" font-size="8" style="fill:#8840c1">зачету</text>
+<text transform="translate(1445,2602)" font-size="8" style="fill:#8840c1">готовы</text>
+<text transform="translate(1547,2236) rotate(-90)" font-size="8" style="fill:#8840c1">горло</text>
+<text transform="translate(1794,2872)" font-size="8" style="fill:#8840c1">русскому</text>
+<text transform="translate(1346,1074)" font-size="8" style="fill:#8840c1">задали</text>
+<text transform="translate(1728,1290) rotate(-90)" font-size="8" style="fill:#8840c1">выходит</text>
+<text transform="translate(1499,1150)" font-size="8" style="fill:#8840c1">лелать</text>
+<text transform="translate(2357,2133) rotate(-90)" font-size="8" style="fill:#8840c1">вместе</text>
+<text transform="translate(2696,1067)" font-size="8" style="fill:#8840c1">арсения</text>
+<text transform="translate(2376,3020)" font-size="8" style="fill:#8840c1">викп</text>
+<text transform="translate(1927,2312)" font-size="8" style="fill:#8840c1">адвокатура</text>
+<text transform="translate(2572,1680)" font-size="8" style="fill:#8840c1">должна</text>
+<text transform="translate(2983,2825)" font-size="8" style="fill:#8840c1">дв</text>
+<text transform="translate(3086,1936)" font-size="8" style="fill:#8840c1">орать</text>
+<text transform="translate(1907,1170)" font-size="8" style="fill:#8840c1">конец</text>
+<text transform="translate(1858,1123)" font-size="8" style="fill:#8840c1">класса</text>
+<text transform="translate(2205,2171)" font-size="8" style="fill:#8840c1">зачёта</text>
+<text transform="translate(1677,2560) rotate(-90)" font-size="8" style="fill:#8840c1">через</text>
+<text transform="translate(1362,1222)" font-size="8" style="fill:#8840c1">неделю</text>
+<text transform="translate(1945,2372)" font-size="8" style="fill:#8840c1">Нихуяс</text>
+<text transform="translate(1163,2676)" font-size="8" style="fill:#8840c1">ебе</text>
+<text transform="translate(2318,2872)" font-size="8" style="fill:#8840c1">подбирать</text>
+<text transform="translate(2576,1593)" font-size="8" style="fill:#8840c1">статистике</text>
+<text transform="translate(2383,2394)" font-size="8" style="fill:#8840c1">вика</text>
+<text transform="translate(2581,2826)" font-size="8" style="fill:#8840c1">пришоа</text>
+<text transform="translate(2592,2946)" font-size="8" style="fill:#8840c1">начала</text>
+<text transform="translate(2466,2517)" font-size="8" style="fill:#8840c1">петь</text>
+<text transform="translate(2880,1241)" font-size="8" style="fill:#8840c1">вмнокуроваесличо</text>
+<text transform="translate(1731,2430)" font-size="8" style="fill:#8840c1">заставлял</text>
+<text transform="translate(2976,1361)" font-size="8" style="fill:#8840c1">смысле</text>
+<text transform="translate(2361,1429)" font-size="8" style="fill:#8840c1">послезавтра</text>
+<text transform="translate(1557,1503)" font-size="8" style="fill:#8840c1">ответила</text>
+<text transform="translate(880,2169)" font-size="8" style="fill:#8840c1">иду</text>
+<text transform="translate(1349,1487)" font-size="8" style="fill:#8840c1">звтра</text>
+<text transform="translate(1529,1619)" font-size="8" style="fill:#8840c1">38</text>
+<text transform="translate(2136,2095)" font-size="8" style="fill:#8840c1">стоит</text>
+<text transform="translate(1967,1879)" font-size="8" style="fill:#8840c1">этими</text>
+<text transform="translate(2422,1532) rotate(-90)" font-size="8" style="fill:#8840c1">ХВЗЗАХАХХВЗАХ</text>
+<text transform="translate(1555,1301)" font-size="8" style="fill:#8840c1">ГОВОРИТ</text>
+<text transform="translate(2615,1844)" font-size="8" style="fill:#8840c1">Чо</text>
+<text transform="translate(2781,2439) rotate(-90)" font-size="8" style="fill:#8840c1">МАЛЬЧИКОВ</text>
+<text transform="translate(1315,1414)" font-size="8" style="fill:#8840c1">ГАРДИНЫ</text>
+<text transform="translate(1835,2388)" font-size="8" style="fill:#8840c1">СДКЛТАЬ</text>
+<text transform="translate(1758,2097)" font-size="8" style="fill:#8840c1">ХХХХАХААХАХХАХАХАХАХАХАХХА</text>
+<text transform="translate(2378,2596)" font-size="8" style="fill:#8840c1">Давайте</text>
+<text transform="translate(1501,1303) rotate(-90)" font-size="8" style="fill:#8840c1">сразу</text>
+<text transform="translate(1400,1944)" font-size="8" style="fill:#8840c1">жалюзи</text>
+<text transform="translate(2413,2586) rotate(-90)" font-size="8" style="fill:#8840c1">ебанем</text>
+<text transform="translate(3078,2211)" font-size="8" style="fill:#8840c1">Сделаем</text>
+<text transform="translate(1413,1271)" font-size="8" style="fill:#8840c1">Сами</text>
+<text transform="translate(3212,1846)" font-size="8" style="fill:#8840c1">сделаем</text>
+<text transform="translate(2384,2369)" font-size="8" style="fill:#8840c1">шторы</text>
+<text transform="translate(1374,2333)" font-size="8" style="fill:#8840c1">пола</text>
+<text transform="translate(2194,2589)" font-size="8" style="fill:#8840c1">принесу</text>
+<text transform="translate(2600,1980)" font-size="8" style="fill:#8840c1">Блэкаут</text>
+<text transform="translate(2343,2404)" font-size="8" style="fill:#8840c1">засыпали</text>
+<text transform="translate(2360,989)" font-size="8" style="fill:#8840c1">произошло</text>
+<text transform="translate(2779,3027)" font-size="8" style="fill:#8840c1">какрм</text>
+<text transform="translate(2007,2613)" font-size="8" style="fill:#8840c1">Заюыла</text>
+<text transform="translate(1294,3005)" font-size="8" style="fill:#8840c1">забыла</text>
+<text transform="translate(1150,2614)" font-size="8" style="fill:#8840c1">епта</text>
+<text transform="translate(1197,2409)" font-size="8" style="fill:#8840c1">Вчера</text>
+<text transform="translate(1124,1921) rotate(-90)" font-size="8" style="fill:#8840c1">увидела</text>
+<text transform="translate(1375,1525)" font-size="8" style="fill:#8840c1">шутник</text>
+<text transform="translate(1846,1832)" font-size="8" style="fill:#8840c1">Мб</text>
+<text transform="translate(2469,913)" font-size="8" style="fill:#8840c1">ЭВЭЭАЭЭАЭАЭЭА</text>
+<text transform="translate(2257,2191)" font-size="8" style="fill:#8840c1">рамиса</text>
+<text transform="translate(815,1896)" font-size="8" style="fill:#8840c1">пустим</text>
+<text transform="translate(917,2297)" font-size="8" style="fill:#8840c1">черти</text>
+<text transform="translate(2655,1157) rotate(-90)" font-size="8" style="fill:#8840c1">Щас</text>
+<text transform="translate(845,2319) rotate(-90)" font-size="8" style="fill:#8840c1">Кроме</text>
+<text transform="translate(2465,2104)" font-size="8" style="fill:#8840c1">кашля</text>
+<text transform="translate(2676,2175) rotate(-90)" font-size="8" style="fill:#8840c1">Эту</text>
+<text transform="translate(3001,1331)" font-size="8" style="fill:#8840c1">песню</text>
+<text transform="translate(920,1799) rotate(-90)" font-size="8" style="fill:#8840c1">слышал</text>
+<text transform="translate(2274,2222)" font-size="8" style="fill:#8840c1">рому</text>
+<text transform="translate(3098,1573)" font-size="8" style="fill:#8840c1">поют</text>
+<text transform="translate(1338,3068)" font-size="8" style="fill:#8840c1">сигнатурка</text>
+<text transform="translate(1139,2063)" font-size="8" style="fill:#8840c1">воланда</text>
+<text transform="translate(1484,1434)" font-size="8" style="fill:#8840c1">русского</text>
+<text transform="translate(2073,2685)" font-size="8" style="fill:#8840c1">ог</text>
+<text transform="translate(2652,2532)" font-size="8" style="fill:#8840c1">Лбто</text>
+<text transform="translate(2732,1594)" font-size="8" style="fill:#8840c1">выиграла</text>
+<text transform="translate(2698,1511) rotate(-90)" font-size="8" style="fill:#8840c1">лотрею</text>
+<text transform="translate(1336,2314)" font-size="8" style="fill:#8840c1">кладбище</text>
+<text transform="translate(2636,1006)" font-size="8" style="fill:#8840c1">напоминаю</text>
+<text transform="translate(2265,1679) rotate(-90)" font-size="8" style="fill:#8840c1">развалил</text>
+<text transform="translate(2367,1774)" font-size="8" style="fill:#8840c1">советский</text>
+<text transform="translate(1838,1724)" font-size="8" style="fill:#8840c1">союз</text>
+<text transform="translate(1935,1963)" font-size="8" style="fill:#8840c1">платить</text>
+<text transform="translate(1053,2513)" font-size="8" style="fill:#8840c1">копеек</text>
+<text transform="translate(2936,2258)" font-size="8" style="fill:#8840c1">мороженое</text>
+<text transform="translate(1701,3068)" font-size="8" style="fill:#8840c1">Иван</text>
+<text transform="translate(1642,950)" font-size="8" style="fill:#8840c1">восстановит</text>
+<text transform="translate(2738,2014)" font-size="8" style="fill:#8840c1">чушпанами</text>
+<text transform="translate(1168,1180)" font-size="8" style="fill:#8840c1">ладно</text>
+<text transform="translate(2785,1106)" font-size="8" style="fill:#8840c1">махмут</text>
+<text transform="translate(1161,2052)" font-size="8" style="fill:#8840c1">углам</text>
+<text transform="translate(1805,2742)" font-size="8" style="fill:#8840c1">видела</text>
+<text transform="translate(1170,2625)" font-size="8" style="fill:#8840c1">этл</text>
+<text transform="translate(1975,2812)" font-size="8" style="fill:#8840c1">специально</text>
+<text transform="translate(2211,1015)" font-size="8" style="fill:#8840c1">написано</text>
+<text transform="translate(1698,1861)" font-size="8" style="fill:#8840c1">душнила</text>
+<text transform="translate(2059,2606)" font-size="8" style="fill:#8840c1">567</text>
+<text transform="translate(1726,1424)" font-size="8" style="fill:#8840c1">пизлос</text>
+<text transform="translate(1471,2287) rotate(-90)" font-size="8" style="fill:#8840c1">Пиздес</text>
+<text transform="translate(2684,1468)" font-size="8" style="fill:#8840c1">соси</text>
+<text transform="translate(3099,1761)" font-size="8" style="fill:#8840c1">тех</text>
+<text transform="translate(3243,2254)" font-size="8" style="fill:#8840c1">сдал</text>
+<text transform="translate(1735,1635)" font-size="8" style="fill:#8840c1">сдам</text>
+<text transform="translate(1354,1512)" font-size="8" style="fill:#8840c1">даст</text>
+<text transform="translate(1182,2275)" font-size="8" style="fill:#8840c1">еблу</text>
+<text transform="translate(3115,1562) rotate(-90)" font-size="8" style="fill:#8840c1">привет</text>
+<text transform="translate(3026,1361)" font-size="8" style="fill:#8840c1">передать</text>
+<text transform="translate(3005,1284)" font-size="8" style="fill:#8840c1">прям</text>
+<text transform="translate(1628,1560)" font-size="8" style="fill:#8840c1">сатаной</text>
+<text transform="translate(2282,1444) rotate(-90)" font-size="8" style="fill:#8840c1">пизда</text>
+<text transform="translate(2953,2241)" font-size="8" style="fill:#8840c1">маши</text>
+<text transform="translate(1802,1369) rotate(-90)" font-size="8" style="fill:#8840c1">Вики</text>
+<text transform="translate(1333,3021)" font-size="8" style="fill:#8840c1">спосил</text>
+<text transform="translate(2352,2506) rotate(-90)" font-size="8" style="fill:#8840c1">Этого</text>
+<text transform="translate(1340,2031) rotate(-90)" font-size="8" style="fill:#8840c1">Врать</text>
+<text transform="translate(2957,1250)" font-size="8" style="fill:#8840c1">умеете</text>
+<text transform="translate(2817,2617)" font-size="8" style="fill:#8840c1">слишком</text>
+<text transform="translate(1141,1411)" font-size="8" style="fill:#8840c1">рассказываете</text>
+<text transform="translate(988,2706)" font-size="8" style="fill:#8840c1">оправдвыаешься</text>
+<text transform="translate(2804,1849)" font-size="8" style="fill:#c434d1">Игроман</text>
+<text transform="translate(2680,1517)" font-size="8" style="fill:#c434d1">Вике</text>
+<text transform="translate(1478,2661)" font-size="8" style="fill:#c434d1">Кииа</text>
+<text transform="translate(3020,1339)" font-size="8" style="fill:#c434d1">подумал</text>
+<text transform="translate(2073,1364)" font-size="8" style="fill:#c434d1">злись</text>
+<text transform="translate(1128,2138) rotate(-90)" font-size="8" style="fill:#c434d1">Хорошо</text>
+<text transform="translate(2053,903)" font-size="8" style="fill:#c434d1">создавай</text>
+<text transform="translate(2473,2130)" font-size="8" style="fill:#c434d1">Куда</text>
+<text transform="translate(2285,931) rotate(-90)" font-size="8" style="fill:#c434d1">вани</text>
+<text transform="translate(1913,1974)" font-size="8" style="fill:#c434d1">Пожалуйста</text>
+<text transform="translate(2856,1786)" font-size="8" style="fill:#c434d1">Найду</text>
+<text transform="translate(1234,2812) rotate(-90)" font-size="8" style="fill:#c434d1">Ниче</text>
+<text transform="translate(2414,3166)" font-size="8" style="fill:#c434d1">понятно</text>
+<text transform="translate(3133,2203)" font-size="8" style="fill:#c434d1">Лучше</text>
+<text transform="translate(1363,2406)" font-size="8" style="fill:#c434d1">исправляла</text>
+<text transform="translate(1360,1471)" font-size="8" style="fill:#c434d1">АААХАХАХВХВХВХ</text>
+<text transform="translate(2224,2096)" font-size="8" style="fill:#c434d1">АХАХАХВВХВВХВХВВ</text>
+<text transform="translate(960,1911)" font-size="8" style="fill:#c434d1">Заходи</text>
+<text transform="translate(1936,1954)" font-size="8" style="fill:#c434d1">Научился</text>
+<text transform="translate(1147,2548)" font-size="8" style="fill:#c434d1">Одновременно</text>
+<text transform="translate(1811,2659)" font-size="8" style="fill:#c434d1">Играйте</text>
+<text transform="translate(1884,1096)" font-size="8" style="fill:#c434d1">время</text>
+<text transform="translate(1736,2871)" font-size="8" style="fill:#c434d1">говоришь</text>
+<text transform="translate(1690,2212)" font-size="8" style="fill:#c434d1">Седня</text>
+<text transform="translate(1420,3121)" font-size="8" style="fill:#c434d1">Просто</text>
+<text transform="translate(1740,2216)" font-size="8" style="fill:#c434d1">Кншн</text>
+<text transform="translate(1800,2883)" font-size="8" style="fill:#c434d1">Любой</text>
+<text transform="translate(1307,1567)" font-size="8" style="fill:#c434d1">проверял</text>
+<text transform="translate(2053,2694)" font-size="8" style="fill:#c434d1">Ьам</text>
+<text transform="translate(2718,2894)" font-size="8" style="fill:#c434d1">зато</text>
+<text transform="translate(2469,1772)" font-size="8" style="fill:#c434d1">шахта</text>
+<text transform="translate(2963,2857)" font-size="8" style="fill:#c434d1">модно</text>
+<text transform="translate(2649,1278)" font-size="8" style="fill:#c434d1">Динамит</text>
+<text transform="translate(1043,1319)" font-size="8" style="fill:#c434d1">забрал</text>
+<text transform="translate(2229,3074)" font-size="8" style="fill:#c434d1">Молодес</text>
+<text transform="translate(2199,1821)" font-size="8" style="fill:#c434d1">Нашего</text>
+<text transform="translate(1038,2658)" font-size="8" style="fill:#c434d1">редкое</text>
+<text transform="translate(1138,1923)" font-size="8" style="fill:#c434d1">явление</text>
+<text transform="translate(2521,3037)" font-size="8" style="fill:#c434d1">шансом</text>
+<text transform="translate(1759,2345) rotate(-90)" font-size="8" style="fill:#c434d1">85</text>
+<text transform="translate(1653,1213)" font-size="8" style="fill:#c434d1">54</text>
+<text transform="translate(1974,2097)" font-size="8" style="fill:#c434d1">красил</text>
+<text transform="translate(2323,2465)" font-size="8" style="fill:#c434d1">пародирую</text>
+<text transform="translate(2349,2078)" font-size="8" style="fill:#c434d1">конч</text>
+<text transform="translate(1152,1749)" font-size="8" style="fill:#c434d1">джинсы</text>
+<text transform="translate(1995,2350)" font-size="8" style="fill:#c434d1">вовы</text>
+<text transform="translate(2095,2944)" font-size="8" style="fill:#c434d1">Точно</text>
+<text transform="translate(1674,1223) rotate(-90)" font-size="8" style="fill:#c434d1">садике</text>
+<text transform="translate(2979,1709)" font-size="8" style="fill:#c434d1">Ладно</text>
+<text transform="translate(2307,2452)" font-size="8" style="fill:#c434d1">отвечать</text>
+<text transform="translate(1534,3185)" font-size="8" style="fill:#c434d1">ответить</text>
+<text transform="translate(2441,3038)" font-size="8" style="fill:#c434d1">ахахааххаха</text>
+<text transform="translate(2534,1592) rotate(-90)" font-size="8" style="fill:#c434d1">когла</text>
+<text transform="translate(2062,2712)" font-size="8" style="fill:#c434d1">куда</text>
+<text transform="translate(2769,1583)" font-size="8" style="fill:#c434d1">Скинь</text>
+<text transform="translate(1071,1945)" font-size="8" style="fill:#c434d1">скрин</text>
+<text transform="translate(1780,901)" font-size="8" style="fill:#c434d1">справа</text>
+<text transform="translate(2471,2293) rotate(-90)" font-size="8" style="fill:#c434d1">кнопка</text>
+<text transform="translate(2334,1338)" font-size="8" style="fill:#c434d1">заготовки</text>
+<text transform="translate(1314,1754)" font-size="8" style="fill:#c434d1">нажми</text>
+<text transform="translate(1746,2256)" font-size="8" style="fill:#c434d1">выберешь</text>
+<text transform="translate(2062,3188) rotate(-90)" font-size="8" style="fill:#c434d1">Решай</text>
+<text transform="translate(807,2043) rotate(-90)" font-size="8" style="fill:#c434d1">Заходите</text>
+<text transform="translate(2597,944)" font-size="8" style="fill:#c434d1">кот</text>
+<text transform="translate(2612,2597) rotate(-90)" font-size="8" style="fill:#c434d1">рюкзак</text>
+<text transform="translate(1665,3230)" font-size="8" style="fill:#c434d1">залез</text>
+<text transform="translate(2584,3017)" font-size="8" style="fill:#c434d1">Круто</text>
+<text transform="translate(1349,1043)" font-size="8" style="fill:#c434d1">надобыло</text>
+<text transform="translate(2964,1721)" font-size="8" style="fill:#c434d1">Эмз</text>
+<text transform="translate(1213,1640)" font-size="8" style="fill:#c434d1">Питер</text>
+<text transform="translate(1452,1997)" font-size="8" style="fill:#c434d1">паркер</text>
+<text transform="translate(2698,2736)" font-size="8" style="fill:#c434d1">Кореша</text>
+<text transform="translate(1437,3106)" font-size="8" style="fill:#c434d1">Откуда</text>
+<text transform="translate(1073,2614)" font-size="8" style="fill:#c434d1">Рано</text>
+<text transform="translate(2507,2758)" font-size="8" style="fill:#c434d1">свой</text>
+<text transform="translate(2117,2837)" font-size="8" style="fill:#c434d1">бизнес</text>
+<text transform="translate(2082,1333)" font-size="8" style="fill:#c434d1">рекламу</text>
+<text transform="translate(1113,2199) rotate(-90)" font-size="8" style="fill:#c434d1">мегафона</text>
+<text transform="translate(1890,1078)" font-size="8" style="fill:#c434d1">дзюбой</text>
+<text transform="translate(2732,1998)" font-size="8" style="fill:#c434d1">Ааххахах</text>
+<text transform="translate(2275,885)" font-size="8" style="fill:#c434d1">скол</text>
+<text transform="translate(2586,2184) rotate(-90)" font-size="8" style="fill:#c434d1">ерс</text>
+<text transform="translate(1435,1827)" font-size="8" style="fill:#c434d1">олд</text>
+<text transform="translate(1872,2529)" font-size="8" style="fill:#c434d1">напиши</text>
+<text transform="translate(992,2236)" font-size="8" style="fill:#c434d1">играли</text>
+<text transform="translate(2930,2889)" font-size="8" style="fill:#c434d1">филип</text>
+<text transform="translate(2481,944)" font-size="8" style="fill:#c434d1">Посмотри</text>
+<text transform="translate(1649,926)" font-size="8" style="fill:#c434d1">пропал</text>
+<text transform="translate(1387,1591)" font-size="8" style="fill:#c434d1">Пасхалко</text>
+<text transform="translate(2527,2413)" font-size="8" style="fill:#c434d1">пасхалко</text>
+<text transform="translate(1744,2248)" font-size="8" style="fill:#c434d1">успею</text>
+<text transform="translate(3139,1741) rotate(-90)" font-size="8" style="fill:#c434d1">Про</text>
+<text transform="translate(2269,2626)" font-size="8" style="fill:#c434d1">молодёжь</text>
+<text transform="translate(1632,3222)" font-size="8" style="fill:#c434d1">рассказывали</text>
+<text transform="translate(2856,2790)" font-size="8" style="fill:#c434d1">Огэ</text>
+<text transform="translate(1494,1159)" font-size="8" style="fill:#c434d1">решать</text>
+<text transform="translate(2015,2168) rotate(-90)" font-size="8" style="fill:#c434d1">57</text>
+<text transform="translate(2680,2173)" font-size="8" style="fill:#c434d1">балл</text>
+<text transform="translate(1157,2393)" font-size="8" style="fill:#c434d1">шк</text>
+<text transform="translate(2079,976)" font-size="8" style="fill:#c434d1">идёте</text>
+<text transform="translate(2227,2052) rotate(-90)" font-size="8" style="fill:#c434d1">Саххахахахахаахахахаххаазахахсхахс</text>
+<text transform="translate(2015,2881) rotate(-90)" font-size="8" style="fill:#c434d1">Исправил</text>
+<text transform="translate(2968,2381)" font-size="8" style="fill:#c434d1">вой</text>
+<text transform="translate(1867,2557)" font-size="8" style="fill:#c434d1">подходит</text>
+<text transform="translate(1648,2816)" font-size="8" style="fill:#c434d1">посылал</text>
+<text transform="translate(1158,2442) rotate(-90)" font-size="8" style="fill:#c434d1">тем</text>
+<text transform="translate(2381,2688)" font-size="8" style="fill:#e026ac">Ставлю</text>
+<text transform="translate(1149,1563)" font-size="8" style="fill:#e026ac">свои</text>
+<text transform="translate(2605,2852)" font-size="8" style="fill:#e026ac">выигрыш</text>
+<text transform="translate(3095,1441)" font-size="8" style="fill:#e026ac">сделал</text>
+<text transform="translate(2196,3029)" font-size="8" style="fill:#e026ac">Коммунисты</text>
+<text transform="translate(1803,831)" font-size="8" style="fill:#e026ac">виноваты</text>
+<text transform="translate(1031,2772)" font-size="8" style="fill:#e026ac">играет</text>
+<text transform="translate(2955,1678)" font-size="8" style="fill:#e026ac">Додумается</text>
+<text transform="translate(1999,891) rotate(-90)" font-size="8" style="fill:#e026ac">ооо</text>
+<text transform="translate(2098,1769)" font-size="8" style="fill:#e026ac">Сильно</text>
+<text transform="translate(2269,2026)" font-size="8" style="fill:#e026ac">коммунистов</text>
+<text transform="translate(1057,1628) rotate(-90)" font-size="8" style="fill:#e026ac">итоге</text>
+<text transform="translate(2407,2252)" font-size="8" style="fill:#e026ac">Понял</text>
+<text transform="translate(1011,1360)" font-size="8" style="fill:#e026ac">скачаю</text>
+<text transform="translate(3167,2439) rotate(-90)" font-size="8" style="fill:#e026ac">этом</text>
+<text transform="translate(1545,2943) rotate(-90)" font-size="8" style="fill:#e026ac">давно</text>
+<text transform="translate(1652,959)" font-size="8" style="fill:#e026ac">успокойся</text>
+<text transform="translate(1839,2790)" font-size="8" style="fill:#e026ac">порция</text>
+<text transform="translate(1876,1150)" font-size="8" style="fill:#e026ac">Тимур</text>
+<text transform="translate(3193,2415)" font-size="8" style="fill:#e026ac">говорил</text>
+<text transform="translate(2482,2187) rotate(-90)" font-size="8" style="fill:#e026ac">Случайно</text>
+<text transform="translate(2662,2186)" font-size="8" style="fill:#e026ac">Мисклик</text>
+<text transform="translate(3246,2158)" font-size="8" style="fill:#e026ac">Доброе</text>
+<text transform="translate(1508,2870)" font-size="8" style="fill:#e026ac">поставили</text>
+<text transform="translate(2576,2816)" font-size="8" style="fill:#e026ac">Володя</text>
+<text transform="translate(1562,1364)" font-size="8" style="fill:#e026ac">дебил</text>
+<text transform="translate(2475,2116)" font-size="8" style="fill:#e026ac">Стою</text>
+<text transform="translate(1239,2505)" font-size="8" style="fill:#e026ac">жду</text>
+<text transform="translate(1779,916)" font-size="8" style="fill:#e026ac">доброе</text>
+<text transform="translate(2929,2803)" font-size="8" style="fill:#e026ac">большое</text>
+<text transform="translate(2064,3082)" font-size="8" style="fill:#e026ac">твоё</text>
+<text transform="translate(1833,1263)" font-size="8" style="fill:#e026ac">др</text>
+<text transform="translate(2223,3180)" font-size="8" style="fill:#e026ac">пойти</text>
+<text transform="translate(2372,2066)" font-size="8" style="fill:#e026ac">твой</text>
+<text transform="translate(2207,2108)" font-size="8" style="fill:#e026ac">счет</text>
+<text transform="translate(2333,2921)" font-size="8" style="fill:#e026ac">ищут</text>
+<text transform="translate(2272,3264)" font-size="8" style="fill:#e026ac">человека</text>
+<text transform="translate(1772,953)" font-size="8" style="fill:#e026ac">который</text>
+<text transform="translate(1322,1184)" font-size="8" style="fill:#e026ac">тупо</text>
+<text transform="translate(1586,3140)" font-size="8" style="fill:#e026ac">лежать</text>
+<text transform="translate(1195,2012)" font-size="8" style="fill:#e026ac">гробу</text>
+<text transform="translate(2748,1218)" font-size="8" style="fill:#e026ac">издавать</text>
+<text transform="translate(2253,2210)" font-size="8" style="fill:#e026ac">страшные</text>
+<text transform="translate(1145,2873)" font-size="8" style="fill:#e026ac">звуки</text>
+<text transform="translate(1538,1516)" font-size="8" style="fill:#e026ac">Найдена</text>
+<text transform="translate(1959,1553) rotate(-90)" font-size="8" style="fill:#e026ac">идеальная</text>
+<text transform="translate(3170,2400)" font-size="8" style="fill:#e026ac">работа</text>
+<text transform="translate(927,1509)" font-size="8" style="fill:#e026ac">сходить</text>
+<text transform="translate(2412,2709)" font-size="8" style="fill:#e026ac">ешь</text>
+<text transform="translate(1661,2575) rotate(-90)" font-size="8" style="fill:#e026ac">Жаль</text>
+<text transform="translate(1066,2452)" font-size="8" style="fill:#e026ac">кушать</text>
+<text transform="translate(2818,1316)" font-size="8" style="fill:#e026ac">смотреть</text>
+<text transform="translate(2375,2348)" font-size="8" style="fill:#e026ac">виноват</text>
+<text transform="translate(2394,2724)" font-size="8" style="fill:#e026ac">Капей</text>
+<text transform="translate(1360,2355)" font-size="8" style="fill:#e026ac">заново</text>
+<text transform="translate(2769,1120)" font-size="8" style="fill:#e026ac">Приятного</text>
+<text transform="translate(1787,2315) rotate(-90)" font-size="8" style="fill:#e026ac">портал</text>
+<text transform="translate(2901,2220) rotate(-90)" font-size="8" style="fill:#e026ac">пирамиду</text>
+<text transform="translate(1892,2003)" font-size="8" style="fill:#e026ac">пирамиде</text>
+<text transform="translate(1078,2810) rotate(-90)" font-size="8" style="fill:#e026ac">взрыва</text>
+<text transform="translate(1833,1669)" font-size="8" style="fill:#e026ac">твоего</text>
+<text transform="translate(1737,1614)" font-size="8" style="fill:#e026ac">один</text>
+<text transform="translate(1719,1989) rotate(-90)" font-size="8" style="fill:#e026ac">коммунист</text>
+<text transform="translate(2101,2936)" font-size="8" style="fill:#e026ac">знаем</text>
+<text transform="translate(2549,1078)" font-size="8" style="fill:#e026ac">Коммунист</text>
+<text transform="translate(2474,2621)" font-size="8" style="fill:#e026ac">порадируй</text>
+<text transform="translate(2446,3211)" font-size="8" style="fill:#e026ac">Хотел</text>
+<text transform="translate(2331,2929)" font-size="8" style="fill:#e026ac">другому</text>
+<text transform="translate(1381,1171) rotate(-90)" font-size="8" style="fill:#e026ac">короче</text>
+<text transform="translate(2839,2761)" font-size="8" style="fill:#e026ac">физре</text>
+<text transform="translate(2537,2293)" font-size="8" style="fill:#e026ac">матах</text>
+<text transform="translate(1865,2505)" font-size="8" style="fill:#e026ac">приходит</text>
+<text transform="translate(1811,863)" font-size="8" style="fill:#e026ac">вова</text>
+<text transform="translate(3049,2042)" font-size="8" style="fill:#e026ac">наорал</text>
+<text transform="translate(3068,2361)" font-size="8" style="fill:#e026ac">Назвал</text>
+<text transform="translate(2896,1510)" font-size="8" style="fill:#e026ac">дураком</text>
+<text transform="translate(2345,2026)" font-size="8" style="fill:#e026ac">Богдан</text>
+<text transform="translate(2991,2684)" font-size="8" style="fill:#e026ac">поддержал</text>
+<text transform="translate(2580,2298)" font-size="8" style="fill:#e026ac">матов</text>
+<text transform="translate(2710,2072)" font-size="8" style="fill:#e026ac">вернешь</text>
+<text transform="translate(1641,2654)" font-size="8" style="fill:#e026ac">Мансион</text>
+<text transform="translate(2341,2967)" font-size="8" style="fill:#e026ac">складе</text>
+<text transform="translate(1032,2737)" font-size="8" style="fill:#e026ac">Ozon</text>
+<text transform="translate(1294,2043)" font-size="8" style="fill:#e026ac">нашли</text>
+<text transform="translate(1145,1193)" font-size="8" style="fill:#e026ac">наркотиков</text>
+<text transform="translate(1487,944)" font-size="8" style="fill:#e026ac">ходе</text>
+<text transform="translate(3087,2091)" font-size="8" style="fill:#e026ac">обысков</text>
+<text transform="translate(1713,2583) rotate(-90)" font-size="8" style="fill:#e026ac">сортировочном</text>
+<text transform="translate(2037,1584)" font-size="8" style="fill:#e026ac">центре</text>
+<text transform="translate(2321,2901)" font-size="8" style="fill:#e026ac">силовики</text>
+<text transform="translate(1630,2034)" font-size="8" style="fill:#e026ac">изъяли</text>
+<text transform="translate(3044,1985)" font-size="8" style="fill:#e026ac">десятком</text>
+<text transform="translate(1565,1338)" font-size="8" style="fill:#e026ac">пакетиков</text>
+<text transform="translate(3026,2653)" font-size="8" style="fill:#e026ac">внутри</text>
+<text transform="translate(998,2478)" font-size="8" style="fill:#e026ac">вещество</text>
+<text transform="translate(1887,1808)" font-size="8" style="fill:#e026ac">бежевого</text>
+<text transform="translate(1365,3088)" font-size="8" style="fill:#e026ac">цвета</text>
+<text transform="translate(916,1874)" font-size="8" style="fill:#e026ac">Экспертиза</text>
+<text transform="translate(2966,2460) rotate(-90)" font-size="8" style="fill:#e026ac">показала</text>
+<text transform="translate(2353,2384)" font-size="8" style="fill:#e026ac">амфетамин</text>
+<text transform="translate(1687,2012)" font-size="8" style="fill:#e026ac">посылки</text>
+<text transform="translate(2940,2200)" font-size="8" style="fill:#e026ac">хватало</text>
+<text transform="translate(1405,1307)" font-size="8" style="fill:#e026ac">Зачет</text>
+<text transform="translate(2330,2887)" font-size="8" style="fill:#e026ac">Можете</text>
+<text transform="translate(1359,2303)" font-size="8" style="fill:#e026ac">пж</text>
+<text transform="translate(1573,961)" font-size="8" style="fill:#e026ac">сказать</text>
+<text transform="translate(2578,1709)" font-size="8" style="fill:#e026ac">формулу</text>
+<text transform="translate(2354,2438)" font-size="8" style="fill:#e026ac">поток</text>
+<text transform="translate(2470,2788)" font-size="8" style="fill:#e026ac">магнитной</text>
+<text transform="translate(2457,2612)" font-size="8" style="fill:#e026ac">индукции</text>
+<text transform="translate(1144,1804) rotate(-90)" font-size="8" style="fill:#e026ac">Артем</text>
+<text transform="translate(2838,2779)" font-size="8" style="fill:#e026ac">Ошибки</text>
+<text transform="translate(2123,2604)" font-size="8" style="fill:#e026ac">совершают</text>
+<text transform="translate(1460,2711) rotate(-90)" font-size="8" style="fill:#e026ac">Задачи</text>
+<text transform="translate(1477,951)" font-size="8" style="fill:#e026ac">решали</text>
+<text transform="translate(1592,1236)" font-size="8" style="fill:#e026ac">вишней</text>
+<text transform="translate(3156,2391)" font-size="8" style="fill:#e026ac">возможно</text>
+<text transform="translate(2791,2480) rotate(-90)" font-size="8" style="fill:#e026ac">завещание</text>
+<text transform="translate(2934,1987)" font-size="8" style="fill:#e026ac">Мелочь</text>
+<text transform="translate(1227,2753)" font-size="8" style="fill:#e026ac">брату</text>
+<text transform="translate(2236,3085)" font-size="8" style="fill:#e026ac">классном</text>
+<text transform="translate(1946,864)" font-size="8" style="fill:#e026ac">часу</text>
+<text transform="translate(2135,1220)" font-size="8" style="fill:#e026ac">подробнее</text>
+<text transform="translate(2690,1763)" font-size="8" style="fill:#e026ac">квартиру</text>
+<text transform="translate(1565,2987)" font-size="8" style="fill:#e026ac">упадут</text>
+<text transform="translate(2520,2946)" font-size="8" style="fill:#e026ac">эпика</text>
+<text transform="translate(2516,1428)" font-size="8" style="fill:#e026ac">Нифига</text>
+<text transform="translate(2891,1416)" font-size="8" style="fill:#e026ac">чей</text>
+<text transform="translate(1835,1715)" font-size="8" style="fill:#e026ac">Поздно</text>
+<text transform="translate(2753,1207)" font-size="8" style="fill:#e026ac">кажется</text>
+<text transform="translate(987,2226)" font-size="8" style="fill:#e026ac">вместо</text>
+<text transform="translate(1467,2821)" font-size="8" style="fill:#e026ac">поставмо</text>
+<text transform="translate(1413,1773)" font-size="8" style="fill:#e026ac">Восьмилетний</text>
+<text transform="translate(3227,2264)" font-size="8" style="fill:#e026ac">мальчик</text>
+<text transform="translate(2116,878) rotate(-90)" font-size="8" style="fill:#e026ac">помог</text>
+<text transform="translate(2023,1591)" font-size="8" style="fill:#e026ac">перевести</text>
+<text transform="translate(1534,1485)" font-size="8" style="fill:#e026ac">телефона</text>
+<text transform="translate(1330,2321)" font-size="8" style="fill:#e026ac">400</text>
+<text transform="translate(2082,2049)" font-size="8" style="fill:#e026ac">незнакомым</text>
+<text transform="translate(2933,2073)" font-size="8" style="fill:#e026ac">людям</text>
+<text transform="translate(1009,2743)" font-size="8" style="fill:#e026ac">интернете</text>
+<text transform="translate(953,1461)" font-size="8" style="fill:#e026ac">мальчику</text>
+<text transform="translate(1018,1976)" font-size="8" style="fill:#e026ac">пообещали</text>
+<text transform="translate(1937,1936)" font-size="8" style="fill:#e026ac">бесплатные</text>
+<text transform="translate(2617,975)" font-size="8" style="fill:#e026ac">промокоды</text>
+<text transform="translate(1121,2291)" font-size="8" style="fill:#e026ac">игры</text>
+<text transform="translate(817,1939)" font-size="8" style="fill:#e026ac">Standoff</text>
+<text transform="translate(1768,1016)" font-size="8" style="fill:#e026ac">нужно</text>
+<text transform="translate(2122,2896)" font-size="8" style="fill:#e026ac">папы</text>
+<text transform="translate(2055,2530)" font-size="8" style="fill:#e026ac">сфотографировать</text>
+<text transform="translate(1969,3079)" font-size="8" style="fill:#e026ac">стол</text>
+<text transform="translate(3212,1723)" font-size="8" style="fill:#e026ac">затем</text>
+<text transform="translate(2999,1913)" font-size="8" style="fill:#e026ac">убедили</text>
+<text transform="translate(2129,2885) rotate(-90)" font-size="8" style="fill:#e026ac">дать</text>
+<text transform="translate(1849,1489) rotate(-90)" font-size="8" style="fill:#e026ac">пароли</text>
+<text transform="translate(1887,1060)" font-size="8" style="fill:#e026ac">приложений</text>
+<text transform="translate(2670,2501) rotate(-90)" font-size="8" style="fill:#e026ac">Сбербанк</text>
+<text transform="translate(2105,1895) rotate(-90)" font-size="8" style="fill:#e026ac">МКБ</text>
+<text transform="translate(1601,2096)" font-size="8" style="fill:#e026ac">почистить</text>
+<text transform="translate(1935,851)" font-size="8" style="fill:#e026ac">вирусы</text>
+<text transform="translate(1867,2490)" font-size="8" style="fill:#e026ac">Получив</text>
+<text transform="translate(2185,1312)" font-size="8" style="fill:#e026ac">доступ</text>
+<text transform="translate(805,1914)" font-size="8" style="fill:#e026ac">мошенники</text>
+<text transform="translate(2369,3041)" font-size="8" style="fill:#e026ac">перевели</text>
+<text transform="translate(1027,1331)" font-size="8" style="fill:#e026ac">себе</text>
+<text transform="translate(2140,2393)" font-size="8" style="fill:#e026ac">42</text>
+<text transform="translate(1444,1719) rotate(-90)" font-size="8" style="fill:#e026ac">тысячи</text>
+<text transform="translate(2534,1604)" font-size="8" style="fill:#e026ac">одного</text>
+<text transform="translate(2737,1819)" font-size="8" style="fill:#e026ac">счёта</text>
+<text transform="translate(1867,2496)" font-size="8" style="fill:#e026ac">женщины</text>
+<text transform="translate(1294,2578) rotate(-90)" font-size="8" style="fill:#e026ac">310</text>
+<text transform="translate(2391,880)" font-size="8" style="fill:#e026ac">другого</text>
+<text transform="translate(3199,1751)" font-size="8" style="fill:#e026ac">@bankser</text>
+<text transform="translate(2984,2541) rotate(-90)" font-size="8" style="fill:#e026ac">группу</text>
+<text transform="translate(2253,1315)" font-size="8" style="fill:#e026ac">пойдёт</text>
+<text transform="translate(2612,1503)" font-size="8" style="fill:#e026ac">Прокурор</text>
+<text transform="translate(1542,1534)" font-size="8" style="fill:#e026ac">прокурором</text>
+<text transform="translate(2090,2943) rotate(-90)" font-size="8" style="fill:#e026ac">хоят</text>
+<text transform="translate(2675,2927)" font-size="8" style="fill:#e026ac">стать</text>
+<text transform="translate(1430,2511)" font-size="8" style="fill:#e026ac">Загружалось</text>
+<text transform="translate(1164,1169)" font-size="8" style="fill:#e026ac">Бывает</text>
+<text transform="translate(2383,2817)" font-size="8" style="fill:#e026ac">Заставил</text>
+<text transform="translate(1621,2822)" font-size="8" style="fill:#e026ac">классницу</text>
+<text transform="translate(2552,1478) rotate(-90)" font-size="8" style="fill:#e026ac">поднять</text>
+<text transform="translate(2095,2295)" font-size="8" style="fill:#e026ac">вещь</text>
+<text transform="translate(1468,957)" font-size="8" style="fill:#e026ac">Понять</text>
+<text transform="translate(2620,1364) rotate(-90)" font-size="8" style="fill:#e026ac">Обжимался</text>
+<text transform="translate(1430,1732)" font-size="8" style="fill:#e026ac">школе</text>
+<text transform="translate(1441,1343)" font-size="8" style="fill:#e026ac">шарю</text>
+<text transform="translate(1903,1553)" font-size="8" style="fill:#e026ac">думал</text>
+<text transform="translate(2282,1066) rotate(-90)" font-size="8" style="fill:#e026ac">изменения</text>
+<text transform="translate(1581,3149)" font-size="8" style="fill:#e026ac">Нормальные</text>
+<text transform="translate(2521,3188)" font-size="8" style="fill:#e026ac">зачет</text>
+<text transform="translate(2929,2876)" font-size="8" style="fill:#e026ac">понял</text>
+<text transform="translate(2780,2483) rotate(-90)" font-size="8" style="fill:#e026ac">Скажу</text>
+<text transform="translate(1158,2420)" font-size="8" style="fill:#e026ac">болел</text>
+<text transform="translate(3055,2061)" font-size="8" style="fill:#e026ac">Скиньте</text>
+<text transform="translate(1710,996)" font-size="8" style="fill:#e026ac">зачёт</text>
+<text transform="translate(2183,1756) rotate(-90)" font-size="8" style="fill:#e026ac">докопается</text>
+<text transform="translate(2946,1616)" font-size="8" style="fill:#e026ac">записку</text>
+<text transform="translate(1816,1404) rotate(-90)" font-size="8" style="fill:#e026ac">много</text>
+<text transform="translate(1758,2516) rotate(-90)" font-size="8" style="fill:#e026ac">вруны</text>
+<text transform="translate(2564,1801) rotate(-90)" font-size="8" style="fill:#ef1564">Могу</text>
+<text transform="translate(2894,2572)" font-size="8" style="fill:#ef1564">зависит</text>
+<text transform="translate(1204,2225)" font-size="8" style="fill:#ef1564">кииы</text>
+<text transform="translate(1183,2900)" font-size="8" style="fill:#ef1564">В0ГВХХАГАХГГХАХГ</text>
+<text transform="translate(2863,2095)" font-size="8" style="fill:#ef1564">Заебца</text>
+<text transform="translate(2982,1297)" font-size="8" style="fill:#ef1564">недолго</text>
+<text transform="translate(1281,2024)" font-size="8" style="fill:#ef1564">Выйдет</text>
+<text transform="translate(1072,2739)" font-size="8" style="fill:#ef1564">Скоро</text>
+<text transform="translate(1969,892) rotate(-90)" font-size="8" style="fill:#ef1564">Ащик</text>
+<text transform="translate(2253,2301)" font-size="8" style="fill:#ef1564">аизду</text>
+<text transform="translate(2401,914)" font-size="8" style="fill:#ef1564">Большими</text>
+<text transform="translate(1210,2232)" font-size="8" style="fill:#ef1564">буквми</text>
+<text transform="translate(1680,1559)" font-size="8" style="fill:#ef1564">ХАХАХВВХВХВХВ</text>
+<text transform="translate(1395,1950)" font-size="8" style="fill:#ef1564">ХВХАХАПХСЧА</text>
+<text transform="translate(2534,2382)" font-size="8" style="fill:#ef1564">Заебись</text>
+<text transform="translate(2055,922)" font-size="8" style="fill:#ef1564">мелким</text>
+<text transform="translate(1627,2661)" font-size="8" style="fill:#ef1564">нахуярили</text>
+<text transform="translate(1160,2377) rotate(-90)" font-size="8" style="fill:#ef1564">Выбирайте</text>
+<text transform="translate(1958,3292)" font-size="8" style="fill:#ef1564">заходтть</text>
+<text transform="translate(1354,3075)" font-size="8" style="fill:#ef1564">Нормсстк</text>
+<text transform="translate(1775,960)" font-size="8" style="fill:#ef1564">сакуры</text>
+<text transform="translate(2444,1938)" font-size="8" style="fill:#ef1564">ушли</text>
+<text transform="translate(1356,1232)" font-size="8" style="fill:#ef1564">ХАХВХАХВХВХЧХА</text>
+<text transform="translate(896,1567)" font-size="8" style="fill:#ef1564">хахсхвсхвхсчхсблят</text>
+<text transform="translate(2237,2131)" font-size="8" style="fill:#ef1564">Жа</text>
+<text transform="translate(2461,1383)" font-size="8" style="fill:#ef1564">постоянно</text>
+<text transform="translate(1525,2811)" font-size="8" style="fill:#ef1564">нахдощиь</text>
+<text transform="translate(1824,3269)" font-size="8" style="fill:#ef1564">овцу</text>
+<text transform="translate(1190,2239)" font-size="8" style="fill:#ef1564">заскринил</text>
+<text transform="translate(1018,2666)" font-size="8" style="fill:#ef1564">Ахутеь</text>
+<text transform="translate(2576,2527) rotate(-90)" font-size="8" style="fill:#ef1564">ХАХПХВХПХВП</text>
+<text transform="translate(1610,2026)" font-size="8" style="fill:#ef1564">ХВХПЖЖАБЫЭ</text>
+<text transform="translate(1167,1714)" font-size="8" style="fill:#ef1564">Пора</text>
+<text transform="translate(2433,1139) rotate(-90)" font-size="8" style="fill:#ef1564">ХВХАХЭЧСЭЧВХВХААХА</text>
+<text transform="translate(1354,1790) rotate(-90)" font-size="8" style="fill:#ef1564">СУКХАХВХХВХВВХАХСС</text>
+<text transform="translate(1471,2156) rotate(-90)" font-size="8" style="fill:#ef1564">ржет</text>
+<text transform="translate(1550,2176) rotate(-90)" font-size="8" style="fill:#ef1564">ХЫХАХВХХААХАХХВХАА</text>
+<text transform="translate(2203,3005)" font-size="8" style="fill:#ef1564">Прогулки</text>
+<text transform="translate(2438,3145)" font-size="8" style="fill:#ef1564">воде</text>
+<text transform="translate(2627,1355) rotate(-90)" font-size="8" style="fill:#ef1564">Ждем</text>
+<text transform="translate(1445,2042)" font-size="8" style="fill:#ef1564">Ага</text>
+<text transform="translate(1779,934)" font-size="8" style="fill:#ef1564">Пмзднц</text>
+<text transform="translate(3113,2652)" font-size="8" style="fill:#ef1564">Себе</text>
+<text transform="translate(2409,3137)" font-size="8" style="fill:#ef1564">захотел</text>
+<text transform="translate(1752,2268)" font-size="8" style="fill:#ef1564">оригтнал</text>
+<text transform="translate(2395,2541)" font-size="8" style="fill:#ef1564">Салик</text>
+<text transform="translate(1512,1589)" font-size="8" style="fill:#ef1564">отпищди</text>
+<text transform="translate(2517,2748) rotate(-90)" font-size="8" style="fill:#ef1564">Харош</text>
+</svg>

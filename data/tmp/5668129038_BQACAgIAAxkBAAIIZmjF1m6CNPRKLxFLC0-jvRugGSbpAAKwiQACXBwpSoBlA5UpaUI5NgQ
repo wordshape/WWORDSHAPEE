@@ -1,0 +1,7462 @@
+{
+ "name": "Арсения",
+ "type": "personal_chat",
+ "id": 1269246406,
+ "messages": [
+  {
+   "id": 348272,
+   "type": "message",
+   "date": "2025-03-18T06:53:55",
+   "date_unixtime": "1742270035",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "С др",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "С др"
+    }
+   ]
+  },
+  {
+   "id": 348276,
+   "type": "message",
+   "date": "2025-03-18T07:17:07",
+   "date_unixtime": "1742271427",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "спасибо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "спасибо"
+    }
+   ]
+  },
+  {
+   "id": 348449,
+   "type": "message",
+   "date": "2025-03-18T16:28:13",
+   "date_unixtime": "1742304493",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Как создать стик прем который на фон в профиле пойдет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Как создать стик прем который на фон в профиле пойдет"
+    }
+   ]
+  },
+  {
+   "id": 348450,
+   "type": "message",
+   "date": "2025-03-18T16:32:33",
+   "date_unixtime": "1742304753",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я могу те создать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я могу те создать"
+    }
+   ]
+  },
+  {
+   "id": 348451,
+   "type": "message",
+   "date": "2025-03-18T16:39:45",
+   "date_unixtime": "1742305185",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Топ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Топ"
+    }
+   ]
+  },
+  {
+   "id": 348452,
+   "type": "message",
+   "date": "2025-03-18T16:39:54",
+   "date_unixtime": "1742305194",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 8522,
+   "width": 719,
+   "height": 1280,
+   "text": "М этой семеркой",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "М этой семеркой"
+    }
+   ]
+  },
+  {
+   "id": 348453,
+   "type": "message",
+   "date": "2025-03-18T16:39:56",
+   "date_unixtime": "1742305196",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Посжулцста",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Посжулцста"
+    }
+   ]
+  },
+  {
+   "id": 348454,
+   "type": "message",
+   "date": "2025-03-18T16:40:00",
+   "date_unixtime": "1742305200",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Пожалуйста",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Пожалуйста"
+    }
+   ]
+  },
+  {
+   "id": 348460,
+   "type": "message",
+   "date": "2025-03-18T16:43:09",
+   "date_unixtime": "1742305389",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "дома",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "дома"
+    }
+   ]
+  },
+  {
+   "id": 348461,
+   "type": "message",
+   "date": "2025-03-18T16:45:40",
+   "date_unixtime": "1742305540",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "когда дома буду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "когда дома буду"
+    }
+   ]
+  },
+  {
+   "id": 348462,
+   "type": "message",
+   "date": "2025-03-18T16:51:07",
+   "date_unixtime": "1742305867",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я пон",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я пон"
+    }
+   ]
+  },
+  {
+   "id": 348583,
+   "type": "message",
+   "date": "2025-03-19T08:42:42",
+   "date_unixtime": "1742362962",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ты дома так и не добрался",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ты дома так и не добрался"
+    }
+   ]
+  },
+  {
+   "id": 348584,
+   "type": "message",
+   "date": "2025-03-19T08:47:36",
+   "date_unixtime": "1742363256",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я пришел очень поздно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я пришел очень поздно"
+    }
+   ]
+  },
+  {
+   "id": 348585,
+   "type": "message",
+   "date": "2025-03-19T08:47:46",
+   "date_unixtime": "1742363266",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "сегодня сделаб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "сегодня сделаб"
+    }
+   ]
+  },
+  {
+   "id": 348992,
+   "type": "message",
+   "date": "2025-03-19T21:49:49",
+   "date_unixtime": "1742410189",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "forwarded_from": "salik",
+   "text": "сегодня сделаб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "сегодня сделаб"
+    }
+   ]
+  },
+  {
+   "id": 348993,
+   "type": "message",
+   "date": "2025-03-19T21:50:10",
+   "date_unixtime": "1742410210",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "да",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да"
+    }
+   ]
+  },
+  {
+   "id": 348994,
+   "type": "message",
+   "date": "2025-03-19T21:50:13",
+   "date_unixtime": "1742410213",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "жди",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "жди"
+    }
+   ]
+  },
+  {
+   "id": 348995,
+   "type": "message",
+   "date": "2025-03-19T21:51:02",
+   "date_unixtime": "1742410262",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Спасиб жду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Спасиб жду"
+    }
+   ]
+  },
+  {
+   "id": 349017,
+   "type": "message",
+   "date": "2025-03-19T21:59:18",
+   "date_unixtime": "1742410758",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": [
+    {
+     "type": "custom_emoji",
+     "text": "🎰",
+     "document_id": "stickers/AnimatedSticker.tgs"
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "custom_emoji",
+     "text": "🎰",
+     "document_id": "stickers/AnimatedSticker.tgs"
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 349018,
+   "type": "message",
+   "date": "2025-03-19T22:05:02",
+   "date_unixtime": "1742411102",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Спасибки",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Спасибки"
+    }
+   ]
+  },
+  {
+   "id": 355611,
+   "type": "message",
+   "date": "2025-03-24T22:59:09",
+   "date_unixtime": "1742846349",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "на ипхон фоткала?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "на ипхон фоткала?"
+    }
+   ]
+  },
+  {
+   "id": 355620,
+   "type": "message",
+   "date": "2025-03-24T23:03:31",
+   "date_unixtime": "1742846611",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Йепи",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Йепи"
+    }
+   ]
+  },
+  {
+   "id": 355621,
+   "type": "message",
+   "date": "2025-03-24T23:03:53",
+   "date_unixtime": "1742846633",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "нде обработала",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "нде обработала"
+    }
+   ]
+  },
+  {
+   "id": 355622,
+   "type": "message",
+   "date": "2025-03-24T23:08:03",
+   "date_unixtime": "1742846883",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Dazz cam",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Dazz cam"
+    }
+   ]
+  },
+  {
+   "id": 355623,
+   "type": "message",
+   "date": "2025-03-24T23:08:36",
+   "date_unixtime": "1742846916",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "спасибо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "спасибо"
+    }
+   ]
+  },
+  {
+   "id": 360845,
+   "type": "service",
+   "date": "2025-03-27T01:04:17",
+   "date_unixtime": "1743026657",
+   "actor": "salik",
+   "actor_id": "user5668129038",
+   "action": "send_star_gift",
+   "gift_id": 5170144170496491616,
+   "stars": 50,
+   "is_limited": false,
+   "is_anonymous": false,
+   "gift_text": "с др",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 360846,
+   "type": "message",
+   "date": "2025-03-27T01:04:24",
+   "date_unixtime": "1743026664",
+   "edited": "2025-03-27T06:34:42",
+   "edited_unixtime": "1743046482",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "с др",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "с др"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/AnimatedSticker (1).tgs",
+      "recent": [
+       {
+        "from": "Арсения",
+        "from_id": "user1269246406",
+        "date": "2025-03-27T06:34:42"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 360853,
+   "type": "message",
+   "date": "2025-03-27T01:05:41",
+   "date_unixtime": "1743026741",
+   "edited": "2025-03-27T06:34:41",
+   "edited_unixtime": "1743046481",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "с др лоол",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "с др лоол"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/AnimatedSticker (1).tgs",
+      "recent": [
+       {
+        "from": "Арсения",
+        "from_id": "user1269246406",
+        "date": "2025-03-27T06:34:41"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 361208,
+   "type": "message",
+   "date": "2025-03-27T06:34:41",
+   "date_unixtime": "1743046481",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ооо спасибочки",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ооо спасибочки"
+    }
+   ]
+  },
+  {
+   "id": 392184,
+   "type": "message",
+   "date": "2025-04-26T22:28:25",
+   "date_unixtime": "1745695705",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "дайканал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "дайканал"
+    }
+   ]
+  },
+  {
+   "id": 392185,
+   "type": "message",
+   "date": "2025-04-26T22:28:47",
+   "date_unixtime": "1745695727",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Какой",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Какой"
+    }
+   ]
+  },
+  {
+   "id": 392186,
+   "type": "message",
+   "date": "2025-04-26T22:28:56",
+   "date_unixtime": "1745695736",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "а?! ;",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а?! ;"
+    }
+   ]
+  },
+  {
+   "id": 392187,
+   "type": "message",
+   "date": "2025-04-26T22:29:27",
+   "date_unixtime": "1745695767",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "А",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А"
+    }
+   ]
+  },
+  {
+   "id": 392188,
+   "type": "message",
+   "date": "2025-04-26T22:29:31",
+   "date_unixtime": "1745695771",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Не",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Не"
+    }
+   ]
+  },
+  {
+   "id": 392189,
+   "type": "message",
+   "date": "2025-04-26T22:29:32",
+   "date_unixtime": "1745695772",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Соре",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Соре"
+    }
+   ]
+  },
+  {
+   "id": 392190,
+   "type": "message",
+   "date": "2025-04-26T22:29:37",
+   "date_unixtime": "1745695777",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "схуяле",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "схуяле"
+    }
+   ]
+  },
+  {
+   "id": 404032,
+   "type": "message",
+   "date": "2025-05-18T22:12:04",
+   "date_unixtime": "1747595524",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 392186,
+   "text": "Напиши правильно и добавлю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Напиши правильно и добавлю"
+    }
+   ]
+  },
+  {
+   "id": 404047,
+   "type": "message",
+   "date": "2025-05-18T22:14:35",
+   "date_unixtime": "1747595675",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "блин",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "блин"
+    }
+   ]
+  },
+  {
+   "id": 404048,
+   "type": "message",
+   "date": "2025-05-18T22:14:39",
+   "date_unixtime": "1747595679",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ща вспомню",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ща вспомню"
+    }
+   ]
+  },
+  {
+   "id": 404049,
+   "type": "message",
+   "date": "2025-05-18T22:14:47",
+   "date_unixtime": "1747595687",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "А! ! ??.;",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А! ! ??.;"
+    }
+   ]
+  },
+  {
+   "id": 404053,
+   "type": "message",
+   "date": "2025-05-18T22:15:04",
+   "date_unixtime": "1747595704",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "👌🏻👍🏻",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "👌🏻👍🏻"
+    }
+   ]
+  },
+  {
+   "id": 404055,
+   "type": "message",
+   "date": "2025-05-18T22:15:11",
+   "date_unixtime": "1747595711",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "рил?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "рил?"
+    }
+   ]
+  },
+  {
+   "id": 404056,
+   "type": "message",
+   "date": "2025-05-18T22:15:20",
+   "date_unixtime": "1747595720",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": [
+    {
+     "type": "link",
+     "text": "https://t.me/+x0-Sw0quvz1jMGJi"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "https://t.me/+x0-Sw0quvz1jMGJi"
+    }
+   ]
+  },
+  {
+   "id": 404057,
+   "type": "message",
+   "date": "2025-05-18T22:15:26",
+   "date_unixtime": "1747595726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "нихуя",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "нихуя"
+    }
+   ]
+  },
+  {
+   "id": 404058,
+   "type": "message",
+   "date": "2025-05-18T22:15:29",
+   "date_unixtime": "1747595729",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "э",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "э"
+    }
+   ]
+  },
+  {
+   "id": 404059,
+   "type": "message",
+   "date": "2025-05-18T22:15:35",
+   "date_unixtime": "1747595735",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "удали из блокировки",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "удали из блокировки"
+    }
+   ]
+  },
+  {
+   "id": 404060,
+   "type": "message",
+   "date": "2025-05-18T22:15:38",
+   "date_unixtime": "1747595738",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Не ври",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Не ври"
+    }
+   ]
+  },
+  {
+   "id": 404061,
+   "type": "message",
+   "date": "2025-05-18T22:15:40",
+   "date_unixtime": "1747595740",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "пожалуйста",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "пожалуйста"
+    }
+   ]
+  },
+  {
+   "id": 404062,
+   "type": "message",
+   "date": "2025-05-18T22:15:40",
+   "date_unixtime": "1747595740",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Все нормально",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Все нормально"
+    }
+   ]
+  },
+  {
+   "id": 404063,
+   "type": "message",
+   "date": "2025-05-18T22:15:52",
+   "date_unixtime": "1747595752",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "вот",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "вот"
+    }
+   ]
+  },
+  {
+   "id": 404064,
+   "type": "message",
+   "date": "2025-05-18T22:15:53",
+   "date_unixtime": "1747595753",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "да",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да"
+    }
+   ]
+  },
+  {
+   "id": 404065,
+   "type": "message",
+   "date": "2025-05-18T22:15:54",
+   "date_unixtime": "1747595754",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "спасибо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "спасибо"
+    }
+   ]
+  },
+  {
+   "id": 404066,
+   "type": "message",
+   "date": "2025-05-18T22:16:15",
+   "date_unixtime": "1747595775",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "и в бимьо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "и в бимьо"
+    }
+   ]
+  },
+  {
+   "id": 404067,
+   "type": "message",
+   "date": "2025-05-18T22:16:17",
+   "date_unixtime": "1747595777",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "тоже",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "тоже"
+    }
+   ]
+  },
+  {
+   "id": 404068,
+   "type": "message",
+   "date": "2025-05-18T22:16:20",
+   "date_unixtime": "1747595780",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "разблокуй",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "разблокуй"
+    }
+   ]
+  },
+  {
+   "id": 472235,
+   "type": "message",
+   "date": "2025-07-21T22:13:11",
+   "date_unixtime": "1753125191",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "😴",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "😴"
+    }
+   ]
+  },
+  {
+   "id": 472317,
+   "type": "message",
+   "date": "2025-07-21T22:20:50",
+   "date_unixtime": "1753125650",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 46840,
+   "width": 1280,
+   "height": 960,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 472320,
+   "type": "message",
+   "date": "2025-07-21T22:21:00",
+   "date_unixtime": "1753125660",
+   "edited": "2025-07-21T22:21:31",
+   "edited_unixtime": "1753125691",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 472317,
+   "text": "афигеть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "афигеть"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/sticker.webp",
+      "recent": [
+       {
+        "from": "Арсения",
+        "from_id": "user1269246406",
+        "date": "2025-07-21T22:21:31"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 472321,
+   "type": "message",
+   "date": "2025-07-21T22:21:05",
+   "date_unixtime": "1753125665",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "е#₽&ть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "е#₽&ть"
+    }
+   ]
+  },
+  {
+   "id": 472322,
+   "type": "message",
+   "date": "2025-07-21T22:21:09",
+   "date_unixtime": "1753125669",
+   "edited": "2025-07-21T22:21:31",
+   "edited_unixtime": "1753125691",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "милый",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "милый"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/sticker.webp",
+      "recent": [
+       {
+        "from": "Арсения",
+        "from_id": "user1269246406",
+        "date": "2025-07-21T22:21:31"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 472325,
+   "type": "message",
+   "date": "2025-07-21T22:21:40",
+   "date_unixtime": "1753125700",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 472317,
+   "text": "барон",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "барон"
+    }
+   ]
+  },
+  {
+   "id": 472327,
+   "type": "message",
+   "date": "2025-07-21T22:21:43",
+   "date_unixtime": "1753125703",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "нарко",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "нарко"
+    }
+   ]
+  },
+  {
+   "id": 472375,
+   "type": "message",
+   "date": "2025-07-21T22:24:54",
+   "date_unixtime": "1753125894",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Салават тебе запрещено шутить",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Салават тебе запрещено шутить"
+    }
+   ]
+  },
+  {
+   "id": 472381,
+   "type": "message",
+   "date": "2025-07-21T22:25:11",
+   "date_unixtime": "1753125911",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я понял",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я понял"
+    }
+   ]
+  },
+  {
+   "id": 472382,
+   "type": "message",
+   "date": "2025-07-21T22:25:15",
+   "date_unixtime": "1753125915",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "добавь в канал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "добавь в канал"
+    }
+   ]
+  },
+  {
+   "id": 472383,
+   "type": "message",
+   "date": "2025-07-21T22:25:19",
+   "date_unixtime": "1753125919",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Нет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Нет"
+    }
+   ]
+  },
+  {
+   "id": 472386,
+   "type": "message",
+   "date": "2025-07-21T22:25:32",
+   "date_unixtime": "1753125932",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "(",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "("
+    }
+   ]
+  },
+  {
+   "id": 478001,
+   "type": "message",
+   "date": "2025-07-23T23:13:11",
+   "date_unixtime": "1753301591",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "IMG_20250723_231146_196.jpg",
+   "file_size": 1257212,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 18649,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 478002,
+   "type": "message",
+   "date": "2025-07-23T23:13:12",
+   "date_unixtime": "1753301592",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "IMG_20250723_231145_631.jpg",
+   "file_size": 1303695,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 17900,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 478033,
+   "type": "message",
+   "date": "2025-07-23T23:38:40",
+   "date_unixtime": "1753303120",
+   "edited": "2025-07-23T23:42:40",
+   "edited_unixtime": "1753303360",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "О класс спасибки",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "О класс спасибки"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/AnimatedSticker (2).tgs",
+      "recent": [
+       {
+        "from": "salik",
+        "from_id": "user5668129038",
+        "date": "2025-07-23T23:42:40"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 479381,
+   "type": "message",
+   "date": "2025-07-24T20:29:18",
+   "date_unixtime": "1753378158",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_size": 421347,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 37868,
+   "media_type": "video_message",
+   "mime_type": "video/mp4",
+   "duration_seconds": 4,
+   "width": 384,
+   "height": 384,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 479382,
+   "type": "message",
+   "date": "2025-07-24T20:31:45",
+   "date_unixtime": "1753378305",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 479381,
+   "text": "Фак",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Фак"
+    }
+   ]
+  },
+  {
+   "id": 492361,
+   "type": "message",
+   "date": "2025-08-01T01:29:31",
+   "date_unixtime": "1754000971",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "шо такое",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "шо такое"
+    }
+   ]
+  },
+  {
+   "id": 492368,
+   "type": "message",
+   "date": "2025-08-01T01:31:08",
+   "date_unixtime": "1754001068",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Шо таке",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Шо таке"
+    }
+   ]
+  },
+  {
+   "id": 492370,
+   "type": "message",
+   "date": "2025-08-01T01:31:12",
+   "date_unixtime": "1754001072",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я ненавижу людей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я ненавижу людей"
+    }
+   ]
+  },
+  {
+   "id": 492371,
+   "type": "message",
+   "date": "2025-08-01T01:31:14",
+   "date_unixtime": "1754001074",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ты мне веришь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ты мне веришь"
+    }
+   ]
+  },
+  {
+   "id": 492372,
+   "type": "message",
+   "date": "2025-08-01T01:31:47",
+   "date_unixtime": "1754001107",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "верю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "верю"
+    }
+   ]
+  },
+  {
+   "id": 492381,
+   "type": "message",
+   "date": "2025-08-01T01:32:38",
+   "date_unixtime": "1754001158",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Спасибо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Спасибо"
+    }
+   ]
+  },
+  {
+   "id": 497423,
+   "type": "message",
+   "date": "2025-08-03T17:43:24",
+   "date_unixtime": "1754232204",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ахуеть ты где была ващк",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ахуеть ты где была ващк"
+    }
+   ]
+  },
+  {
+   "id": 497435,
+   "type": "message",
+   "date": "2025-08-03T17:51:41",
+   "date_unixtime": "1754232701",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "На природе",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "На природе"
+    }
+   ]
+  },
+  {
+   "id": 497436,
+   "type": "message",
+   "date": "2025-08-03T17:53:02",
+   "date_unixtime": "1754232782",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "крутяк",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "крутяк"
+    }
+   ]
+  },
+  {
+   "id": 497437,
+   "type": "message",
+   "date": "2025-08-03T17:55:20",
+   "date_unixtime": "1754232920",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Красные поляны",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Красные поляны"
+    }
+   ]
+  },
+  {
+   "id": 497438,
+   "type": "message",
+   "date": "2025-08-03T17:55:38",
+   "date_unixtime": "1754232938",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "это далеко от альмета?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "это далеко от альмета?"
+    }
+   ]
+  },
+  {
+   "id": 497439,
+   "type": "message",
+   "date": "2025-08-03T17:57:30",
+   "date_unixtime": "1754233050",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 130289,
+   "width": 590,
+   "height": 1280,
+   "text": "Где-то тут",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Где-то тут"
+    }
+   ]
+  },
+  {
+   "id": 497440,
+   "type": "message",
+   "date": "2025-08-03T17:57:32",
+   "date_unixtime": "1754233052",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "2 часа езды",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "2 часа езды"
+    }
+   ]
+  },
+  {
+   "id": 497441,
+   "type": "message",
+   "date": "2025-08-03T17:57:39",
+   "date_unixtime": "1754233059",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ахуеть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ахуеть"
+    }
+   ]
+  },
+  {
+   "id": 497442,
+   "type": "message",
+   "date": "2025-08-03T17:57:45",
+   "date_unixtime": "1754233065",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ну круто ваще",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну круто ваще"
+    }
+   ]
+  },
+  {
+   "id": 497443,
+   "type": "message",
+   "date": "2025-08-03T17:57:47",
+   "date_unixtime": "1754233067",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "рад за тебя",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "рад за тебя"
+    }
+   ]
+  },
+  {
+   "id": 497444,
+   "type": "message",
+   "date": "2025-08-03T17:59:00",
+   "date_unixtime": "1754233140",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Спасибки)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Спасибки)"
+    }
+   ]
+  },
+  {
+   "id": 498618,
+   "type": "message",
+   "date": "2025-08-05T22:40:46",
+   "date_unixtime": "1754422846",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Есть фотки?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Есть фотки?"
+    }
+   ]
+  },
+  {
+   "id": 498619,
+   "type": "message",
+   "date": "2025-08-05T22:46:18",
+   "date_unixtime": "1754423178",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "дома буду скину",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "дома буду скину"
+    }
+   ]
+  },
+  {
+   "id": 498620,
+   "type": "message",
+   "date": "2025-08-05T22:50:12",
+   "date_unixtime": "1754423412",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ты ещё не дома что ли",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ты ещё не дома что ли"
+    }
+   ]
+  },
+  {
+   "id": 498621,
+   "type": "message",
+   "date": "2025-08-05T22:50:15",
+   "date_unixtime": "1754423415",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Вы с Машей?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вы с Машей?"
+    }
+   ]
+  },
+  {
+   "id": 498622,
+   "type": "message",
+   "date": "2025-08-05T22:53:15",
+   "date_unixtime": "1754423595",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 498621,
+   "text": "да",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да"
+    }
+   ]
+  },
+  {
+   "id": 498993,
+   "type": "message",
+   "date": "2025-08-05T23:44:06",
+   "date_unixtime": "1754426646",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ещё не перекинул?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ещё не перекинул?"
+    }
+   ]
+  },
+  {
+   "id": 499001,
+   "type": "message",
+   "date": "2025-08-05T23:44:54",
+   "date_unixtime": "1754426694",
+   "edited": "2025-08-05T23:45:12",
+   "edited_unixtime": "1754426712",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ща",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ща"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/sticker (1).webp",
+      "recent": [
+       {
+        "from": "Арсения",
+        "from_id": "user1269246406",
+        "date": "2025-08-05T23:45:12"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 499007,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050770.JPG",
+   "file_size": 1144164,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 20969,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499008,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050771.JPG",
+   "file_size": 1403812,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 19140,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499009,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050772.JPG",
+   "file_size": 1285135,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 16987,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499010,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050773.JPG",
+   "file_size": 1325364,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 24513,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499011,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050774.JPG",
+   "file_size": 1299717,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 18454,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499012,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050775.JPG",
+   "file_size": 1119244,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 22195,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499013,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050776.JPG",
+   "file_size": 1193986,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 24479,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499014,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050778.JPG",
+   "file_size": 1256520,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11234,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499015,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050779.JPG",
+   "file_size": 1215755,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12104,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499016,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050780.JPG",
+   "file_size": 1194305,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11399,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499017,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050782.JPG",
+   "file_size": 1003338,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13498,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499018,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050783.JPG",
+   "file_size": 1265594,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 16501,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499019,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050784.JPG",
+   "file_size": 1070912,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12532,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499020,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050785.JPG",
+   "file_size": 1391523,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 14820,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499021,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050786.JPG",
+   "file_size": 1025717,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11839,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499022,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050787.JPG",
+   "file_size": 1292547,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 16459,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499023,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050788.JPG",
+   "file_size": 1314318,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 15210,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499024,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050789.JPG",
+   "file_size": 1034272,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13817,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499025,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050790.JPG",
+   "file_size": 1053590,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11530,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499026,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050791.JPG",
+   "file_size": 1041385,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12207,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499027,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050792.JPG",
+   "file_size": 1139692,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 8618,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499028,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050793.JPG",
+   "file_size": 1015329,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12389,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499029,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050796.JPG",
+   "file_size": 1456287,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12742,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499030,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050797.JPG",
+   "file_size": 1045007,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 16379,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499031,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050798.JPG",
+   "file_size": 1115363,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 10699,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499032,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050799.JPG",
+   "file_size": 1151657,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11605,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499033,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050800.JPG",
+   "file_size": 1035790,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12769,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499034,
+   "type": "message",
+   "date": "2025-08-05T23:45:25",
+   "date_unixtime": "1754426725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050801.JPG",
+   "file_size": 1001953,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13249,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499035,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050802.JPG",
+   "file_size": 1308198,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 14503,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499036,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050803.JPG",
+   "file_size": 1152588,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 14025,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499037,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050805.JPG",
+   "file_size": 1180918,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 9503,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499038,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050807.JPG",
+   "file_size": 1308417,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 16129,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499039,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050808.JPG",
+   "file_size": 967145,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 10963,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499040,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050809.JPG",
+   "file_size": 1041258,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11474,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499041,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050810.JPG",
+   "file_size": 1291661,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 24115,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499042,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050812.JPG",
+   "file_size": 1477199,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12265,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499043,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050813.JPG",
+   "file_size": 1439029,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 19450,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499044,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050814.JPG",
+   "file_size": 1371263,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12510,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499045,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050815.JPG",
+   "file_size": 1074449,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 6200,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499046,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050816.JPG",
+   "file_size": 1151443,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 7125,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499047,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050817.JPG",
+   "file_size": 1266217,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 9873,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499048,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050818.JPG",
+   "file_size": 1103755,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13646,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499049,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050819.JPG",
+   "file_size": 952739,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12935,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499050,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050823.JPG",
+   "file_size": 1107918,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 14181,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499051,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050824.JPG",
+   "file_size": 1068392,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13970,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499052,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050825.JPG",
+   "file_size": 1091474,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11894,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499053,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050826.JPG",
+   "file_size": 1251420,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13954,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499054,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050827.JPG",
+   "file_size": 1229950,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11847,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499055,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050830.JPG",
+   "file_size": 1106019,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12824,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499056,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050831.JPG",
+   "file_size": 1052547,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11703,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499057,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050832.JPG",
+   "file_size": 1365179,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11421,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499058,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050833.JPG",
+   "file_size": 1184356,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 9498,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499059,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050834.JPG",
+   "file_size": 1072331,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11092,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499060,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050835.JPG",
+   "file_size": 1406798,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11915,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499061,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050836.JPG",
+   "file_size": 1246066,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 15402,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499062,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050837.JPG",
+   "file_size": 1299676,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 18176,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499063,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050838.JPG",
+   "file_size": 1435137,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 15191,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499064,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050839.JPG",
+   "file_size": 1482524,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 14330,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499065,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050840.JPG",
+   "file_size": 1408696,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 15196,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499066,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050841.JPG",
+   "file_size": 1065448,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 14432,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499067,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050842.JPG",
+   "file_size": 1374124,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 15081,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499068,
+   "type": "message",
+   "date": "2025-08-05T23:45:26",
+   "date_unixtime": "1754426726",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050845.JPG",
+   "file_size": 1046851,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 14001,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499095,
+   "type": "message",
+   "date": "2025-08-05T23:47:58",
+   "date_unixtime": "1754426878",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Спасибки",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Спасибки"
+    }
+   ]
+  },
+  {
+   "id": 499118,
+   "type": "message",
+   "date": "2025-08-05T23:55:55",
+   "date_unixtime": "1754427355",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Скинь самую лучшую фотку себя и Рамиса",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Скинь самую лучшую фотку себя и Рамиса"
+    }
+   ]
+  },
+  {
+   "id": 499123,
+   "type": "message",
+   "date": "2025-08-05T23:57:23",
+   "date_unixtime": "1754427443",
+   "edited": "2025-08-05T23:57:41",
+   "edited_unixtime": "1754427461",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050828.JPG",
+   "file_size": 1195666,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11021,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/sticker (1).webp",
+      "recent": [
+       {
+        "from": "Арсения",
+        "from_id": "user1269246406",
+        "date": "2025-08-05T23:57:41"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 499124,
+   "type": "message",
+   "date": "2025-08-05T23:57:23",
+   "date_unixtime": "1754427443",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8050847.JPG",
+   "file_size": 1163859,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13080,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 499126,
+   "type": "message",
+   "date": "2025-08-05T23:57:28",
+   "date_unixtime": "1754427448",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "хз какая лучше",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "хз какая лучше"
+    }
+   ]
+  },
+  {
+   "id": 499127,
+   "type": "message",
+   "date": "2025-08-05T23:57:40",
+   "date_unixtime": "1754427460",
+   "edited": "2025-08-05T23:58:11",
+   "edited_unixtime": "1754427491",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я вторую возьму, она забавная",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я вторую возьму, она забавная"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/AnimatedSticker (2).tgs",
+      "recent": [
+       {
+        "from": "salik",
+        "from_id": "user5668129038",
+        "date": "2025-08-05T23:58:11"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 500738,
+   "type": "message",
+   "date": "2025-08-08T13:31:28",
+   "date_unixtime": "1754649088",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "P8070869.JPG",
+   "file_size": 1262821,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 10038,
+   "mime_type": "image/jpeg",
+   "width": 2816,
+   "height": 2112,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 507656,
+   "type": "message",
+   "date": "2025-08-13T16:57:11",
+   "date_unixtime": "1755093431",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "ОРУ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ОРУ"
+    }
+   ]
+  },
+  {
+   "id": 507657,
+   "type": "message",
+   "date": "2025-08-13T16:57:16",
+   "date_unixtime": "1755093436",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Соре дружище я не видела",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Соре дружище я не видела"
+    }
+   ]
+  },
+  {
+   "id": 507658,
+   "type": "message",
+   "date": "2025-08-13T16:57:20",
+   "date_unixtime": "1755093440",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Что за фотка чукчи",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Что за фотка чукчи"
+    }
+   ]
+  },
+  {
+   "id": 507659,
+   "type": "message",
+   "date": "2025-08-13T16:57:41",
+   "date_unixtime": "1755093461",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "В группу ничего вообще пока что не пиши",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В группу ничего вообще пока что не пиши"
+    }
+   ]
+  },
+  {
+   "id": 507660,
+   "type": "message",
+   "date": "2025-08-13T16:57:43",
+   "date_unixtime": "1755093463",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Понял",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Понял"
+    }
+   ]
+  },
+  {
+   "id": 507661,
+   "type": "message",
+   "date": "2025-08-13T16:57:51",
+   "date_unixtime": "1755093471",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Встретимся объясню",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Встретимся объясню"
+    }
+   ]
+  },
+  {
+   "id": 507663,
+   "type": "message",
+   "date": "2025-08-13T17:16:44",
+   "date_unixtime": "1755094604",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ненавижу зачем игноришь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ненавижу зачем игноришь"
+    }
+   ]
+  },
+  {
+   "id": 507664,
+   "type": "message",
+   "date": "2025-08-13T17:16:53",
+   "date_unixtime": "1755094613",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "аааааа",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "аааааа"
+    }
+   ]
+  },
+  {
+   "id": 507665,
+   "type": "message",
+   "date": "2025-08-13T17:16:59",
+   "date_unixtime": "1755094619",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 507659,
+   "text": "я думал тебе",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я думал тебе"
+    }
+   ]
+  },
+  {
+   "id": 507666,
+   "type": "message",
+   "date": "2025-08-13T17:17:04",
+   "date_unixtime": "1755094624",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "не писать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "не писать"
+    }
+   ]
+  },
+  {
+   "id": 507667,
+   "type": "message",
+   "date": "2025-08-13T17:17:14",
+   "date_unixtime": "1755094634",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ты сама игнорила 5 дней",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ты сама игнорила 5 дней"
+    }
+   ]
+  },
+  {
+   "id": 507668,
+   "type": "message",
+   "date": "2025-08-13T17:17:59",
+   "date_unixtime": "1755094679",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ты скорее всего написал когда я была в лесу",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ты скорее всего написал когда я была в лесу"
+    }
+   ]
+  },
+  {
+   "id": 507670,
+   "type": "message",
+   "date": "2025-08-13T17:18:05",
+   "date_unixtime": "1755094685",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "И понятное дело я не видела",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "И понятное дело я не видела"
+    }
+   ]
+  },
+  {
+   "id": 509076,
+   "type": "message",
+   "date": "2025-08-15T00:09:28",
+   "date_unixtime": "1755205768",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ладно рамиса я скинул, но про тебя нея писал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ладно рамиса я скинул, но про тебя нея писал"
+    }
+   ]
+  },
+  {
+   "id": 509079,
+   "type": "message",
+   "date": "2025-08-15T00:09:39",
+   "date_unixtime": "1755205779",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Отвали",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Отвали"
+    }
+   ]
+  },
+  {
+   "id": 509081,
+   "type": "message",
+   "date": "2025-08-15T00:09:47",
+   "date_unixtime": "1755205787",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Не напоминай что про меня так написали",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Не напоминай что про меня так написали"
+    }
+   ]
+  },
+  {
+   "id": 509082,
+   "type": "message",
+   "date": "2025-08-15T00:09:55",
+   "date_unixtime": "1755205795",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "хорошо прости",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "хорошо прости"
+    }
+   ]
+  },
+  {
+   "id": 509102,
+   "type": "message",
+   "date": "2025-08-15T00:17:50",
+   "date_unixtime": "1755206270",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "напиши рамису",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "напиши рамису"
+    }
+   ]
+  },
+  {
+   "id": 509103,
+   "type": "message",
+   "date": "2025-08-15T00:17:55",
+   "date_unixtime": "1755206275",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "пж",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "пж"
+    }
+   ]
+  },
+  {
+   "id": 509104,
+   "type": "message",
+   "date": "2025-08-15T00:18:01",
+   "date_unixtime": "1755206281",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "скажи что я прошу прощения",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "скажи что я прошу прощения"
+    }
+   ]
+  },
+  {
+   "id": 509105,
+   "type": "message",
+   "date": "2025-08-15T00:18:06",
+   "date_unixtime": "1755206286",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "а то он мне не отвечает",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а то он мне не отвечает"
+    }
+   ]
+  },
+  {
+   "id": 509109,
+   "type": "message",
+   "date": "2025-08-15T00:18:33",
+   "date_unixtime": "1755206313",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Дай ему остыть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Дай ему остыть"
+    }
+   ]
+  },
+  {
+   "id": 509111,
+   "type": "message",
+   "date": "2025-08-15T00:18:56",
+   "date_unixtime": "1755206336",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я вообще не со зла",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я вообще не со зла"
+    }
+   ]
+  },
+  {
+   "id": 509112,
+   "type": "message",
+   "date": "2025-08-15T00:18:59",
+   "date_unixtime": "1755206339",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "и не хотел",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "и не хотел"
+    }
+   ]
+  },
+  {
+   "id": 509113,
+   "type": "message",
+   "date": "2025-08-15T00:19:06",
+   "date_unixtime": "1755206346",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "зедеть как-то",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "зедеть как-то"
+    }
+   ]
+  },
+  {
+   "id": 509211,
+   "type": "message",
+   "date": "2025-08-15T00:47:41",
+   "date_unixtime": "1755208061",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "арсения ты же писала в своем тгк типа дуров перешел в макс, мб поэтому они поняли что это ты писала",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "арсения ты же писала в своем тгк типа дуров перешел в макс, мб поэтому они поняли что это ты писала"
+    }
+   ]
+  },
+  {
+   "id": 509217,
+   "type": "message",
+   "date": "2025-08-15T00:50:52",
+   "date_unixtime": "1755208252",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Чел",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Чел"
+    }
+   ]
+  },
+  {
+   "id": 509218,
+   "type": "message",
+   "date": "2025-08-15T00:51:02",
+   "date_unixtime": "1755208262",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "В моем тгк вся школа что ли находится",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В моем тгк вся школа что ли находится"
+    }
+   ]
+  },
+  {
+   "id": 509220,
+   "type": "message",
+   "date": "2025-08-15T00:51:35",
+   "date_unixtime": "1755208295",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ну значит это твои друзья написаои",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну значит это твои друзья написаои"
+    }
+   ]
+  },
+  {
+   "id": 509221,
+   "type": "message",
+   "date": "2025-08-15T00:51:38",
+   "date_unixtime": "1755208298",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "не парьсч",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "не парьсч"
+    }
+   ]
+  },
+  {
+   "id": 509225,
+   "type": "message",
+   "date": "2025-08-15T00:52:42",
+   "date_unixtime": "1755208362",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "У меН нет там друзей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У меН нет там друзей"
+    }
+   ]
+  },
+  {
+   "id": 509226,
+   "type": "message",
+   "date": "2025-08-15T00:52:49",
+   "date_unixtime": "1755208369",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "бляяяяя",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "бляяяяя"
+    }
+   ]
+  },
+  {
+   "id": 509227,
+   "type": "message",
+   "date": "2025-08-15T00:52:51",
+   "date_unixtime": "1755208371",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Там есть только подсосники Германа",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Там есть только подсосники Германа"
+    }
+   ]
+  },
+  {
+   "id": 509228,
+   "type": "message",
+   "date": "2025-08-15T00:52:54",
+   "date_unixtime": "1755208374",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Они меня заебали",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Они меня заебали"
+    }
+   ]
+  },
+  {
+   "id": 509229,
+   "type": "message",
+   "date": "2025-08-15T00:52:55",
+   "date_unixtime": "1755208375",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "а если кто-то твои посты сливает",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а если кто-то твои посты сливает"
+    }
+   ]
+  },
+  {
+   "id": 509230,
+   "type": "message",
+   "date": "2025-08-15T00:52:57",
+   "date_unixtime": "1755208377",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Так же ка ки он",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Так же ка ки он"
+    }
+   ]
+  },
+  {
+   "id": 509231,
+   "type": "message",
+   "date": "2025-08-15T00:53:02",
+   "date_unixtime": "1755208382",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 509229,
+   "text": "Кому это надо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кому это надо"
+    }
+   ]
+  },
+  {
+   "id": 509232,
+   "type": "message",
+   "date": "2025-08-15T00:53:08",
+   "date_unixtime": "1755208388",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "да ну малоли",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да ну малоли"
+    }
+   ]
+  },
+  {
+   "id": 509233,
+   "type": "message",
+   "date": "2025-08-15T00:53:21",
+   "date_unixtime": "1755208401",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "мне просто уже реально интересно кто это написал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "мне просто уже реально интересно кто это написал"
+    }
+   ]
+  },
+  {
+   "id": 509234,
+   "type": "message",
+   "date": "2025-08-15T00:54:04",
+   "date_unixtime": "1755208444",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 509232,
+   "text": "Ну сам посуди",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну сам посуди"
+    }
+   ]
+  },
+  {
+   "id": 509235,
+   "type": "message",
+   "date": "2025-08-15T00:54:07",
+   "date_unixtime": "1755208447",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Кто это будет делать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кто это будет делать"
+    }
+   ]
+  },
+  {
+   "id": 509236,
+   "type": "message",
+   "date": "2025-08-15T00:54:09",
+   "date_unixtime": "1755208449",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Настя",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Настя"
+    }
+   ]
+  },
+  {
+   "id": 509237,
+   "type": "message",
+   "date": "2025-08-15T00:54:12",
+   "date_unixtime": "1755208452",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Мадина с Казани",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Мадина с Казани"
+    }
+   ]
+  },
+  {
+   "id": 509238,
+   "type": "message",
+   "date": "2025-08-15T00:54:13",
+   "date_unixtime": "1755208453",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Маша",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Маша"
+    }
+   ]
+  },
+  {
+   "id": 509239,
+   "type": "message",
+   "date": "2025-08-15T00:54:14",
+   "date_unixtime": "1755208454",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Кира",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кира"
+    }
+   ]
+  },
+  {
+   "id": 509240,
+   "type": "message",
+   "date": "2025-08-15T00:54:15",
+   "date_unixtime": "1755208455",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Рамис",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Рамис"
+    }
+   ]
+  },
+  {
+   "id": 509241,
+   "type": "message",
+   "date": "2025-08-15T00:54:19",
+   "date_unixtime": "1755208459",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Вера с Израиля",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вера с Израиля"
+    }
+   ]
+  },
+  {
+   "id": 509242,
+   "type": "message",
+   "date": "2025-08-15T00:54:19",
+   "date_unixtime": "1755208459",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я просто не знаю кто ц тебя там",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я просто не знаю кто ц тебя там"
+    }
+   ]
+  },
+  {
+   "id": 509243,
+   "type": "message",
+   "date": "2025-08-15T00:54:23",
+   "date_unixtime": "1755208463",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Лиза бля с Калуги",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Лиза бля с Калуги"
+    }
+   ]
+  },
+  {
+   "id": 509244,
+   "type": "message",
+   "date": "2025-08-15T00:54:24",
+   "date_unixtime": "1755208464",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 509241,
+   "text": "чооо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "чооо"
+    }
+   ]
+  },
+  {
+   "id": 509245,
+   "type": "message",
+   "date": "2025-08-15T00:54:27",
+   "date_unixtime": "1755208467",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Диана с Мариуполя",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Диана с Мариуполя"
+    }
+   ]
+  },
+  {
+   "id": 509246,
+   "type": "message",
+   "date": "2025-08-15T00:54:30",
+   "date_unixtime": "1755208470",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Салават?!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Салават?!"
+    }
+   ]
+  },
+  {
+   "id": 509247,
+   "type": "message",
+   "date": "2025-08-15T00:54:36",
+   "date_unixtime": "1755208476",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 509246,
+   "text": "да мне некому",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да мне некому"
+    }
+   ]
+  },
+  {
+   "id": 509248,
+   "type": "message",
+   "date": "2025-08-15T00:54:40",
+   "date_unixtime": "1755208480",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Азалия 24 летняя девушка",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Азалия 24 летняя девушка"
+    }
+   ]
+  },
+  {
+   "id": 509249,
+   "type": "message",
+   "date": "2025-08-15T00:54:46",
+   "date_unixtime": "1755208486",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я с лицейскими не общаюсь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я с лицейскими не общаюсь"
+    }
+   ]
+  },
+  {
+   "id": 509250,
+   "type": "message",
+   "date": "2025-08-15T00:55:04",
+   "date_unixtime": "1755208504",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "бля я ваще хз кто это, но я клянусь тебе что это не я",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "бля я ваще хз кто это, но я клянусь тебе что это не я"
+    }
+   ]
+  },
+  {
+   "id": 509251,
+   "type": "message",
+   "date": "2025-08-15T00:55:17",
+   "date_unixtime": "1755208517",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ладно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ладно"
+    }
+   ]
+  },
+  {
+   "id": 509252,
+   "type": "message",
+   "date": "2025-08-15T00:55:31",
+   "date_unixtime": "1755208531",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "и не злись на меня",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "и не злись на меня"
+    }
+   ]
+  },
+  {
+   "id": 509253,
+   "type": "message",
+   "date": "2025-08-15T00:55:35",
+   "date_unixtime": "1755208535",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "из-за рамиса",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "из-за рамиса"
+    }
+   ]
+  },
+  {
+   "id": 509254,
+   "type": "message",
+   "date": "2025-08-15T00:55:43",
+   "date_unixtime": "1755208543",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я уже извинился перед ним",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я уже извинился перед ним"
+    }
+   ]
+  },
+  {
+   "id": 509255,
+   "type": "message",
+   "date": "2025-08-15T00:55:51",
+   "date_unixtime": "1755208551",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Мне все равно на эту ситуацию",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Мне все равно на эту ситуацию"
+    }
+   ]
+  },
+  {
+   "id": 509256,
+   "type": "message",
+   "date": "2025-08-15T00:55:52",
+   "date_unixtime": "1755208552",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "поступил как долбоеб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "поступил как долбоеб"
+    }
+   ]
+  },
+  {
+   "id": 509257,
+   "type": "message",
+   "date": "2025-08-15T00:56:00",
+   "date_unixtime": "1755208560",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 509255,
+   "text": "а ну тогда лан",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а ну тогда лан"
+    }
+   ]
+  },
+  {
+   "id": 509258,
+   "type": "message",
+   "date": "2025-08-15T00:56:53",
+   "date_unixtime": "1755208613",
+   "edited": "2025-08-15T00:56:59",
+   "edited_unixtime": "1755208619",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webp",
+   "file_size": 24402,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12372,
+   "media_type": "sticker",
+   "sticker_emoji": "🐰",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/AnimatedSticker (2).tgs",
+      "recent": [
+       {
+        "from": "salik",
+        "from_id": "user5668129038",
+        "date": "2025-08-15T00:56:59"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 510117,
+   "type": "message",
+   "date": "2025-08-16T23:15:56",
+   "date_unixtime": "1755375356",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "Арсения, я понимаю что провинился перед тобой, и еще раз хочу попросить прощения. Я знаю что ты не обижаешься, просто не хочу чтоб ты разочаровывалась во мне. Я никогда не желал тебе зла, или пытался как-то задеть. Ну вот просто вырвалось, знаю что долбоеб, больше такого не повторится я обещаю.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Арсения, я понимаю что провинился перед тобой, и еще раз хочу попросить прощения. Я знаю что ты не обижаешься, просто не хочу чтоб ты разочаровывалась во мне. Я никогда не желал тебе зла, или пытался как-то задеть. Ну вот просто вырвалось, знаю что долбоеб, больше такого не повторится я обещаю."
+    }
+   ]
+  },
+  {
+   "id": 510118,
+   "type": "message",
+   "date": "2025-08-16T23:23:31",
+   "date_unixtime": "1755375811",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webp",
+   "file_size": 12894,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 7082,
+   "media_type": "sticker",
+   "sticker_emoji": "🐶",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 510119,
+   "type": "message",
+   "date": "2025-08-16T23:23:56",
+   "date_unixtime": "1755375836",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ну напиши хотябы",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну напиши хотябы"
+    }
+   ]
+  },
+  {
+   "id": 510120,
+   "type": "message",
+   "date": "2025-08-16T23:24:05",
+   "date_unixtime": "1755375845",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "что-нибудь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "что-нибудь"
+    }
+   ]
+  },
+  {
+   "id": 510121,
+   "type": "message",
+   "date": "2025-08-16T23:24:24",
+   "date_unixtime": "1755375864",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я понимаю что за языком своим не слежу",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я понимаю что за языком своим не слежу"
+    }
+   ]
+  },
+  {
+   "id": 510122,
+   "type": "message",
+   "date": "2025-08-16T23:24:26",
+   "date_unixtime": "1755375866",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "теперь буду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "теперь буду"
+    }
+   ]
+  },
+  {
+   "id": 510125,
+   "type": "message",
+   "date": "2025-08-16T23:24:39",
+   "date_unixtime": "1755375879",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Не будешь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Не будешь"
+    }
+   ]
+  },
+  {
+   "id": 510126,
+   "type": "message",
+   "date": "2025-08-16T23:24:49",
+   "date_unixtime": "1755375889",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "буду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "буду"
+    }
+   ]
+  },
+  {
+   "id": 510127,
+   "type": "message",
+   "date": "2025-08-16T23:24:51",
+   "date_unixtime": "1755375891",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ты не умеешь контролировать свои слова",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ты не умеешь контролировать свои слова"
+    }
+   ]
+  },
+  {
+   "id": 510128,
+   "type": "message",
+   "date": "2025-08-16T23:24:51",
+   "date_unixtime": "1755375891",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "обещаю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "обещаю"
+    }
+   ]
+  },
+  {
+   "id": 510129,
+   "type": "message",
+   "date": "2025-08-16T23:24:58",
+   "date_unixtime": "1755375898",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я научусь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я научусь"
+    }
+   ]
+  },
+  {
+   "id": 510130,
+   "type": "message",
+   "date": "2025-08-16T23:25:00",
+   "date_unixtime": "1755375900",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "честно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "честно"
+    }
+   ]
+  },
+  {
+   "id": 511023,
+   "type": "message",
+   "date": "2025-08-17T15:20:29",
+   "date_unixtime": "1755433229",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ты всех звала или девочек только",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ты всех звала или девочек только"
+    }
+   ]
+  },
+  {
+   "id": 511063,
+   "type": "message",
+   "date": "2025-08-17T15:43:07",
+   "date_unixtime": "1755434587",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "Арсения, мы ВСЕ идем к тебе, не выгоняй",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Арсения, мы ВСЕ идем к тебе, не выгоняй"
+    }
+   ]
+  },
+  {
+   "id": 511064,
+   "type": "message",
+   "date": "2025-08-17T15:44:07",
+   "date_unixtime": "1755434647",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Салават",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Салават"
+    }
+   ]
+  },
+  {
+   "id": 511065,
+   "type": "message",
+   "date": "2025-08-17T15:44:12",
+   "date_unixtime": "1755434652",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я тебя не звала",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я тебя не звала"
+    }
+   ]
+  },
+  {
+   "id": 511066,
+   "type": "message",
+   "date": "2025-08-17T15:44:22",
+   "date_unixtime": "1755434662",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Если ты придешь ты удалишься с группы",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Если ты придешь ты удалишься с группы"
+    }
+   ]
+  },
+  {
+   "id": 511067,
+   "type": "message",
+   "date": "2025-08-17T15:44:29",
+   "date_unixtime": "1755434669",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Лучше иди домой",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Лучше иди домой"
+    }
+   ]
+  },
+  {
+   "id": 511068,
+   "type": "message",
+   "date": "2025-08-17T15:44:40",
+   "date_unixtime": "1755434680",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я просто погуляю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я просто погуляю"
+    }
+   ]
+  },
+  {
+   "id": 511069,
+   "type": "message",
+   "date": "2025-08-17T15:44:46",
+   "date_unixtime": "1755434686",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "потом домой",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "потом домой"
+    }
+   ]
+  },
+  {
+   "id": 511229,
+   "type": "message",
+   "date": "2025-08-17T20:34:20",
+   "date_unixtime": "1755452060",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Говорим в последний раз",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Говорим в последний раз"
+    }
+   ]
+  },
+  {
+   "id": 511230,
+   "type": "message",
+   "date": "2025-08-17T20:34:21",
+   "date_unixtime": "1755452061",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Точнее",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Точнее"
+    }
+   ]
+  },
+  {
+   "id": 511231,
+   "type": "message",
+   "date": "2025-08-17T20:34:23",
+   "date_unixtime": "1755452063",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Последний шанс",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Последний шанс"
+    }
+   ]
+  },
+  {
+   "id": 511232,
+   "type": "message",
+   "date": "2025-08-17T20:34:30",
+   "date_unixtime": "1755452070",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Нах ты так делаешь всегда",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Нах ты так делаешь всегда"
+    }
+   ]
+  },
+  {
+   "id": 511233,
+   "type": "message",
+   "date": "2025-08-17T20:34:33",
+   "date_unixtime": "1755452073",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я могу тебя вернуть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я могу тебя вернуть"
+    }
+   ]
+  },
+  {
+   "id": 511234,
+   "type": "message",
+   "date": "2025-08-17T20:34:40",
+   "date_unixtime": "1755452080",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Но объясни свою позицию тупизма",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Но объясни свою позицию тупизма"
+    }
+   ]
+  },
+  {
+   "id": 511235,
+   "type": "message",
+   "date": "2025-08-17T20:34:52",
+   "date_unixtime": "1755452092",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "тупых людей не осуждают",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "тупых людей не осуждают"
+    }
+   ]
+  },
+  {
+   "id": 511236,
+   "type": "message",
+   "date": "2025-08-17T20:35:02",
+   "date_unixtime": "1755452102",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я не выбирал с каким умом родиться",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я не выбирал с каким умом родиться"
+    }
+   ]
+  },
+  {
+   "id": 511237,
+   "type": "message",
+   "date": "2025-08-17T20:35:10",
+   "date_unixtime": "1755452110",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ты же знаешь что я не желал никогда тебе зла",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ты же знаешь что я не желал никогда тебе зла"
+    }
+   ]
+  },
+  {
+   "id": 511238,
+   "type": "message",
+   "date": "2025-08-17T20:35:20",
+   "date_unixtime": "1755452120",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Желал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Желал"
+    }
+   ]
+  },
+  {
+   "id": 511239,
+   "type": "message",
+   "date": "2025-08-17T20:35:20",
+   "date_unixtime": "1755452120",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "и не хотел тебя разочаровывать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "и не хотел тебя разочаровывать"
+    }
+   ]
+  },
+  {
+   "id": 511240,
+   "type": "message",
+   "date": "2025-08-17T20:35:24",
+   "date_unixtime": "1755452124",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Осенью и зимой",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Осенью и зимой"
+    }
+   ]
+  },
+  {
+   "id": 511241,
+   "type": "message",
+   "date": "2025-08-17T20:35:30",
+   "date_unixtime": "1755452130",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 511238,
+   "text": "искренне никогда",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "искренне никогда"
+    }
+   ]
+  },
+  {
+   "id": 511242,
+   "type": "message",
+   "date": "2025-08-17T20:35:35",
+   "date_unixtime": "1755452135",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "А зачем окно открытым оставил и отнекивался",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А зачем окно открытым оставил и отнекивался"
+    }
+   ]
+  },
+  {
+   "id": 511243,
+   "type": "message",
+   "date": "2025-08-17T20:35:41",
+   "date_unixtime": "1755452141",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Понятное дело что это ты ибо другому некому",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Понятное дело что это ты ибо другому некому"
+    }
+   ]
+  },
+  {
+   "id": 511244,
+   "type": "message",
+   "date": "2025-08-17T20:35:50",
+   "date_unixtime": "1755452150",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 511242,
+   "text": "не я реально помню что закрыл",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "не я реально помню что закрыл"
+    }
+   ]
+  },
+  {
+   "id": 511245,
+   "type": "message",
+   "date": "2025-08-17T20:35:52",
+   "date_unixtime": "1755452152",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 511241,
+   "text": "В любом случае желал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В любом случае желал"
+    }
+   ]
+  },
+  {
+   "id": 511246,
+   "type": "message",
+   "date": "2025-08-17T20:35:55",
+   "date_unixtime": "1755452155",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "но я уже извинился",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "но я уже извинился"
+    }
+   ]
+  },
+  {
+   "id": 511247,
+   "type": "message",
+   "date": "2025-08-17T20:36:01",
+   "date_unixtime": "1755452161",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "если даже не заркыл",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "если даже не заркыл"
+    }
+   ]
+  },
+  {
+   "id": 511248,
+   "type": "message",
+   "date": "2025-08-17T20:36:10",
+   "date_unixtime": "1755452170",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "может уже реально не помню",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "может уже реально не помню"
+    }
+   ]
+  },
+  {
+   "id": 511249,
+   "type": "message",
+   "date": "2025-08-17T20:36:19",
+   "date_unixtime": "1755452179",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 511245,
+   "text": "за это извинился 100 раз",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "за это извинился 100 раз"
+    }
+   ]
+  },
+  {
+   "id": 511250,
+   "type": "message",
+   "date": "2025-08-17T20:36:43",
+   "date_unixtime": "1755452203",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Извинения в жизни не стоят ничего",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Извинения в жизни не стоят ничего"
+    }
+   ]
+  },
+  {
+   "id": 511251,
+   "type": "message",
+   "date": "2025-08-17T20:36:49",
+   "date_unixtime": "1755452209",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 511243,
+   "text": "ну если так то да окей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну если так то да окей"
+    }
+   ]
+  },
+  {
+   "id": 511252,
+   "type": "message",
+   "date": "2025-08-17T20:36:49",
+   "date_unixtime": "1755452209",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Почему люди этого не понимают",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Почему люди этого не понимают"
+    }
+   ]
+  },
+  {
+   "id": 511253,
+   "type": "message",
+   "date": "2025-08-17T20:36:52",
+   "date_unixtime": "1755452212",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Это лишь слова",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Это лишь слова"
+    }
+   ]
+  },
+  {
+   "id": 511254,
+   "type": "message",
+   "date": "2025-08-17T20:36:53",
+   "date_unixtime": "1755452213",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 511250,
+   "text": "я знаю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я знаю"
+    }
+   ]
+  },
+  {
+   "id": 511255,
+   "type": "message",
+   "date": "2025-08-17T20:36:55",
+   "date_unixtime": "1755452215",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Смотрят на поступки",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Смотрят на поступки"
+    }
+   ]
+  },
+  {
+   "id": 511256,
+   "type": "message",
+   "date": "2025-08-17T20:36:56",
+   "date_unixtime": "1755452216",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Но ты",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Но ты"
+    }
+   ]
+  },
+  {
+   "id": 511257,
+   "type": "message",
+   "date": "2025-08-17T20:37:02",
+   "date_unixtime": "1755452222",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "За что извиняешься то и повторяешь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "За что извиняешься то и повторяешь"
+    }
+   ]
+  },
+  {
+   "id": 511258,
+   "type": "message",
+   "date": "2025-08-17T20:37:07",
+   "date_unixtime": "1755452227",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ну ты вроде последний шанс даешь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну ты вроде последний шанс даешь"
+    }
+   ]
+  },
+  {
+   "id": 511259,
+   "type": "message",
+   "date": "2025-08-17T20:37:08",
+   "date_unixtime": "1755452228",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "У тебя не укладывается в голове",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У тебя не укладывается в голове"
+    }
+   ]
+  },
+  {
+   "id": 511260,
+   "type": "message",
+   "date": "2025-08-17T20:37:15",
+   "date_unixtime": "1755452235",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 511258,
+   "text": "Я с тобой сейчас разговариваю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я с тобой сейчас разговариваю"
+    }
+   ]
+  },
+  {
+   "id": 511261,
+   "type": "message",
+   "date": "2025-08-17T20:37:17",
+   "date_unixtime": "1755452237",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "А потом уже решаю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А потом уже решаю"
+    }
+   ]
+  },
+  {
+   "id": 511262,
+   "type": "message",
+   "date": "2025-08-17T20:37:33",
+   "date_unixtime": "1755452253",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "хорошо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "хорошо"
+    }
+   ]
+  },
+  {
+   "id": 511263,
+   "type": "message",
+   "date": "2025-08-17T20:37:52",
+   "date_unixtime": "1755452272",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 511257,
+   "text": "да я стараюсь это все к минимуму сводить",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да я стараюсь это все к минимуму сводить"
+    }
+   ]
+  },
+  {
+   "id": 511264,
+   "type": "message",
+   "date": "2025-08-17T20:37:58",
+   "date_unixtime": "1755452278",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "все оплошности",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "все оплошности"
+    }
+   ]
+  },
+  {
+   "id": 511265,
+   "type": "message",
+   "date": "2025-08-17T20:38:10",
+   "date_unixtime": "1755452290",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я же намного больше косячил год назад например",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я же намного больше косячил год назад например"
+    }
+   ]
+  },
+  {
+   "id": 511266,
+   "type": "message",
+   "date": "2025-08-17T20:38:21",
+   "date_unixtime": "1755452301",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "конечно я не идеальный человек",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "конечно я не идеальный человек"
+    }
+   ]
+  },
+  {
+   "id": 511267,
+   "type": "message",
+   "date": "2025-08-17T20:38:35",
+   "date_unixtime": "1755452315",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "но и проступки которые я совершаю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "но и проступки которые я совершаю"
+    }
+   ]
+  },
+  {
+   "id": 511268,
+   "type": "message",
+   "date": "2025-08-17T20:38:41",
+   "date_unixtime": "1755452321",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я их делаю ненамеренно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я их делаю ненамеренно"
+    }
+   ]
+  },
+  {
+   "id": 511269,
+   "type": "message",
+   "date": "2025-08-17T20:38:44",
+   "date_unixtime": "1755452324",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "не со зла",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "не со зла"
+    }
+   ]
+  },
+  {
+   "id": 511270,
+   "type": "message",
+   "date": "2025-08-17T20:39:08",
+   "date_unixtime": "1755452348",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "мои слова конечно это просто слова",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "мои слова конечно это просто слова"
+    }
+   ]
+  },
+  {
+   "id": 511271,
+   "type": "message",
+   "date": "2025-08-17T20:39:29",
+   "date_unixtime": "1755452369",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "но я честно никогда не хотел кому-то дискомфорт причинить",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "но я честно никогда не хотел кому-то дискомфорт причинить"
+    }
+   ]
+  },
+  {
+   "id": 511272,
+   "type": "message",
+   "date": "2025-08-17T20:39:33",
+   "date_unixtime": "1755452373",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "просто долбоеб иногда",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "просто долбоеб иногда"
+    }
+   ]
+  },
+  {
+   "id": 511273,
+   "type": "message",
+   "date": "2025-08-17T20:40:14",
+   "date_unixtime": "1755452414",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 511268,
+   "text": "Это не причина",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Это не причина"
+    }
+   ]
+  },
+  {
+   "id": 511274,
+   "type": "message",
+   "date": "2025-08-17T20:40:36",
+   "date_unixtime": "1755452436",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "причина это то что я не думаю перед тем как что-то сделать или сказатб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "причина это то что я не думаю перед тем как что-то сделать или сказатб"
+    }
+   ]
+  },
+  {
+   "id": 511275,
+   "type": "message",
+   "date": "2025-08-17T20:40:40",
+   "date_unixtime": "1755452440",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "но это иногда",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "но это иногда"
+    }
+   ]
+  },
+  {
+   "id": 511276,
+   "type": "message",
+   "date": "2025-08-17T20:40:54",
+   "date_unixtime": "1755452454",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "сама же видела что у меня вырвалось то чего бы я в жизни не сказал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "сама же видела что у меня вырвалось то чего бы я в жизни не сказал"
+    }
+   ]
+  },
+  {
+   "id": 511277,
+   "type": "message",
+   "date": "2025-08-17T20:40:57",
+   "date_unixtime": "1755452457",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Стоп",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Стоп"
+    }
+   ]
+  },
+  {
+   "id": 511278,
+   "type": "message",
+   "date": "2025-08-17T20:40:57",
+   "date_unixtime": "1755452457",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "не обдумав",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "не обдумав"
+    }
+   ]
+  },
+  {
+   "id": 511279,
+   "type": "message",
+   "date": "2025-08-17T20:40:59",
+   "date_unixtime": "1755452459",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Не унижайся",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Не унижайся"
+    }
+   ]
+  },
+  {
+   "id": 511280,
+   "type": "message",
+   "date": "2025-08-17T20:41:02",
+   "date_unixtime": "1755452462",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Прекращай",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Прекращай"
+    }
+   ]
+  },
+  {
+   "id": 511281,
+   "type": "message",
+   "date": "2025-08-17T20:41:06",
+   "date_unixtime": "1755452466",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Дружище",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Дружище"
+    }
+   ]
+  },
+  {
+   "id": 511282,
+   "type": "message",
+   "date": "2025-08-17T20:41:06",
+   "date_unixtime": "1755452466",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "это просто поток мыслей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "это просто поток мыслей"
+    }
+   ]
+  },
+  {
+   "id": 511283,
+   "type": "message",
+   "date": "2025-08-17T20:41:29",
+   "date_unixtime": "1755452489",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я пытаюсь тебе донести то что я не хочу ссориться с тобой",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я пытаюсь тебе донести то что я не хочу ссориться с тобой"
+    }
+   ]
+  },
+  {
+   "id": 511284,
+   "type": "message",
+   "date": "2025-08-17T20:41:36",
+   "date_unixtime": "1755452496",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "и вообще ни с кем",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "и вообще ни с кем"
+    }
+   ]
+  },
+  {
+   "id": 511285,
+   "type": "message",
+   "date": "2025-08-17T20:41:41",
+   "date_unixtime": "1755452501",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "оно само происходит",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "оно само происходит"
+    }
+   ]
+  },
+  {
+   "id": 511286,
+   "type": "message",
+   "date": "2025-08-17T20:42:02",
+   "date_unixtime": "1755452522",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Никто ни с кем не хочет ссориться",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Никто ни с кем не хочет ссориться"
+    }
+   ]
+  },
+  {
+   "id": 511287,
+   "type": "message",
+   "date": "2025-08-17T20:42:10",
+   "date_unixtime": "1755452530",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Но никогда не упоминай больше Германа",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Но никогда не упоминай больше Германа"
+    }
+   ]
+  },
+  {
+   "id": 511288,
+   "type": "message",
+   "date": "2025-08-17T20:42:16",
+   "date_unixtime": "1755452536",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "конечно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "конечно"
+    }
+   ]
+  },
+  {
+   "id": 511289,
+   "type": "message",
+   "date": "2025-08-17T20:42:20",
+   "date_unixtime": "1755452540",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Его никто не минет при мне упоминать кроме меня самой и Киры с Машей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Его никто не минет при мне упоминать кроме меня самой и Киры с Машей"
+    }
+   ]
+  },
+  {
+   "id": 511290,
+   "type": "message",
+   "date": "2025-08-17T20:42:31",
+   "date_unixtime": "1755452551",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "хорошо я тебя услышал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "хорошо я тебя услышал"
+    }
+   ]
+  },
+  {
+   "id": 515143,
+   "type": "message",
+   "date": "2025-08-22T20:36:24",
+   "date_unixtime": "1755884184",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Есть сотка?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Есть сотка?"
+    }
+   ]
+  },
+  {
+   "id": 515144,
+   "type": "message",
+   "date": "2025-08-22T20:36:33",
+   "date_unixtime": "1755884193",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я себе на премку собираю дай боже",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я себе на премку собираю дай боже"
+    }
+   ]
+  },
+  {
+   "id": 515145,
+   "type": "message",
+   "date": "2025-08-22T20:36:35",
+   "date_unixtime": "1755884195",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Есть сотка?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Есть сотка?"
+    }
+   ]
+  },
+  {
+   "id": 515146,
+   "type": "message",
+   "date": "2025-08-22T20:36:40",
+   "date_unixtime": "1755884200",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webp",
+   "file_size": 12894,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 7082,
+   "media_type": "sticker",
+   "sticker_emoji": "🐶",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 515147,
+   "type": "message",
+   "date": "2025-08-22T20:36:47",
+   "date_unixtime": "1755884207",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "на хмели",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "на хмели"
+    }
+   ]
+  },
+  {
+   "id": 515148,
+   "type": "message",
+   "date": "2025-08-22T20:36:51",
+   "date_unixtime": "1755884211",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Приехали",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Приехали"
+    }
+   ]
+  },
+  {
+   "id": 515149,
+   "type": "message",
+   "date": "2025-08-22T20:36:59",
+   "date_unixtime": "1755884219",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "реально",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "реально"
+    }
+   ]
+  },
+  {
+   "id": 515150,
+   "type": "message",
+   "date": "2025-08-22T20:36:59",
+   "date_unixtime": "1755884219",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Вот какого постоянно шляться в мак",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вот какого постоянно шляться в мак"
+    }
+   ]
+  },
+  {
+   "id": 515151,
+   "type": "message",
+   "date": "2025-08-22T20:37:10",
+   "date_unixtime": "1755884230",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 515150,
+   "text": "я прошу на мак",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я прошу на мак"
+    }
+   ]
+  },
+  {
+   "id": 515152,
+   "type": "message",
+   "date": "2025-08-22T20:37:13",
+   "date_unixtime": "1755884233",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "300 рублей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "300 рублей"
+    }
+   ]
+  },
+  {
+   "id": 515153,
+   "type": "message",
+   "date": "2025-08-22T20:37:19",
+   "date_unixtime": "1755884239",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webp",
+   "file_size": 14720,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 8094,
+   "media_type": "sticker",
+   "sticker_emoji": "🙈",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 332,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 515268,
+   "type": "message",
+   "date": "2025-08-23T21:21:12",
+   "date_unixtime": "1755973272",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": [
+    {
+     "type": "link",
+     "text": "meet.google.com/dcp-bykt-fnv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "meet.google.com/dcp-bykt-fnv"
+    }
+   ]
+  },
+  {
+   "id": 515279,
+   "type": "message",
+   "date": "2025-08-24T01:08:31",
+   "date_unixtime": "1755986911",
+   "edited": "2025-08-24T01:21:34",
+   "edited_unixtime": "1755987694",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "можешь вырубать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "можешь вырубать"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Арсения",
+        "from_id": "user1269246406",
+        "date": "2025-08-24T01:21:34"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 515305,
+   "type": "message",
+   "date": "2025-08-24T14:59:21",
+   "date_unixtime": "1756036761",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Салик",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Салик"
+    }
+   ]
+  },
+  {
+   "id": 515306,
+   "type": "message",
+   "date": "2025-08-24T14:59:30",
+   "date_unixtime": "1756036770",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Как играть с компа с ребятами которые на телефоне",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Как играть с компа с ребятами которые на телефоне"
+    }
+   ]
+  },
+  {
+   "id": 515312,
+   "type": "message",
+   "date": "2025-08-24T16:19:43",
+   "date_unixtime": "1756041583",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "там сложно нужно майн бедрок скачать, а потом взломать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "там сложно нужно майн бедрок скачать, а потом взломать"
+    }
+   ]
+  },
+  {
+   "id": 515322,
+   "type": "message",
+   "date": "2025-08-24T16:28:08",
+   "date_unixtime": "1756042088",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 515312,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webp",
+   "file_size": 14720,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 8094,
+   "media_type": "sticker",
+   "sticker_emoji": "🙈",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 332,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 515538,
+   "type": "message",
+   "date": "2025-08-24T21:05:49",
+   "date_unixtime": "1756058749",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "отдохнула?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "отдохнула?"
+    }
+   ]
+  },
+  {
+   "id": 515539,
+   "type": "message",
+   "date": "2025-08-24T21:06:46",
+   "date_unixtime": "1756058806",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Нет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Нет"
+    }
+   ]
+  },
+  {
+   "id": 515540,
+   "type": "message",
+   "date": "2025-08-24T21:07:32",
+   "date_unixtime": "1756058852",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "отдыхай быстрее",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "отдыхай быстрее"
+    }
+   ]
+  },
+  {
+   "id": 515541,
+   "type": "message",
+   "date": "2025-08-24T21:07:53",
+   "date_unixtime": "1756058873",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_size": 60788,
+   "media_type": "voice_message",
+   "mime_type": "audio/ogg",
+   "duration_seconds": 15,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 515542,
+   "type": "message",
+   "date": "2025-08-24T21:08:08",
+   "date_unixtime": "1756058888",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "приятного аппетита",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "приятного аппетита"
+    }
+   ]
+  },
+  {
+   "id": 515543,
+   "type": "message",
+   "date": "2025-08-24T21:08:21",
+   "date_unixtime": "1756058901",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Спасибки",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Спасибки"
+    }
+   ]
+  },
+  {
+   "id": 515544,
+   "type": "message",
+   "date": "2025-08-24T21:08:23",
+   "date_unixtime": "1756058903",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 515541,
+   "text": "да лан переделаем",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да лан переделаем"
+    }
+   ]
+  },
+  {
+   "id": 515545,
+   "type": "message",
+   "date": "2025-08-24T21:08:45",
+   "date_unixtime": "1756058925",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Лиза пойдет с нами пойдет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Лиза пойдет с нами пойдет"
+    }
+   ]
+  },
+  {
+   "id": 515546,
+   "type": "message",
+   "date": "2025-08-24T21:08:54",
+   "date_unixtime": "1756058934",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "хорошо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "хорошо"
+    }
+   ]
+  },
+  {
+   "id": 515548,
+   "type": "message",
+   "date": "2025-08-24T21:18:01",
+   "date_unixtime": "1756059481",
+   "edited": "2025-08-24T21:19:07",
+   "edited_unixtime": "1756059547",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Через минут 20 пойдем",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Через минут 20 пойдем"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/AnimatedSticker (2).tgs",
+      "recent": [
+       {
+        "from": "salik",
+        "from_id": "user5668129038",
+        "date": "2025-08-24T21:19:07"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 515590,
+   "type": "message",
+   "date": "2025-08-24T21:24:33",
+   "date_unixtime": "1756059873",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Мы по зв?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Мы по зв?"
+    }
+   ]
+  },
+  {
+   "id": 515593,
+   "type": "message",
+   "date": "2025-08-24T21:24:44",
+   "date_unixtime": "1756059884",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я не могу",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я не могу"
+    }
+   ]
+  },
+  {
+   "id": 515594,
+   "type": "message",
+   "date": "2025-08-24T21:24:46",
+   "date_unixtime": "1756059886",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "мб позже",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "мб позже"
+    }
+   ]
+  },
+  {
+   "id": 515595,
+   "type": "message",
+   "date": "2025-08-24T21:24:48",
+   "date_unixtime": "1756059888",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "смогу",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "смогу"
+    }
+   ]
+  },
+  {
+   "id": 515596,
+   "type": "message",
+   "date": "2025-08-24T21:24:48",
+   "date_unixtime": "1756059888",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Оке",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Оке"
+    }
+   ]
+  },
+  {
+   "id": 515597,
+   "type": "message",
+   "date": "2025-08-24T21:24:50",
+   "date_unixtime": "1756059890",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Оке",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Оке"
+    }
+   ]
+  },
+  {
+   "id": 515979,
+   "type": "message",
+   "date": "2025-08-25T19:42:17",
+   "date_unixtime": "1756140137",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "завтра не сможешь погулять я маша рамис(но он сказал посмотрим)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "завтра не сможешь погулять я маша рамис(но он сказал посмотрим)"
+    }
+   ]
+  },
+  {
+   "id": 516217,
+   "type": "message",
+   "date": "2025-08-25T20:30:41",
+   "date_unixtime": "1756143041",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "forwarded_from": "salik",
+   "text": [
+    {
+     "type": "link",
+     "text": "https://youtu.be/j_FxcwuvKAI?si=QABtx62ec5u6rxNJ"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "https://youtu.be/j_FxcwuvKAI?si=QABtx62ec5u6rxNJ"
+    }
+   ]
+  },
+  {
+   "id": 516218,
+   "type": "message",
+   "date": "2025-08-25T20:33:07",
+   "date_unixtime": "1756143187",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Спасибо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Спасибо"
+    }
+   ]
+  },
+  {
+   "id": 516219,
+   "type": "message",
+   "date": "2025-08-25T20:33:11",
+   "date_unixtime": "1756143191",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 515979,
+   "text": "Ой",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ой"
+    }
+   ]
+  },
+  {
+   "id": 516220,
+   "type": "message",
+   "date": "2025-08-25T20:33:13",
+   "date_unixtime": "1756143193",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я не видела",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я не видела"
+    }
+   ]
+  },
+  {
+   "id": 516221,
+   "type": "message",
+   "date": "2025-08-25T20:33:15",
+   "date_unixtime": "1756143195",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Извиняй",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Извиняй"
+    }
+   ]
+  },
+  {
+   "id": 516222,
+   "type": "message",
+   "date": "2025-08-25T20:33:18",
+   "date_unixtime": "1756143198",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Посмотрим окей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Посмотрим окей"
+    }
+   ]
+  },
+  {
+   "id": 516223,
+   "type": "message",
+   "date": "2025-08-25T20:33:20",
+   "date_unixtime": "1756143200",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я хз",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я хз"
+    }
+   ]
+  },
+  {
+   "id": 516649,
+   "type": "message",
+   "date": "2025-08-26T16:59:49",
+   "date_unixtime": "1756216789",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 516222,
+   "text": "посмотрели?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "посмотрели?"
+    }
+   ]
+  },
+  {
+   "id": 516658,
+   "type": "message",
+   "date": "2025-08-26T17:08:48",
+   "date_unixtime": "1756217328",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я не пойду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я не пойду"
+    }
+   ]
+  },
+  {
+   "id": 516662,
+   "type": "message",
+   "date": "2025-08-26T17:10:05",
+   "date_unixtime": "1756217405",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "почему",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "почему"
+    }
+   ]
+  },
+  {
+   "id": 516663,
+   "type": "message",
+   "date": "2025-08-26T17:10:44",
+   "date_unixtime": "1756217444",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Кто идет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кто идет"
+    }
+   ]
+  },
+  {
+   "id": 516664,
+   "type": "message",
+   "date": "2025-08-26T17:11:29",
+   "date_unixtime": "1756217489",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "все чушпанчики кроме киры",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "все чушпанчики кроме киры"
+    }
+   ]
+  },
+  {
+   "id": 516725,
+   "type": "message",
+   "date": "2025-08-26T17:31:28",
+   "date_unixtime": "1756218688",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Пошлите",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Пошлите"
+    }
+   ]
+  },
+  {
+   "id": 516726,
+   "type": "message",
+   "date": "2025-08-26T17:31:36",
+   "date_unixtime": "1756218696",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Сможете подойти ко мне?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Сможете подойти ко мне?"
+    }
+   ]
+  },
+  {
+   "id": 516727,
+   "type": "message",
+   "date": "2025-08-26T17:31:44",
+   "date_unixtime": "1756218704",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "рамис отказался",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "рамис отказался"
+    }
+   ]
+  },
+  {
+   "id": 516728,
+   "type": "message",
+   "date": "2025-08-26T17:31:50",
+   "date_unixtime": "1756218710",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webp",
+   "file_size": 19542,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 9618,
+   "media_type": "sticker",
+   "sticker_emoji": "🤩",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 499,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 516729,
+   "type": "message",
+   "date": "2025-08-26T17:32:05",
+   "date_unixtime": "1756218725",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ну чо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну чо"
+    }
+   ]
+  },
+  {
+   "id": 516730,
+   "type": "message",
+   "date": "2025-08-26T17:32:07",
+   "date_unixtime": "1756218727",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "идти",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "идти"
+    }
+   ]
+  },
+  {
+   "id": 516731,
+   "type": "message",
+   "date": "2025-08-26T17:32:09",
+   "date_unixtime": "1756218729",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ли как",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ли как"
+    }
+   ]
+  },
+  {
+   "id": 516732,
+   "type": "message",
+   "date": "2025-08-26T17:32:17",
+   "date_unixtime": "1756218737",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Не я передумала",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Не я передумала"
+    }
+   ]
+  },
+  {
+   "id": 516735,
+   "type": "message",
+   "date": "2025-08-26T17:36:03",
+   "date_unixtime": "1756218963",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 516727,
+   "text": "от прогулки если что",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "от прогулки если что"
+    }
+   ]
+  },
+  {
+   "id": 516736,
+   "type": "message",
+   "date": "2025-08-26T17:36:19",
+   "date_unixtime": "1756218979",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 516732,
+   "text": "передумай еще раз",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "передумай еще раз"
+    }
+   ]
+  },
+  {
+   "id": 516737,
+   "type": "message",
+   "date": "2025-08-26T17:36:43",
+   "date_unixtime": "1756219003",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Вы с Машей идете что ли",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вы с Машей идете что ли"
+    }
+   ]
+  },
+  {
+   "id": 516738,
+   "type": "message",
+   "date": "2025-08-26T17:36:49",
+   "date_unixtime": "1756219009",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "да",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да"
+    }
+   ]
+  },
+  {
+   "id": 516739,
+   "type": "message",
+   "date": "2025-08-26T17:37:19",
+   "date_unixtime": "1756219039",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Давайте",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Давайте"
+    }
+   ]
+  },
+  {
+   "id": 516759,
+   "type": "message",
+   "date": "2025-08-26T18:04:26",
+   "date_unixtime": "1756220666",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "спускайся",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "спускайся"
+    }
+   ]
+  },
+  {
+   "id": 517351,
+   "type": "message",
+   "date": "2025-08-27T22:15:26",
+   "date_unixtime": "1756322126",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "арсения, ты можешь скинуть копию того нашего мира?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "арсения, ты можешь скинуть копию того нашего мира?"
+    }
+   ]
+  },
+  {
+   "id": 517357,
+   "type": "message",
+   "date": "2025-08-27T22:16:51",
+   "date_unixtime": "1756322211",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Как",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Как"
+    }
+   ]
+  },
+  {
+   "id": 517358,
+   "type": "message",
+   "date": "2025-08-27T22:17:16",
+   "date_unixtime": "1756322236",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "он у тебя должен хранится в памяти телефона",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "он у тебя должен хранится в памяти телефона"
+    }
+   ]
+  },
+  {
+   "id": 517359,
+   "type": "message",
+   "date": "2025-08-27T22:17:27",
+   "date_unixtime": "1756322247",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "просто в проводник название вводишь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "просто в проводник название вводишь"
+    }
+   ]
+  },
+  {
+   "id": 517360,
+   "type": "message",
+   "date": "2025-08-27T22:17:35",
+   "date_unixtime": "1756322255",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "и там должно тебе выдать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "и там должно тебе выдать"
+    }
+   ]
+  },
+  {
+   "id": 517369,
+   "type": "message",
+   "date": "2025-08-27T22:27:57",
+   "date_unixtime": "1756322877",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я пока занята",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я пока занята"
+    }
+   ]
+  },
+  {
+   "id": 517370,
+   "type": "message",
+   "date": "2025-08-27T22:28:08",
+   "date_unixtime": "1756322888",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Плюсом не могу выйти с мира",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Плюсом не могу выйти с мира"
+    }
+   ]
+  },
+  {
+   "id": 517371,
+   "type": "message",
+   "date": "2025-08-27T22:28:21",
+   "date_unixtime": "1756322901",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "хорошо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "хорошо"
+    }
+   ]
+  },
+  {
+   "id": 517432,
+   "type": "message",
+   "date": "2025-08-27T23:43:44",
+   "date_unixtime": "1756327424",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Вы заходите",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вы заходите"
+    }
+   ]
+  },
+  {
+   "id": 517433,
+   "type": "message",
+   "date": "2025-08-27T23:43:47",
+   "date_unixtime": "1756327427",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Или нет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Или нет"
+    }
+   ]
+  },
+  {
+   "id": 517434,
+   "type": "message",
+   "date": "2025-08-27T23:44:02",
+   "date_unixtime": "1756327442",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "маша на зарядке пока",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "маша на зарядке пока"
+    }
+   ]
+  },
+  {
+   "id": 517435,
+   "type": "message",
+   "date": "2025-08-27T23:44:41",
+   "date_unixtime": "1756327481",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "forwarded_from": "Арсения",
+   "text": "Я не буду играть, просто будет включено",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я не буду играть, просто будет включено"
+    }
+   ]
+  },
+  {
+   "id": 517448,
+   "type": "message",
+   "date": "2025-08-27T23:49:50",
+   "date_unixtime": "1756327790",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "а ты чо аяшла",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а ты чо аяшла"
+    }
+   ]
+  },
+  {
+   "id": 517449,
+   "type": "message",
+   "date": "2025-08-27T23:50:11",
+   "date_unixtime": "1756327811",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "У Маши траблы",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У Маши траблы"
+    }
+   ]
+  },
+  {
+   "id": 517450,
+   "type": "message",
+   "date": "2025-08-27T23:50:13",
+   "date_unixtime": "1756327813",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Зайди ещё раз",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Зайди ещё раз"
+    }
+   ]
+  },
+  {
+   "id": 517631,
+   "type": "message",
+   "date": "2025-08-29T19:17:37",
+   "date_unixtime": "1756484257",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ты с кем гуляешь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ты с кем гуляешь"
+    }
+   ]
+  },
+  {
+   "id": 517632,
+   "type": "message",
+   "date": "2025-08-29T19:26:23",
+   "date_unixtime": "1756484783",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "с богданом",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "с богданом"
+    }
+   ]
+  },
+  {
+   "id": 517633,
+   "type": "message",
+   "date": "2025-08-29T19:26:27",
+   "date_unixtime": "1756484787",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "павловым",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "павловым"
+    }
+   ]
+  },
+  {
+   "id": 517634,
+   "type": "message",
+   "date": "2025-08-29T19:26:31",
+   "date_unixtime": "1756484791",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "больше не с кем",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "больше не с кем"
+    }
+   ]
+  },
+  {
+   "id": 517635,
+   "type": "message",
+   "date": "2025-08-29T19:26:36",
+   "date_unixtime": "1756484796",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "все разъехались",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "все разъехались"
+    }
+   ]
+  },
+  {
+   "id": 517636,
+   "type": "message",
+   "date": "2025-08-29T19:26:53",
+   "date_unixtime": "1756484813",
+   "edited": "2025-08-29T19:27:17",
+   "edited_unixtime": "1756484837",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я вашу с машей фотку распечатал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я вашу с машей фотку распечатал"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Арсения",
+        "from_id": "user1269246406",
+        "date": "2025-08-29T19:27:17"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 517637,
+   "type": "message",
+   "date": "2025-08-29T19:26:59",
+   "date_unixtime": "1756484819",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "она должна будет тебе отдать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "она должна будет тебе отдать"
+    }
+   ]
+  },
+  {
+   "id": 517638,
+   "type": "message",
+   "date": "2025-08-29T19:27:25",
+   "date_unixtime": "1756484845",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 517635,
+   "text": "А я то тут",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А я то тут"
+    }
+   ]
+  },
+  {
+   "id": 517639,
+   "type": "message",
+   "date": "2025-08-29T19:27:29",
+   "date_unixtime": "1756484849",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ну Клас)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну Клас)"
+    }
+   ]
+  },
+  {
+   "id": 517640,
+   "type": "message",
+   "date": "2025-08-29T19:27:57",
+   "date_unixtime": "1756484877",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 517638,
+   "text": "так ты гн гуляешь ж",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "так ты гн гуляешь ж"
+    }
+   ]
+  },
+  {
+   "id": 517641,
+   "type": "message",
+   "date": "2025-08-29T19:30:47",
+   "date_unixtime": "1756485047",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я ща иду в парк",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я ща иду в парк"
+    }
+   ]
+  },
+  {
+   "id": 517642,
+   "type": "message",
+   "date": "2025-08-29T19:30:54",
+   "date_unixtime": "1756485054",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Прогуляться",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Прогуляться"
+    }
+   ]
+  },
+  {
+   "id": 517643,
+   "type": "message",
+   "date": "2025-08-29T19:30:58",
+   "date_unixtime": "1756485058",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "о",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "о"
+    }
+   ]
+  },
+  {
+   "id": 517644,
+   "type": "message",
+   "date": "2025-08-29T19:31:09",
+   "date_unixtime": "1756485069",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "встретимся на 5 сек?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "встретимся на 5 сек?"
+    }
+   ]
+  },
+  {
+   "id": 517645,
+   "type": "message",
+   "date": "2025-08-29T19:31:23",
+   "date_unixtime": "1756485083",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я около беседки той где мы сидели",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я около беседки той где мы сидели"
+    }
+   ]
+  },
+  {
+   "id": 517646,
+   "type": "message",
+   "date": "2025-08-29T19:31:24",
+   "date_unixtime": "1756485084",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Вперед",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вперед"
+    }
+   ]
+  },
+  {
+   "id": 517647,
+   "type": "message",
+   "date": "2025-08-29T19:31:31",
+   "date_unixtime": "1756485091",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 517645,
+   "text": "Иди знаешь куда",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Иди знаешь куда"
+    }
+   ]
+  },
+  {
+   "id": 517648,
+   "type": "message",
+   "date": "2025-08-29T19:31:31",
+   "date_unixtime": "1756485091",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ты откуда пойдешь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ты откуда пойдешь"
+    }
+   ]
+  },
+  {
+   "id": 517649,
+   "type": "message",
+   "date": "2025-08-29T19:31:31",
+   "date_unixtime": "1756485091",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ща",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ща"
+    }
+   ]
+  },
+  {
+   "id": 517650,
+   "type": "message",
+   "date": "2025-08-29T19:31:41",
+   "date_unixtime": "1756485101",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "По мнишь вход со стороны больницы?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "По мнишь вход со стороны больницы?"
+    }
+   ]
+  },
+  {
+   "id": 517651,
+   "type": "message",
+   "date": "2025-08-29T19:31:51",
+   "date_unixtime": "1756485111",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ща посмотрю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ща посмотрю"
+    }
+   ]
+  },
+  {
+   "id": 517652,
+   "type": "message",
+   "date": "2025-08-29T19:32:13",
+   "date_unixtime": "1756485133",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "это гдее",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "это гдее"
+    }
+   ]
+  },
+  {
+   "id": 517653,
+   "type": "message",
+   "date": "2025-08-29T19:32:17",
+   "date_unixtime": "1756485137",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "покажи по карте",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "покажи по карте"
+    }
+   ]
+  },
+  {
+   "id": 517654,
+   "type": "message",
+   "date": "2025-08-29T19:32:26",
+   "date_unixtime": "1756485146",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "location_information": {
+    "latitude": 54.899229,
+    "longitude": 52.303475
+   },
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 517655,
+   "type": "message",
+   "date": "2025-08-29T19:32:43",
+   "date_unixtime": "1756485163",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Все или туда",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Все или туда"
+    }
+   ]
+  },
+  {
+   "id": 517656,
+   "type": "message",
+   "date": "2025-08-29T19:32:49",
+   "date_unixtime": "1756485169",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "иду",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "иду"
+    }
+   ]
+  },
+  {
+   "id": 518981,
+   "type": "message",
+   "date": "2025-09-02T15:35:43",
+   "date_unixtime": "1756816543",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "У тебя есть 20 рублей?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У тебя есть 20 рублей?"
+    }
+   ]
+  },
+  {
+   "id": 518982,
+   "type": "message",
+   "date": "2025-09-02T15:35:44",
+   "date_unixtime": "1756816544",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "В долг",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В долг"
+    }
+   ]
+  },
+  {
+   "id": 518983,
+   "type": "message",
+   "date": "2025-09-02T15:35:58",
+   "date_unixtime": "1756816558",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webp",
+   "file_size": 13228,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 8332,
+   "media_type": "sticker",
+   "sticker_emoji": "👄",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 518984,
+   "type": "message",
+   "date": "2025-09-02T15:35:58",
+   "date_unixtime": "1756816558",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webp",
+   "file_size": 12856,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 7574,
+   "media_type": "sticker",
+   "sticker_emoji": "👄",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 518985,
+   "type": "message",
+   "date": "2025-09-02T15:36:07",
+   "date_unixtime": "1756816567",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ща",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ща"
+    }
+   ]
+  },
+  {
+   "id": 518988,
+   "type": "message",
+   "date": "2025-09-02T15:36:50",
+   "date_unixtime": "1756816610",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "потом",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "потом"
+    }
+   ]
+  },
+  {
+   "id": 518989,
+   "type": "message",
+   "date": "2025-09-02T15:37:26",
+   "date_unixtime": "1756816646",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ой не",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ой не"
+    }
+   ]
+  },
+  {
+   "id": 518990,
+   "type": "message",
+   "date": "2025-09-02T15:37:29",
+   "date_unixtime": "1756816649",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Потом не надо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Потом не надо"
+    }
+   ]
+  },
+  {
+   "id": 518991,
+   "type": "message",
+   "date": "2025-09-02T15:37:31",
+   "date_unixtime": "1756816651",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Лан забей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Лан забей"
+    }
+   ]
+  },
+  {
+   "id": 518992,
+   "type": "message",
+   "date": "2025-09-02T15:37:37",
+   "date_unixtime": "1756816657",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "оке",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "оке"
+    }
+   ]
+  },
+  {
+   "id": 523534,
+   "type": "message",
+   "date": "2025-09-12T18:28:21",
+   "date_unixtime": "1757690901",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я пишу Германа",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я пишу Германа"
+    }
+   ]
+  },
+  {
+   "id": 523535,
+   "type": "message",
+   "date": "2025-09-12T18:28:26",
+   "date_unixtime": "1757690906",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "У",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У"
+    }
+   ]
+  },
+  {
+   "id": 523536,
+   "type": "message",
+   "date": "2025-09-12T18:28:28",
+   "date_unixtime": "1757690908",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Герману",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Герману"
+    }
+   ]
+  },
+  {
+   "id": 523537,
+   "type": "message",
+   "date": "2025-09-12T18:28:37",
+   "date_unixtime": "1757690917",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "не надо мы больше не будем так шутить",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "не надо мы больше не будем так шутить"
+    }
+   ]
+  },
+  {
+   "id": 523538,
+   "type": "message",
+   "date": "2025-09-12T18:28:39",
+   "date_unixtime": "1757690919",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "прости",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "прости"
+    }
+   ]
+  },
+  {
+   "id": 523541,
+   "type": "message",
+   "date": "2025-09-12T18:29:24",
+   "date_unixtime": "1757690964",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я ору",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я ору"
+    }
+   ]
+  },
+  {
+   "id": 523542,
+   "type": "message",
+   "date": "2025-09-12T18:32:05",
+   "date_unixtime": "1757691125",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "чо написала",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "чо написала"
+    }
+   ]
+  },
+  {
+   "id": 523543,
+   "type": "message",
+   "date": "2025-09-12T18:34:00",
+   "date_unixtime": "1757691240",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Нет, не написала",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Нет, не написала"
+    }
+   ]
+  },
+  {
+   "id": 523544,
+   "type": "message",
+   "date": "2025-09-12T18:34:20",
+   "date_unixtime": "1757691260",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Я не знаю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я не знаю"
+    }
+   ]
+  },
+  {
+   "id": 523545,
+   "type": "message",
+   "date": "2025-09-12T18:34:22",
+   "date_unixtime": "1757691262",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Очень хочется",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Очень хочется"
+    }
+   ]
+  },
+  {
+   "id": 523546,
+   "type": "message",
+   "date": "2025-09-12T18:34:26",
+   "date_unixtime": "1757691266",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Но я этого не делаю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Но я этого не делаю"
+    }
+   ]
+  },
+  {
+   "id": 523547,
+   "type": "message",
+   "date": "2025-09-12T18:34:30",
+   "date_unixtime": "1757691270",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Уже недели три",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Уже недели три"
+    }
+   ]
+  },
+  {
+   "id": 523548,
+   "type": "message",
+   "date": "2025-09-12T18:34:31",
+   "date_unixtime": "1757691271",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Две",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Две"
+    }
+   ]
+  },
+  {
+   "id": 523549,
+   "type": "message",
+   "date": "2025-09-12T18:42:25",
+   "date_unixtime": "1757691745",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "не надо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "не надо"
+    }
+   ]
+  },
+  {
+   "id": 523550,
+   "type": "message",
+   "date": "2025-09-12T18:42:27",
+   "date_unixtime": "1757691747",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "держись",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "держись"
+    }
+   ]
+  },
+  {
+   "id": 523551,
+   "type": "message",
+   "date": "2025-09-12T18:42:30",
+   "date_unixtime": "1757691750",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "потом пройдеи",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "потом пройдеи"
+    }
+   ]
+  },
+  {
+   "id": 523552,
+   "type": "message",
+   "date": "2025-09-12T18:42:37",
+   "date_unixtime": "1757691757",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "это как зависимость",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "это как зависимость"
+    }
+   ]
+  },
+  {
+   "id": 523553,
+   "type": "message",
+   "date": "2025-09-12T18:50:17",
+   "date_unixtime": "1757692217",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "reply_to_message_id": 523552,
+   "text": "Я знаю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я знаю"
+    }
+   ]
+  },
+  {
+   "id": 523554,
+   "type": "message",
+   "date": "2025-09-12T18:50:20",
+   "date_unixtime": "1757692220",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Уже 5 лет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Уже 5 лет"
+    }
+   ]
+  },
+  {
+   "id": 523555,
+   "type": "message",
+   "date": "2025-09-12T18:50:22",
+   "date_unixtime": "1757692222",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Прикинь Салават",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Прикинь Салават"
+    }
+   ]
+  },
+  {
+   "id": 523556,
+   "type": "message",
+   "date": "2025-09-12T18:50:24",
+   "date_unixtime": "1757692224",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "5 лет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "5 лет"
+    }
+   ]
+  },
+  {
+   "id": 523557,
+   "type": "message",
+   "date": "2025-09-12T18:53:42",
+   "date_unixtime": "1757692422",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "эх(",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "эх("
+    }
+   ]
+  },
+  {
+   "id": 523558,
+   "type": "message",
+   "date": "2025-09-12T18:53:47",
+   "date_unixtime": "1757692427",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "йа",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "йа"
+    }
+   ]
+  },
+  {
+   "id": 523560,
+   "type": "message",
+   "date": "2025-09-12T19:00:06",
+   "date_unixtime": "1757692806",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Йа",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Йа"
+    }
+   ]
+  },
+  {
+   "id": 523565,
+   "type": "message",
+   "date": "2025-09-12T20:13:41",
+   "date_unixtime": "1757697221",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "случайно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "случайно"
+    }
+   ]
+  },
+  {
+   "id": 523566,
+   "type": "message",
+   "date": "2025-09-12T20:13:47",
+   "date_unixtime": "1757697227",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "меня нет в твоем ток",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "меня нет в твоем ток"
+    }
+   ]
+  },
+  {
+   "id": 523567,
+   "type": "message",
+   "date": "2025-09-12T20:13:48",
+   "date_unixtime": "1757697228",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "гк",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "гк"
+    }
+   ]
+  },
+  {
+   "id": 523614,
+   "type": "message",
+   "date": "2025-09-12T20:47:53",
+   "date_unixtime": "1757699273",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Опять?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Опять?"
+    }
+   ]
+  },
+  {
+   "id": 523615,
+   "type": "message",
+   "date": "2025-09-12T20:48:10",
+   "date_unixtime": "1757699290",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ты там есть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ты там есть"
+    }
+   ]
+  },
+  {
+   "id": 523618,
+   "type": "message",
+   "date": "2025-09-12T20:52:13",
+   "date_unixtime": "1757699533",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "мне уведомление не пришло",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "мне уведомление не пришло"
+    }
+   ]
+  },
+  {
+   "id": 523619,
+   "type": "message",
+   "date": "2025-09-12T20:52:18",
+   "date_unixtime": "1757699538",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "ты бы хоть предупрелила",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ты бы хоть предупрелила"
+    }
+   ]
+  },
+  {
+   "id": 523623,
+   "type": "message",
+   "date": "2025-09-12T20:55:10",
+   "date_unixtime": "1757699710",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Насчет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Насчет"
+    }
+   ]
+  },
+  {
+   "id": 523625,
+   "type": "message",
+   "date": "2025-09-12T21:04:50",
+   "date_unixtime": "1757700290",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "reply_to_message_id": 523619,
+   "text": "что добавила меня",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "что добавила меня"
+    }
+   ]
+  },
+  {
+   "id": 523626,
+   "type": "message",
+   "date": "2025-09-12T21:07:27",
+   "date_unixtime": "1757700447",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Ты уже давно там",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ты уже давно там"
+    }
+   ]
+  },
+  {
+   "id": 523627,
+   "type": "message",
+   "date": "2025-09-12T21:07:29",
+   "date_unixtime": "1757700449",
+   "from": "Арсения",
+   "from_id": "user1269246406",
+   "text": "Приехали",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Приехали"
+    }
+   ]
+  },
+  {
+   "id": 523628,
+   "type": "message",
+   "date": "2025-09-12T21:07:50",
+   "date_unixtime": "1757700470",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "а ну вот",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а ну вот"
+    }
+   ]
+  },
+  {
+   "id": 523629,
+   "type": "message",
+   "date": "2025-09-12T21:07:52",
+   "date_unixtime": "1757700472",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "спасибо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "спасибо"
+    }
+   ]
+  }
+ ]
+}

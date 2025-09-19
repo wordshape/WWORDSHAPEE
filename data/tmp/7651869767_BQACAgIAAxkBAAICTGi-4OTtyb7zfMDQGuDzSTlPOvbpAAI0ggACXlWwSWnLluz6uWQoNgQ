@@ -1,0 +1,10050 @@
+<!DOCTYPE html>
+<html>
+
+ <head>
+
+  <meta charset="utf-8"/>
+<title>Exported Data</title>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+  <link href="css/style.css" rel="stylesheet"/>
+
+  <script src="js/script.js" type="text/javascript">
+
+  </script>
+
+ </head>
+
+ <body onload="CheckLocation();">
+
+  <div class="page_wrap">
+
+   <div class="page_header">
+
+    <div class="content">
+
+     <div class="text bold">
+даня 
+     </div>
+
+    </div>
+
+   </div>
+
+   <div class="page_body chat_page">
+
+    <div class="history">
+
+     <a class="pagination block_link" href="messages9.html">
+Previous messages
+     </a>
+
+     <div class="message service" id="message-147">
+
+      <div class="body details">
+2 July 2025
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448036">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:46:56 UTC+03:00">
+15:46
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+ну да ночью
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448037">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:46:57 UTC+03:00">
+15:46
+       </div>
+
+       <div class="text">
+только
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448038">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:47:00 UTC+03:00">
+15:47
+       </div>
+
+       <div class="text">
+не вечером
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448039">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:47:05 UTC+03:00">
+15:47
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+пиздабол ты
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448040">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:47:20 UTC+03:00">
+15:47
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+не
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448041">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:47:25 UTC+03:00">
+15:47
+       </div>
+
+       <div class="text">
+реально
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448042">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:47:32 UTC+03:00">
+15:47
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="media_wrap clearfix">
+
+        <div class="media clearfix pull_left media_photo">
+
+         <div class="fill pull_left">
+
+         </div>
+
+         <div class="body">
+
+          <div class="title bold">
+Photo
+          </div>
+
+          <div class="description">
+Not included, change data exporting settings to download.
+          </div>
+
+          <div class="status details">
+576×1280, 152.7 KB
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+       <div class="text">
+6 можно сходить
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448043">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:50:35 UTC+03:00">
+15:50
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Сегодня
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448044">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:50:37 UTC+03:00">
+15:50
+       </div>
+
+       <div class="text">
+Ласт
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448045">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:50:44 UTC+03:00">
+15:50
+       </div>
+
+       <div class="text">
+Можем погулять
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448046">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:50:49 UTC+03:00">
+15:50
+       </div>
+
+       <div class="text">
+Я потому что
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448047">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:50:52 UTC+03:00">
+15:50
+       </div>
+
+       <div class="text">
+Собираться
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448048">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:50:54 UTC+03:00">
+15:50
+       </div>
+
+       <div class="text">
+Буду
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448049">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:50:57 UTC+03:00">
+15:50
+       </div>
+
+       <div class="text">
+Завтра
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448050">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:51:06 UTC+03:00">
+15:51
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+бля чел
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448051">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:51:10 UTC+03:00">
+15:51
+       </div>
+
+       <div class="text">
+тогда на порнас
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448052">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:51:13 UTC+03:00">
+15:51
+       </div>
+
+       <div class="text">
+туда
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448053">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:51:25 UTC+03:00">
+15:51
+       </div>
+
+       <div class="text">
+дача мактрахера
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448054">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:51:45 UTC+03:00">
+15:51
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+А ты шаришь
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448055">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:51:51 UTC+03:00">
+15:51
+       </div>
+
+       <div class="text">
+Где грифона ?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448056">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:51:57 UTC+03:00">
+15:51
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+кто
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448057">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:52:09 UTC+03:00">
+15:52
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Грифоны
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448058">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:53:06 UTC+03:00">
+15:53
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+на мосту
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448059">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:53:10 UTC+03:00">
+15:53
+       </div>
+
+       <div class="text">
+каком-то
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448060">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:53:16 UTC+03:00">
+15:53
+       </div>
+
+       <div class="text">
+да похуй на них
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448061">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:53:35 UTC+03:00">
+15:53
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Не
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448062">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:53:43 UTC+03:00">
+15:53
+       </div>
+
+       <div class="text">
+Мне надо
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448063">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:54:14 UTC+03:00">
+15:54
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+зачем
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448064">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:54:40 UTC+03:00">
+15:54
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Блять надо
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448065">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:54:43 UTC+03:00">
+15:54
+       </div>
+
+       <div class="text">
+Фотоотчет
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448066">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:54:46 UTC+03:00">
+15:54
+       </div>
+
+       <div class="text">
+Отправить
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448067">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:55:31 UTC+03:00">
+15:55
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+бля
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448068">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:55:40 UTC+03:00">
+15:55
+       </div>
+
+       <div class="text">
+а на порнас
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448069">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:55:49 UTC+03:00">
+15:55
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Кладмен
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448070">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:55:55 UTC+03:00">
+15:55
+       </div>
+
+       <div class="text">
+Мудак
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448071">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:56:04 UTC+03:00">
+15:56
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+😨😨😨
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448072">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:56:23 UTC+03:00">
+15:56
+       </div>
+
+       <div class="text">
+не ну я могу конечно соизволить
+       </div>
+
+       <span class="reactions">
+
+        <span class="reaction">
+
+         <span class="emoji">
+❤
+         </span>
+
+         <span class="userpics">
+
+          <div class="userpic userpic5" style="width: 20px; height: 20px">
+
+           <div class="initials" style="line-height: 20px" title="даня">
+д
+           </div>
+
+          </div>
+
+         </span>
+
+        </span>
+
+       </span>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448073">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:56:31 UTC+03:00">
+15:56
+       </div>
+
+       <div class="text">
+с тобой на этих гриферов
+       </div>
+
+       <span class="reactions">
+
+        <span class="reaction">
+
+         <span class="emoji">
+❤
+         </span>
+
+         <span class="userpics">
+
+          <div class="userpic userpic5" style="width: 20px; height: 20px">
+
+           <div class="initials" style="line-height: 20px" title="даня">
+д
+           </div>
+
+          </div>
+
+         </span>
+
+        </span>
+
+       </span>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448074">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:56:40 UTC+03:00">
+15:56
+       </div>
+
+       <div class="text">
+только потом на порнушку
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448075">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:56:58 UTC+03:00">
+15:56
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message448074" onclick="return GoToMessage(448074)">this message</a>
+       </div>
+
+       <div class="text">
+На порнухе опасно
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448076">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:57:07 UTC+03:00">
+15:57
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+нет я тебя наебал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448077">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:57:34 UTC+03:00">
+15:57
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Я своими
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448078">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:57:36 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+Глазами
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448079">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:57:38 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+Видел
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448080">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:57:40 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+Медведя
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448081">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:57:46 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+Повезло что он на привязи был
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448082">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:58:00 UTC+03:00">
+15:58
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+так мы по залупе ходили
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448083">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:58:06 UTC+03:00">
+15:58
+       </div>
+
+       <div class="text">
+а надо было по норм местам
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448084">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:58:23 UTC+03:00">
+15:58
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ну надо
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448085">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:58:27 UTC+03:00">
+15:58
+       </div>
+
+       <div class="text">
+Пораньше
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448086">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 15:59:05 UTC+03:00">
+15:59
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+во сколько
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448087">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:03:33 UTC+03:00">
+16:03
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+я хз в 6
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448088">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:03:40 UTC+03:00">
+16:03
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+го раньше
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448089">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:03:44 UTC+03:00">
+16:03
+       </div>
+
+       <div class="text">
+в 5
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448090">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:03:50 UTC+03:00">
+16:03
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+ок
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448091">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:03:54 UTC+03:00">
+16:03
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+на сд
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448092">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:04:19 UTC+03:00">
+16:04
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+ок
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448093">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:55:34 UTC+03:00">
+16:55
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ты где
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448094">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:55:43 UTC+03:00">
+16:55
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+На конверте
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448095">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:55:48 UTC+03:00">
+16:55
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448096">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:55:49 UTC+03:00">
+16:55
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="pull_left forwarded userpic_wrap">
+
+        <div class="userpic userpic8" style="width: 42px; height: 42px">
+
+         <div class="initials" style="line-height: 42px">
+E
+         </div>
+
+        </div>
+
+       </div>
+
+       <div class="forwarded body">
+
+        <div class="from_name">
+Exile <span class="date details" title="02.07.2025 16:48:58 UTC+03:00"> 02.07.2025 16:48:58</span>
+        </div>
+
+        <div class="media_wrap clearfix">
+
+         <div class="media clearfix pull_left media_video">
+
+          <div class="fill pull_left">
+
+          </div>
+
+          <div class="body">
+
+           <div class="title bold">
+Video message
+           </div>
+
+           <div class="description">
+Not included, change data exporting settings to download.
+           </div>
+
+           <div class="status details">
+00:11, 1.4 MB
+           </div>
+
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448097">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:55:59 UTC+03:00">
+16:55
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ты еблан
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448098">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:56:01 UTC+03:00">
+16:56
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Я выхожу
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448099">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 16:56:05 UTC+03:00">
+16:56
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+окей
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448100">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:11:39 UTC+03:00">
+17:11
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ты где
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448101">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:12:28 UTC+03:00">
+17:12
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Еду
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448102">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:12:35 UTC+03:00">
+17:12
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+где блять
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448103">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:12:59 UTC+03:00">
+17:12
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ты че приехал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448104">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:13:01 UTC+03:00">
+17:13
+       </div>
+
+       <div class="text">
+Уже ?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448105">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:13:15 UTC+03:00">
+17:13
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448106">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:13:20 UTC+03:00">
+17:13
+       </div>
+
+       <div class="text">
+я же сказал в 5 на сд
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448107">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:14:05 UTC+03:00">
+17:14
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Блять я думал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448108">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:14:07 UTC+03:00">
+17:14
+       </div>
+
+       <div class="text">
+Выходить
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448109">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:18:13 UTC+03:00">
+17:18
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+боже
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448110">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:18:18 UTC+03:00">
+17:18
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Да блять
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448111">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:18:20 UTC+03:00">
+17:18
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+еблан
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448112">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:18:20 UTC+03:00">
+17:18
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Щас я буду
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448113">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:18:21 UTC+03:00">
+17:18
+       </div>
+
+       <div class="text">
+Уже
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message448114">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:18:23 UTC+03:00">
+17:18
+       </div>
+
+       <div class="text">
+Ебло
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448115">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 17:18:24 UTC+03:00">
+17:18
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+долбан
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message448116">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="02.07.2025 20:39:26 UTC+03:00">
+20:39
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+долбАный рот
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message service" id="message-148">
+
+      <div class="body details">
+3 July 2025
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449116">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:01:55 UTC+03:00">
+17:01
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Долбаный рот
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449117">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:02:15 UTC+03:00">
+17:02
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449118">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:02:32 UTC+03:00">
+17:02
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Мне надо внатуре магнитики какие-то
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449119">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:02:40 UTC+03:00">
+17:02
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+<a href = "stickers/AnimatedSticker (3).tgs">⌨️</a><a href = "stickers/AnimatedSticker (4).tgs">⌨️</a><a href = "stickers/AnimatedSticker (5).tgs">⌨️</a><a href = "stickers/AnimatedSticker (6).tgs">⌨️</a><a href = "stickers/AnimatedSticker (7).tgs">⌨️</a><a href = "stickers/AnimatedSticker (8).tgs">⌨️</a><a href = "stickers/AnimatedSticker (9).tgs">⌨️</a><a href = "stickers/AnimatedSticker (10).tgs">⌨️</a>
+       </div>
+
+       <span class="reactions">
+
+        <span class="reaction">
+
+         <span class="emoji">
+❤
+         </span>
+
+         <span class="userpics">
+
+          <div class="userpic userpic5" style="width: 20px; height: 20px">
+
+           <div class="initials" style="line-height: 20px" title="даня">
+д
+           </div>
+
+          </div>
+
+         </span>
+
+        </span>
+
+       </span>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449120">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:02:43 UTC+03:00">
+17:02
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Надо найти где то
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449121">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:02:51 UTC+03:00">
+17:02
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+так сходи в тц
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449122">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:02:53 UTC+03:00">
+17:02
+       </div>
+
+       <div class="text">
+любое
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449123">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:03:03 UTC+03:00">
+17:03
+       </div>
+
+       <div class="text">
+даже в меркури
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449124">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:03:21 UTC+03:00">
+17:03
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ты думаешь в Гули вери
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449125">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:03:22 UTC+03:00">
+17:03
+       </div>
+
+       <div class="text">
+Есть
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449126">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:03:42 UTC+03:00">
+17:03
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ну хз надо посмотреть в интернете
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449127">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:07:24 UTC+03:00">
+17:07
+       </div>
+
+       <div class="text">
+боя реально надо
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449128">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:07:28 UTC+03:00">
+17:07
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Нету шо то нихуя
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449129">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:07:29 UTC+03:00">
+17:07
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+хули ты раньше не сказал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449130">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:07:34 UTC+03:00">
+17:07
+       </div>
+
+       <div class="text">
+мне тоже надо
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449131">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:07:41 UTC+03:00">
+17:07
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message449128" onclick="return GoToMessage(449128)">this message</a>
+       </div>
+
+       <div class="text">
+можно не магнитики
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449132">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:07:47 UTC+03:00">
+17:07
+       </div>
+
+       <div class="text">
+типа зефир
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449133">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:07:48 UTC+03:00">
+17:07
+       </div>
+
+       <div class="text">
+чай
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449134">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:07:52 UTC+03:00">
+17:07
+       </div>
+
+       <div class="text">
+шоколад
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449135">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:07:56 UTC+03:00">
+17:07
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ну так а где
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449136">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:07:56 UTC+03:00">
+17:07
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+питерские
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449137">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:08:00 UTC+03:00">
+17:08
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ебаный сырок
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449138">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:08:11 UTC+03:00">
+17:08
+       </div>
+
+       <div class="text">
+Можно ебаный сырок
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449139">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:09:03 UTC+03:00">
+17:09
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+надо Кронштадтский зефир
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449140">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:09:05 UTC+03:00">
+17:09
+       </div>
+
+       <div class="text">
+он вкусный
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449141">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:13:06 UTC+03:00">
+17:13
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Не
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449142">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:13:07 UTC+03:00">
+17:13
+       </div>
+
+       <div class="text">
+Нахуй
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449143">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:13:09 UTC+03:00">
+17:13
+       </div>
+
+       <div class="text">
+Тогда
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449144">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:13:10 UTC+03:00">
+17:13
+       </div>
+
+       <div class="text">
+Без
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449145">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:13:12 UTC+03:00">
+17:13
+       </div>
+
+       <div class="text">
+Сувениров
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449146">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:13:24 UTC+03:00">
+17:13
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ну ое
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449147">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:13:38 UTC+03:00">
+17:13
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Туда ехать
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449148">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:13:43 UTC+03:00">
+17:13
+       </div>
+
+       <div class="text">
+Нбанешся
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449149">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:14:24 UTC+03:00">
+17:14
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+так он не там продается вроде
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449150">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:15:16 UTC+03:00">
+17:15
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Тогда ладно
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449151">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:15:26 UTC+03:00">
+17:15
+       </div>
+
+       <div class="text">
+А то вдруг его надо в гнезде именно там
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449152">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:15:29 UTC+03:00">
+17:15
+       </div>
+
+       <div class="text">
+Доставать
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449153">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:15:53 UTC+03:00">
+17:15
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+не
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449154">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 17:15:59 UTC+03:00">
+17:15
+       </div>
+
+       <div class="text">
+он не вылупляется
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449157">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 21:41:25 UTC+03:00">
+21:41
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+я сначала подумал что там буров на фоне
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449158">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 21:41:25 UTC+03:00">
+21:41
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="pull_left forwarded userpic_wrap">
+
+        <div class="userpic userpic8" style="width: 42px; height: 42px">
+
+         <div class="initials" style="line-height: 42px">
+E
+         </div>
+
+        </div>
+
+       </div>
+
+       <div class="forwarded body">
+
+        <div class="from_name">
+Exile <span class="date details" title="03.07.2025 19:33:27 UTC+03:00"> 03.07.2025 19:33:27</span>
+        </div>
+
+        <div class="media_wrap clearfix">
+
+         <div class="media clearfix pull_left media_video">
+
+          <div class="fill pull_left">
+
+          </div>
+
+          <div class="body">
+
+           <div class="title bold">
+Video message
+           </div>
+
+           <div class="description">
+Not included, change data exporting settings to download.
+           </div>
+
+           <div class="status details">
+00:26, 3.4 MB
+           </div>
+
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449159">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="03.07.2025 21:41:37 UTC+03:00">
+21:41
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+а это данила педрила
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message service" id="message-149">
+
+      <div class="body details">
+4 July 2025
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449356">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:30:19 UTC+03:00">
+21:30
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+я напиздел
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449357">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:30:22 UTC+03:00">
+21:30
+       </div>
+
+       <div class="text">
+походу
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449359">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:30:31 UTC+03:00">
+21:30
+       </div>
+
+       <div class="text">
+ты накаркал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449362">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:30:38 UTC+03:00">
+21:30
+       </div>
+
+       <div class="text">
+то что я сегоднч не поеду
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449363">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:30:39 UTC+03:00">
+21:30
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+вси
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449364">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:30:44 UTC+03:00">
+21:30
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+я реально не поехал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449365">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:30:46 UTC+03:00">
+21:30
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+реально
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449366">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:30:47 UTC+03:00">
+21:30
+       </div>
+
+       <div class="text">
+пиздец
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449367">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:30:49 UTC+03:00">
+21:30
+       </div>
+
+       <div class="text">
+докажи
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449369">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:30:52 UTC+03:00">
+21:30
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+из за проблеммы какой то там
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449371">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:31:16 UTC+03:00">
+21:31
+       </div>
+
+       <div class="media_wrap clearfix">
+
+        <div class="media clearfix pull_left media_video">
+
+         <div class="fill pull_left">
+
+         </div>
+
+         <div class="body">
+
+          <div class="title bold">
+Video message
+          </div>
+
+          <div class="description">
+Not included, change data exporting settings to download.
+          </div>
+
+          <div class="status details">
+00:04, 328.5 KB
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449375">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 21:31:32 UTC+03:00">
+21:31
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+пиздаа
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449440">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 22:20:48 UTC+03:00">
+22:20
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+и хули мы вчера не гуляли
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449443">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 22:24:14 UTC+03:00">
+22:24
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+я хз
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449444">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 22:24:21 UTC+03:00">
+22:24
+       </div>
+
+       <div class="text">
+я ждал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449445">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 22:24:27 UTC+03:00">
+22:24
+       </div>
+
+       <div class="text">
+про билет
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449446">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 22:24:29 UTC+03:00">
+22:24
+       </div>
+
+       <div class="text">
+инфу
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449447">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 22:24:42 UTC+03:00">
+22:24
+       </div>
+
+       <div class="text">
+ты завтра уезжаешь?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449448">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 22:25:52 UTC+03:00">
+22:25
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message449449">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 22:25:54 UTC+03:00">
+22:25
+       </div>
+
+       <div class="text">
+утром
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message449450">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="04.07.2025 22:26:03 UTC+03:00">
+22:26
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+GG
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message service" id="message-150">
+
+      <div class="body details">
+5 July 2025
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451614">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 07:54:13 UTC+03:00">
+07:54
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+бля чел какого хуя
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451615">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 07:54:22 UTC+03:00">
+07:54
+       </div>
+
+       <div class="text">
+у меня тоже рейс отменили
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451669">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 10:15:08 UTC+03:00">
+10:15
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Че нах
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451670">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 10:37:10 UTC+03:00">
+10:37
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+да я сам в ахуе
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451677">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 10:48:59 UTC+03:00">
+10:48
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Гулять
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451678">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 10:49:03 UTC+03:00">
+10:49
+       </div>
+
+       <div class="text">
+?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451679">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:00:12 UTC+03:00">
+11:00
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+хз я спать пиздец хочу
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451680">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:00:37 UTC+03:00">
+11:00
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ну в 5
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451681">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:01:05 UTC+03:00">
+11:01
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+позже
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451682">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:01:18 UTC+03:00">
+11:01
+       </div>
+
+       <div class="text">
+ты сам то когда уезжаешь
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451683">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:01:45 UTC+03:00">
+11:01
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+6
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451684">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:01:56 UTC+03:00">
+11:01
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+что 6
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451685">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:02:51 UTC+03:00">
+11:02
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+6 числа
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451686">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:03:09 UTC+03:00">
+11:03
+       </div>
+
+       <div class="text">
+Завтра утром
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451687">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:28:46 UTC+03:00">
+11:28
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message451677" onclick="return GoToMessage(451677)">this message</a>
+       </div>
+
+       <div class="text">
+не
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451688">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:28:50 UTC+03:00">
+11:28
+       </div>
+
+       <div class="text">
+сорян
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451689">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:29:56 UTC+03:00">
+11:29
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Почему
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451830">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:45:17 UTC+03:00">
+11:45
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Понял
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451831">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:46:25 UTC+03:00">
+11:46
+       </div>
+
+       <div class="text">
+Вот чувак надо теперь это найти
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451832">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:46:25 UTC+03:00">
+11:46
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="pull_left forwarded userpic_wrap">
+
+        <div class="userpic userpic8" style="width: 42px; height: 42px">
+
+         <div class="initials" style="line-height: 42px">
+Й
+         </div>
+
+        </div>
+
+       </div>
+
+       <div class="forwarded body">
+
+        <div class="from_name">
+Йоп, Ян Топлес <span class="date details" title="02.07.2025 22:52:05 UTC+03:00"> 02.07.2025 22:52:05</span>
+        </div>
+
+        <div class="media_wrap clearfix">
+
+         <div class="media clearfix pull_left media_video">
+
+          <div class="fill pull_left">
+
+          </div>
+
+          <div class="body">
+
+           <div class="title bold">
+Video message
+           </div>
+
+           <div class="description">
+Not included, change data exporting settings to download.
+           </div>
+
+           <div class="status details">
+00:09, 1.1 MB
+           </div>
+
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451833">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:46:46 UTC+03:00">
+11:46
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+да мне нужно с билетами ебаться
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451834">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:46:52 UTC+03:00">
+11:46
+       </div>
+
+       <div class="text">
+с этой всей хуйней
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451835">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:46:56 UTC+03:00">
+11:46
+       </div>
+
+       <div class="text">
+это тебе не автобус
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451836">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:47:10 UTC+03:00">
+11:47
+       </div>
+
+       <div class="text">
+ща новые билеты надо купить
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451837">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:47:16 UTC+03:00">
+11:47
+       </div>
+
+       <div class="text">
+деньги вернуть
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451838">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:47:18 UTC+03:00">
+11:47
+       </div>
+
+       <div class="text">
+за старые
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451839">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:47:23 UTC+03:00">
+11:47
+       </div>
+
+       <div class="text">
+короче дел дохуища
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451840">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:47:28 UTC+03:00">
+11:47
+       </div>
+
+       <div class="text">
+так что звини
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451841">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:47:29 UTC+03:00">
+11:47
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ну так блять тебе до 5 часов
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451842">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:47:38 UTC+03:00">
+11:47
+       </div>
+
+       <div class="text">
+Не справится
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451843">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:47:40 UTC+03:00">
+11:47
+       </div>
+
+       <div class="text">
+?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451844">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:47:48 UTC+03:00">
+11:47
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+надо чтоб деньги пришли
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451845">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:47:55 UTC+03:00">
+11:47
+       </div>
+
+       <div class="text">
+они могут хоть когда прийти
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message451851">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:48:26 UTC+03:00">
+11:48
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Так ты же этого не знаешь
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message451855">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="05.07.2025 11:48:50 UTC+03:00">
+11:48
+       </div>
+
+       <div class="text">
+Ладно разбирайся
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message service" id="message-151">
+
+      <div class="body details">
+8 July 2025
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message454852">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="08.07.2025 21:16:15 UTC+03:00">
+21:16
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+хули ты тушишь
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message454853">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="08.07.2025 21:17:13 UTC+03:00">
+21:17
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="media_wrap clearfix">
+
+        <div class="media clearfix pull_left media_video">
+
+         <div class="fill pull_left">
+
+         </div>
+
+         <div class="body">
+
+          <div class="title bold">
+Video message
+          </div>
+
+          <div class="description">
+Not included, change data exporting settings to download.
+          </div>
+
+          <div class="status details">
+00:15, 1.9 MB
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message454854">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="08.07.2025 21:25:38 UTC+03:00">
+21:25
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ты тушишь
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message454855">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="08.07.2025 21:25:45 UTC+03:00">
+21:25
+       </div>
+
+       <div class="text">
+огонил
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message454857">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="08.07.2025 22:15:43 UTC+03:00">
+22:15
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+А
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message454858">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="08.07.2025 22:15:44 UTC+03:00">
+22:15
+       </div>
+
+       <div class="text">
+Блть
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message454859">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="08.07.2025 22:15:49 UTC+03:00">
+22:15
+       </div>
+
+       <div class="text">
+Тик ток ебаный
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message454860">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="08.07.2025 22:15:54 UTC+03:00">
+22:15
+       </div>
+
+       <div class="text">
+У меня впн не работает
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message service" id="message-152">
+
+      <div class="body details">
+9 July 2025
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455362">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:02:39 UTC+03:00">
+13:02
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="media_wrap clearfix">
+
+        <div class="media clearfix pull_left media_photo">
+
+         <div class="fill pull_left">
+
+         </div>
+
+         <div class="body">
+
+          <div class="title bold">
+Photo
+          </div>
+
+          <div class="description">
+Not included, change data exporting settings to download.
+          </div>
+
+          <div class="status details">
+591×1280, 58.0 KB
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455363">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:02:42 UTC+03:00">
+13:02
+       </div>
+
+       <div class="text">
+Суки ебаные
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455365">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:09:59 UTC+03:00">
+13:09
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+рил
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455366">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:10:20 UTC+03:00">
+13:10
+       </div>
+
+       <div class="text">
+теперь я могу в Казань ходить
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455374">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:11:07 UTC+03:00">
+13:11
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Там не новый
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455376">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:11:15 UTC+03:00">
+13:11
+       </div>
+
+       <div class="text">
+Там хуй
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455378">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:11:24 UTC+03:00">
+13:11
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455381">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:11:28 UTC+03:00">
+13:11
+       </div>
+
+       <div class="text">
+зато мне ближе
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455385">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:11:36 UTC+03:00">
+13:11
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Запор
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455388">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:11:58 UTC+03:00">
+13:11
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+запор крамбл куки
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455389">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:12:27 UTC+03:00">
+13:12
+       </div>
+
+       <div class="media_wrap clearfix">
+
+        <div class="media clearfix pull_left media_video">
+
+         <div class="fill pull_left">
+
+         </div>
+
+         <div class="body">
+
+          <div class="title bold">
+Video file
+          </div>
+
+          <div class="description">
+Not included, change data exporting settings to download.
+          </div>
+
+          <div class="status details">
+00:08, 1.0 MB
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+       <div class="text">
+узнаешь?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455392">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:12:48 UTC+03:00">
+13:12
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Не-а
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455393">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:12:54 UTC+03:00">
+13:12
+       </div>
+
+       <div class="text">
+Это Казань ?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455394">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:12:55 UTC+03:00">
+13:12
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+как так
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455395">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:12:57 UTC+03:00">
+13:12
+       </div>
+
+       <div class="text">
+нет
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455396">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:00 UTC+03:00">
+13:13
+       </div>
+
+       <div class="text">
+это кроншт
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455397">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:00 UTC+03:00">
+13:13
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ааа
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455398">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:08 UTC+03:00">
+13:13
+       </div>
+
+       <div class="text">
+Это Казань я понял
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455399">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:10 UTC+03:00">
+13:13
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message455396" onclick="return GoToMessage(455396)">this message</a>
+       </div>
+
+       <div class="text">
+А
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455400">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:15 UTC+03:00">
+13:13
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message455398" onclick="return GoToMessage(455398)">this message</a>
+       </div>
+
+       <div class="text">
+ахахахахах
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455401">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:15 UTC+03:00">
+13:13
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Так ты еще далеко
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455402">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:19 UTC+03:00">
+13:13
+       </div>
+
+       <div class="text">
+Значит
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455403">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:22 UTC+03:00">
+13:13
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+чо тупой
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455405">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:27 UTC+03:00">
+13:13
+       </div>
+
+       <div class="text">
+как бы я тебе отправил
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455406">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:30 UTC+03:00">
+13:13
+       </div>
+
+       <div class="text">
+из самолета
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455407">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:37 UTC+03:00">
+13:13
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Там вай фай есть
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455408">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:13:39 UTC+03:00">
+13:13
+       </div>
+
+       <div class="text">
+Проводной
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455409">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:14:16 UTC+03:00">
+13:14
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+он только для фильмов
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455410">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:14:19 UTC+03:00">
+13:14
+       </div>
+
+       <div class="text">
+которые уже
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455411">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:14:22 UTC+03:00">
+13:14
+       </div>
+
+       <div class="text">
+скачаны
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455413">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:14:41 UTC+03:00">
+13:14
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Нихуя там что даже фильмы скачанные нельзя посмотреть
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455414">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:14:48 UTC+03:00">
+13:14
+       </div>
+
+       <div class="text">
+Мемчик
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455415">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:14:53 UTC+03:00">
+13:14
+       </div>
+
+       <div class="text">
+И скоко тебе лететь
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455417">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:03 UTC+03:00">
+13:15
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ты туп
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455418">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:05 UTC+03:00">
+13:15
+       </div>
+
+       <div class="text">
+я уже дома
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455419">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:12 UTC+03:00">
+13:15
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ну
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455420">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:15 UTC+03:00">
+13:15
+       </div>
+
+       <div class="text">
+Мне поебать
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455421">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:20 UTC+03:00">
+13:15
+       </div>
+
+       <div class="text">
+Сколько ты летел
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455422">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:23 UTC+03:00">
+13:15
+       </div>
+
+       <div class="text">
+Я спрашиваю
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455423">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:24 UTC+03:00">
+13:15
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+2 часа
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455424">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:27 UTC+03:00">
+13:15
+       </div>
+
+       <div class="text">
+споловинькой
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455425">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:37 UTC+03:00">
+13:15
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Понятно
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455426">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:40 UTC+03:00">
+13:15
+       </div>
+
+       <div class="text">
+Ахуеть
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455427">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:51 UTC+03:00">
+13:15
+       </div>
+
+       <div class="text">
+Мне в 10 раз больше лететь
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455428">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:15:55 UTC+03:00">
+13:15
+       </div>
+
+       <div class="text">
+На автобусе
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455429">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:03 UTC+03:00">
+13:16
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+хуево
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455430">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:06 UTC+03:00">
+13:16
+       </div>
+
+       <div class="text">
+ты уже там?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455431">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:11 UTC+03:00">
+13:16
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455432">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:14 UTC+03:00">
+13:16
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+в Ленобласти?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455433">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:18 UTC+03:00">
+13:16
+       </div>
+
+       <div class="text">
+с егоровым
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455434">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:18 UTC+03:00">
+13:16
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455435">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:24 UTC+03:00">
+13:16
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+с женой егоровой
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455436">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:31 UTC+03:00">
+13:16
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Женя
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455437">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:35 UTC+03:00">
+13:16
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455438">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:39 UTC+03:00">
+13:16
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Жени
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455439">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:16:50 UTC+03:00">
+13:16
+       </div>
+
+       <div class="text">
+Жинка
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455440">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:00 UTC+03:00">
+13:17
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455441">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:00 UTC+03:00">
+13:17
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Жиробасина
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455442">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:04 UTC+03:00">
+13:17
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ХАХАЗАЗАЗ
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455443">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:24 UTC+03:00">
+13:17
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Тут вода
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455444">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:25 UTC+03:00">
+13:17
+       </div>
+
+       <div class="text">
+Очень
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455445">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:30 UTC+03:00">
+13:17
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+где
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455446">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:30 UTC+03:00">
+13:17
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Жестко идет
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455447">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:38 UTC+03:00">
+13:17
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+пиздос
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455449">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:45 UTC+03:00">
+13:17
+       </div>
+
+       <div class="text">
+так в Питере тоже было
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455450">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:48 UTC+03:00">
+13:17
+       </div>
+
+       <div class="text">
+Что-то
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455452">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:17:56 UTC+03:00">
+13:17
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Тут больно мыться
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455455">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:18:07 UTC+03:00">
+13:18
+       </div>
+
+       <div class="text">
+Тут напор Бляьь ебанутый
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455462">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:18:31 UTC+03:00">
+13:18
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ахуеть
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455464">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:18:40 UTC+03:00">
+13:18
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Тут даже насосы в другую сторону ставят что напор меньше был
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455467">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:18:50 UTC+03:00">
+13:18
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+бать
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455468">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:18:51 UTC+03:00">
+13:18
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Щас я тебе запишу
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455469">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:18:53 UTC+03:00">
+13:18
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ебать*
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455470">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:19:08 UTC+03:00">
+13:19
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="media_wrap clearfix">
+
+        <div class="media clearfix pull_left media_video">
+
+         <div class="fill pull_left">
+
+         </div>
+
+         <div class="body">
+
+          <div class="title bold">
+Video message
+          </div>
+
+          <div class="description">
+Not included, change data exporting settings to download.
+          </div>
+
+          <div class="status details">
+00:05, 705.7 KB
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455471">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:19:21 UTC+03:00">
+13:19
+       </div>
+
+       <div class="text">
+Чуть кран не вылакало
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455472">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:19:25 UTC+03:00">
+13:19
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+пищлец
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455473">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:19:34 UTC+03:00">
+13:19
+       </div>
+
+       <div class="text">
+ты оч дурень
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455474">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:19:43 UTC+03:00">
+13:19
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Это сегодня повезло что хотяб есть вода
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455475">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:19:45 UTC+03:00">
+13:19
+       </div>
+
+       <div class="text">
+Кстати
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455476">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:07 UTC+03:00">
+13:20
+       </div>
+
+       <div class="media_wrap clearfix">
+
+        <div class="media clearfix pull_left media_photo">
+
+         <div class="fill pull_left">
+
+         </div>
+
+         <div class="body">
+
+          <div class="title bold">
+Photo
+          </div>
+
+          <div class="description">
+Not included, change data exporting settings to download.
+          </div>
+
+          <div class="status details">
+591×1280, 78.7 KB
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455477">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:11 UTC+03:00">
+13:20
+       </div>
+
+       <div class="text">
+И вот такая
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455478">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:12 UTC+03:00">
+13:20
+       </div>
+
+       <div class="text">
+Хуйня
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455479">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:15 UTC+03:00">
+13:20
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="media_wrap clearfix">
+
+        <div class="media clearfix pull_left media_photo">
+
+         <div class="fill pull_left">
+
+         </div>
+
+         <div class="body">
+
+          <div class="title bold">
+Photo
+          </div>
+
+          <div class="description">
+Not included, change data exporting settings to download.
+          </div>
+
+          <div class="status details">
+720×1280, 290.4 KB
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+       <div class="text">
+во найди дворцовую
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455480">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:30 UTC+03:00">
+13:20
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message455476" onclick="return GoToMessage(455476)">this message</a>
+       </div>
+
+       <div class="text">
+типа 33 градуса?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455481">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:33 UTC+03:00">
+13:20
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455482">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:40 UTC+03:00">
+13:20
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ебать дохуя
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455483">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:40 UTC+03:00">
+13:20
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ну это пиздеж
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455484">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:46 UTC+03:00">
+13:20
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+как можно здесь жить
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455485">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:46 UTC+03:00">
+13:20
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Больше на 5 где то
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455486">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:20:49 UTC+03:00">
+13:20
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+как вы живете
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455487">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:21:04 UTC+03:00">
+13:21
+       </div>
+
+       <div class="text">
+никак не живем люди нас всех убили пса на мясо пустили
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455488">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:21:13 UTC+03:00">
+13:21
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message455479" onclick="return GoToMessage(455479)">this message</a>
+       </div>
+
+       <div class="text">
+ищи
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455489">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:21:25 UTC+03:00">
+13:21
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message455488" onclick="return GoToMessage(455488)">this message</a>
+       </div>
+
+       <div class="text">
+Она там в далеке
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455490">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:21:41 UTC+03:00">
+13:21
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="media_wrap clearfix">
+
+        <div class="media clearfix pull_left media_photo">
+
+         <div class="fill pull_left">
+
+         </div>
+
+         <div class="body">
+
+          <div class="title bold">
+Photo
+          </div>
+
+          <div class="description">
+Not included, change data exporting settings to download.
+          </div>
+
+          <div class="status details">
+720×1280, 292.1 KB
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455491">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:22:07 UTC+03:00">
+13:22
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455492">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:22:10 UTC+03:00">
+13:22
+       </div>
+
+       <div class="text">
+Там
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message455493">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:22:15 UTC+03:00">
+13:22
+       </div>
+
+       <div class="text">
+И я имел ввиду
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message455494">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="09.07.2025 13:22:16 UTC+03:00">
+13:22
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+молодец
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message service" id="message-153">
+
+      <div class="body details">
+23 August 2025
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515176">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 08:37:04 UTC+03:00">
+08:37
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Ay
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515177">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 08:37:08 UTC+03:00">
+08:37
+       </div>
+
+       <div class="text">
+Йоу
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515178">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 08:37:12 UTC+03:00">
+08:37
+       </div>
+
+       <div class="text">
+Челик
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515179">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 08:37:14 UTC+03:00">
+08:37
+       </div>
+
+       <div class="text">
+Шо ты там
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515190">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:54:13 UTC+03:00">
+15:54
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+хуя ты
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515191">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:54:23 UTC+03:00">
+15:54
+       </div>
+
+       <div class="text">
+я только 30 числа прилечу
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515192">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:54:39 UTC+03:00">
+15:54
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Я 31
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515193">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:54:44 UTC+03:00">
+15:54
+       </div>
+
+       <div class="text">
+Я просто
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515194">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:54:46 UTC+03:00">
+15:54
+       </div>
+
+       <div class="text">
+Написал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515195">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:54:52 UTC+03:00">
+15:54
+       </div>
+
+       <div class="text">
+А че там
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515196">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:54:54 UTC+03:00">
+15:54
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message515179" onclick="return GoToMessage(515179)">this message</a>
+       </div>
+
+       <div class="text">
+норм а ты
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515197">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:07 UTC+03:00">
+15:55
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Не че не пишут
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515198">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:11 UTC+03:00">
+15:55
+       </div>
+
+       <div class="text">
+За колледж
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515199">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:14 UTC+03:00">
+15:55
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+хз
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515200">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:17 UTC+03:00">
+15:55
+       </div>
+
+       <div class="text">
+похуй всем
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515201">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:30 UTC+03:00">
+15:55
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Нас Дементьев
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515202">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:33 UTC+03:00">
+15:55
+       </div>
+
+       <div class="text">
+Бросил
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515203">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:37 UTC+03:00">
+15:55
+       </div>
+
+       <div class="text">
+И не кто не взял
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515204">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:39 UTC+03:00">
+15:55
+       </div>
+
+       <div class="text">
+Походу
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515205">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:48 UTC+03:00">
+15:55
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+да лан
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515206">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:53 UTC+03:00">
+15:55
+       </div>
+
+       <div class="text">
+чо там такого
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515207">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:55:56 UTC+03:00">
+15:55
+       </div>
+
+       <div class="text">
+наоборот кайф
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515208">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:56:05 UTC+03:00">
+15:56
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Хах
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515209">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:56:06 UTC+03:00">
+15:56
+       </div>
+
+       <div class="text">
+Ну да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515210">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:56:16 UTC+03:00">
+15:56
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+не придется шкериться от него
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515211">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:56:31 UTC+03:00">
+15:56
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Да ему
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515212">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:56:33 UTC+03:00">
+15:56
+       </div>
+
+       <div class="text">
+Похуй
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515213">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:56:36 UTC+03:00">
+15:56
+       </div>
+
+       <div class="text">
+Было
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515214">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:56:48 UTC+03:00">
+15:56
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ну все равно как-то не очень
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515215">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:57:21 UTC+03:00">
+15:57
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Да норм было
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515216">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:57:22 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+За то
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515217">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:57:25 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+Он добрый
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515218">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:57:27 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+Мега
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515219">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:57:28 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+Был
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515220">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:57:38 UTC+03:00">
+15:57
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ну да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515221">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:57:41 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+и отмазывал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515222">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:57:47 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+и заявления забирал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515223">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:57:54 UTC+03:00">
+15:57
+       </div>
+
+       <div class="text">
+а щас надо самим все
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515224">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:00 UTC+03:00">
+15:58
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Внатуре
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515226">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:03 UTC+03:00">
+15:58
+       </div>
+
+       <div class="text">
+Да пизда
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515228">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:06 UTC+03:00">
+15:58
+       </div>
+
+       <div class="text">
+Там же поидее
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515230">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:18 UTC+03:00">
+15:58
+       </div>
+
+       <div class="text">
+Говорили что то про бассейн
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515231">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:19 UTC+03:00">
+15:58
+       </div>
+
+       <div class="text">
+Еще
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515233">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:22 UTC+03:00">
+15:58
+       </div>
+
+       <div class="text">
+Вместо физры
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515234">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:25 UTC+03:00">
+15:58
+       </div>
+
+       <div class="text">
+Это вообще пиздец
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515235">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:30 UTC+03:00">
+15:58
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+я не буду
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515236">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:31 UTC+03:00">
+15:58
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Мне кажется
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515237">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:42 UTC+03:00">
+15:58
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+я скажу что я плавать не умею
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515238">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:58:46 UTC+03:00">
+15:58
+       </div>
+
+       <div class="text">
+и что я воды боюсь
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515239">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:59:48 UTC+03:00">
+15:59
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Не поверят
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515240">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:59:50 UTC+03:00">
+15:59
+       </div>
+
+       <div class="text">
+Нахуя
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515241">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:59:53 UTC+03:00">
+15:59
+       </div>
+
+       <div class="text">
+Это придумали
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515242">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 15:59:56 UTC+03:00">
+15:59
+       </div>
+
+       <div class="text">
+Вообще
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515243">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 16:00:02 UTC+03:00">
+16:00
+       </div>
+
+       <div class="text">
+Лан я погнал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515244">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 16:00:07 UTC+03:00">
+16:00
+       </div>
+
+       <div class="text">
+У меня 10 процентов
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message515245">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 16:00:09 UTC+03:00">
+16:00
+       </div>
+
+       <div class="text">
+Того все ебал
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515246">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 16:00:10 UTC+03:00">
+16:00
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+давай
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message515247">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="23.08.2025 16:00:13 UTC+03:00">
+16:00
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Айфон мини
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message service" id="message-154">
+
+      <div class="body details">
+30 August 2025
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517872">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:16:12 UTC+03:00">
+15:16
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ты видел наше расписание новое
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517873">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:16:18 UTC+03:00">
+15:16
+       </div>
+
+       <div class="text">
+это пиздец какой-то
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517874">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:16:34 UTC+03:00">
+15:16
+       </div>
+
+       <div class="text">
+мы как на Энгельса едем послезавтра?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517879">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:22:48 UTC+03:00">
+15:22
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message517872" onclick="return GoToMessage(517872)">this message</a>
+       </div>
+
+       <div class="text">
+Да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517880">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:22:48 UTC+03:00">
+15:22
+       </div>
+
+       <div class="text">
+Интересно это с нуля мы будем учить
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517881">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:22:48 UTC+03:00">
+15:22
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message517874" onclick="return GoToMessage(517874)">this message</a>
+       </div>
+
+       <div class="text">
+Я не ебу
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517882">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:22:48 UTC+03:00">
+15:22
+       </div>
+
+       <div class="text">
+Я еще даже не приехал в Питер
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517883">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:22:48 UTC+03:00">
+15:22
+       </div>
+
+       <div class="text">
+Я только завтра приеду
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517884">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:38:24 UTC+03:00">
+15:38
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message517883" onclick="return GoToMessage(517883)">this message</a>
+       </div>
+
+       <div class="text">
+я помню
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517885">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:38:24 UTC+03:00">
+15:38
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message517880" onclick="return GoToMessage(517880)">this message</a>
+       </div>
+
+       <div class="text">
+ну да уж
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517886">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:38:29 UTC+03:00">
+15:38
+       </div>
+
+       <div class="text">
+откуда у нас база
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517889">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:38:44 UTC+03:00">
+15:38
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Это пиздец
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517890">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:38:47 UTC+03:00">
+15:38
+       </div>
+
+       <div class="text">
+Какой-то
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517891">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:38:52 UTC+03:00">
+15:38
+       </div>
+
+       <div class="text">
+А не предметы
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517892">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:38:56 UTC+03:00">
+15:38
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+реально
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517893">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:39:06 UTC+03:00">
+15:39
+       </div>
+
+       <div class="text">
+я вот только прилетел кстати
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517894">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:39:15 UTC+03:00">
+15:39
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Кайф
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517895">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:39:21 UTC+03:00">
+15:39
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+да
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517896">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:39:25 UTC+03:00">
+15:39
+       </div>
+
+       <div class="text">
+давай тоже
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517897">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:39:27 UTC+03:00">
+15:39
+       </div>
+
+       <div class="text">
+завтра
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517898">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:39:38 UTC+03:00">
+15:39
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Шо там
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517899">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:39:40 UTC+03:00">
+15:39
+       </div>
+
+       <div class="text">
+Холодно
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517900">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:39:41 UTC+03:00">
+15:39
+       </div>
+
+       <div class="text">
+?
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517901">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:39:47 UTC+03:00">
+15:39
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+ну так
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517902">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:40:21 UTC+03:00">
+15:40
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Газ в лен область
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517903">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:40:48 UTC+03:00">
+15:40
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+не ебу
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517904">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:40:48 UTC+03:00">
+15:40
+       </div>
+
+       <div class="text">
+я на улице минут 5 побыл
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517905">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:40:59 UTC+03:00">
+15:40
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message517902" onclick="return GoToMessage(517902)">this message</a>
+       </div>
+
+       <div class="text">
+не
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517906">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:41:12 UTC+03:00">
+15:41
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message517904" onclick="return GoToMessage(517904)">this message</a>
+       </div>
+
+       <div class="text">
+ебать чо с инетом
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517907">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:41:12 UTC+03:00">
+15:41
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Стрелять и взрывать гранаты
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517908">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:41:22 UTC+03:00">
+15:41
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message517906" onclick="return GoToMessage(517906)">this message</a>
+       </div>
+
+       <div class="text">
+Че там
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517909">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:41:44 UTC+03:00">
+15:41
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message517908" onclick="return GoToMessage(517908)">this message</a>
+       </div>
+
+       <div class="text">
+метро
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517910">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:41:44 UTC+03:00">
+15:41
+       </div>
+
+       <div class="text">
+а так норм вроде
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517911">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:41:44 UTC+03:00">
+15:41
+       </div>
+
+       <div class="text">
+не глушат
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517912">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:41:59 UTC+03:00">
+15:41
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Блять
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517913">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:42:05 UTC+03:00">
+15:42
+       </div>
+
+       <div class="text">
+Там не работает
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517914">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:42:09 UTC+03:00">
+15:42
+       </div>
+
+       <div class="text">
+Тг звонки больше
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517915">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:42:15 UTC+03:00">
+15:42
+       </div>
+
+       <div class="text">
+Пипец
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517916">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:42:28 UTC+03:00">
+15:42
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+даа
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517917">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:42:32 UTC+03:00">
+15:42
+       </div>
+
+       <div class="text">
+это пизда
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517918">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:43:57 UTC+03:00">
+15:43
+       </div>
+
+       <div class="reply_to details">
+In reply to <a href="#go_to_message517914" onclick="return GoToMessage(517914)">this message</a>
+       </div>
+
+       <div class="text">
+лан пох, на макс перейдем
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517919">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:45:36 UTC+03:00">
+15:45
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Макс
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517920">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:45:41 UTC+03:00">
+15:45
+       </div>
+
+       <div class="text">
+Это страшная
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517921">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:45:42 UTC+03:00">
+15:45
+       </div>
+
+       <div class="text">
+Тема
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517922">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:46:18 UTC+03:00">
+15:46
+       </div>
+
+       <div class="from_name">
+salik  via @pic
+       </div>
+
+       <div class="media_wrap clearfix">
+
+        <div class="media clearfix pull_left media_photo">
+
+         <div class="fill pull_left">
+
+         </div>
+
+         <div class="body">
+
+          <div class="title bold">
+Photo
+          </div>
+
+          <div class="description">
+Not included, change data exporting settings to download.
+          </div>
+
+          <div class="status details">
+1077×1918, 179.9 KB
+          </div>
+
+         </div>
+
+        </div>
+
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517923">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic5" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+д
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:47:03 UTC+03:00">
+15:47
+       </div>
+
+       <div class="from_name">
+даня 
+       </div>
+
+       <div class="text">
+Обрезали
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517924">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:47:06 UTC+03:00">
+15:47
+       </div>
+
+       <div class="text">
+Специально
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517925">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:47:26 UTC+03:00">
+15:47
+       </div>
+
+       <div class="text">
+Создатели Макс
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix" id="message517926">
+
+      <div class="pull_left userpic_wrap">
+
+       <div class="userpic userpic4" style="width: 42px; height: 42px">
+
+        <div class="initials" style="line-height: 42px">
+s
+        </div>
+
+       </div>
+
+      </div>
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:47:37 UTC+03:00">
+15:47
+       </div>
+
+       <div class="from_name">
+salik 
+       </div>
+
+       <div class="text">
+вк
+       </div>
+
+      </div>
+
+     </div>
+
+     <div class="message default clearfix joined" id="message517927">
+
+      <div class="body">
+
+       <div class="pull_right date details" title="30.08.2025 15:47:45 UTC+03:00">
+15:47
+       </div>
+
+       <div class="text">
+<span class="spoiler hidden" onclick="ShowSpoiler(this)"><span aria-hidden="true">долбоебы</span></span>
+       </div>
+
+      </div>
+
+     </div>
+
+    </div>
+
+   </div>
+
+  </div>
+
+ </body>
+
+</html>

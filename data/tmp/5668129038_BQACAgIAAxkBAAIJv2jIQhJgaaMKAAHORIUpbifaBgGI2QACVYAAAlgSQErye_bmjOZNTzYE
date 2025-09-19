@@ -1,0 +1,335 @@
+{
+ "name": "pon4ik",
+ "type": "personal_chat",
+ "id": 6480725029,
+ "messages": [
+  {
+   "id": 338522,
+   "type": "message",
+   "date": "2025-03-09T23:59:32",
+   "date_unixtime": "1741553972",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "photo": "(File unavailable, please try again later)",
+   "photo_file_size": 0,
+   "self_destruct_period_seconds": 2147483647,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 525753,
+   "type": "message",
+   "date": "2025-09-15T19:35:27",
+   "date_unixtime": "1757954127",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "привет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "привет"
+    }
+   ]
+  },
+  {
+   "id": 525754,
+   "type": "message",
+   "date": "2025-09-15T19:35:29",
+   "date_unixtime": "1757954129",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "как дела",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "как дела"
+    }
+   ]
+  },
+  {
+   "id": 525755,
+   "type": "message",
+   "date": "2025-09-15T19:35:33",
+   "date_unixtime": "1757954133",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "что делаешь?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "что делаешь?"
+    }
+   ]
+  },
+  {
+   "id": 525756,
+   "type": "message",
+   "date": "2025-09-15T19:35:36",
+   "date_unixtime": "1757954136",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "чем занимаешься",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "чем занимаешься"
+    }
+   ]
+  },
+  {
+   "id": 525757,
+   "type": "message",
+   "date": "2025-09-15T19:35:40",
+   "date_unixtime": "1757954140",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "как дома",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "как дома"
+    }
+   ]
+  },
+  {
+   "id": 525758,
+   "type": "message",
+   "date": "2025-09-15T19:35:43",
+   "date_unixtime": "1757954143",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "я ем",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я ем"
+    }
+   ]
+  },
+  {
+   "id": 525759,
+   "type": "message",
+   "date": "2025-09-15T19:35:48",
+   "date_unixtime": "1757954148",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "я иду в зал",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я иду в зал"
+    }
+   ]
+  },
+  {
+   "id": 525760,
+   "type": "message",
+   "date": "2025-09-15T19:35:55",
+   "date_unixtime": "1757954155",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "я упражнения выполняю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я упражнения выполняю"
+    }
+   ]
+  },
+  {
+   "id": 525761,
+   "type": "message",
+   "date": "2025-09-15T19:36:02",
+   "date_unixtime": "1757954162",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "я занимаюсь спортом",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я занимаюсь спортом"
+    }
+   ]
+  },
+  {
+   "id": 525762,
+   "type": "message",
+   "date": "2025-09-15T19:36:13",
+   "date_unixtime": "1757954173",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "я изучаю инострпнные языки",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я изучаю инострпнные языки"
+    }
+   ]
+  },
+  {
+   "id": 525763,
+   "type": "message",
+   "date": "2025-09-15T19:36:23",
+   "date_unixtime": "1757954183",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "в основном я предпочитаю английский",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "в основном я предпочитаю английский"
+    }
+   ]
+  },
+  {
+   "id": 525764,
+   "type": "message",
+   "date": "2025-09-15T19:36:32",
+   "date_unixtime": "1757954192",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "могу еще подучить французский",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "могу еще подучить французский"
+    }
+   ]
+  },
+  {
+   "id": 525765,
+   "type": "message",
+   "date": "2025-09-15T19:36:40",
+   "date_unixtime": "1757954200",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "это все мне нравится",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "это все мне нравится"
+    }
+   ]
+  },
+  {
+   "id": 525766,
+   "type": "message",
+   "date": "2025-09-15T19:36:53",
+   "date_unixtime": "1757954213",
+   "from": "pon4ik",
+   "from_id": "user6480725029",
+   "text": "да и вообще не понимаю как можно больше людей которые говорят о том как дела врядли программирование",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да и вообще не понимаю как можно больше людей которые говорят о том как дела врядли программирование"
+    }
+   ]
+  },
+  {
+   "id": 525768,
+   "type": "message",
+   "date": "2025-09-15T19:38:37",
+   "date_unixtime": "1757954317",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "привет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "привет"
+    }
+   ]
+  },
+  {
+   "id": 525769,
+   "type": "message",
+   "date": "2025-09-15T19:38:39",
+   "date_unixtime": "1757954319",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "все хорошо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "все хорошо"
+    }
+   ]
+  },
+  {
+   "id": 525770,
+   "type": "message",
+   "date": "2025-09-15T19:38:42",
+   "date_unixtime": "1757954322",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "а ты как",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а ты как"
+    }
+   ]
+  },
+  {
+   "id": 525771,
+   "type": "message",
+   "date": "2025-09-15T19:38:45",
+   "date_unixtime": "1757954325",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "это очень круто",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "это очень круто"
+    }
+   ]
+  },
+  {
+   "id": 525772,
+   "type": "message",
+   "date": "2025-09-15T19:38:47",
+   "date_unixtime": "1757954327",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "молодец",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "молодец"
+    }
+   ]
+  },
+  {
+   "id": 525773,
+   "type": "message",
+   "date": "2025-09-15T19:39:06",
+   "date_unixtime": "1757954346",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "я бы тоже хотел изучать языки",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я бы тоже хотел изучать языки"
+    }
+   ]
+  },
+  {
+   "id": 525774,
+   "type": "message",
+   "date": "2025-09-15T19:42:11",
+   "date_unixtime": "1757954531",
+   "from": "salik",
+   "from_id": "user5668129038",
+   "text": "тысячи рублей пересмотри все хорошо ну понятно почему ты такой красивый город и муниципалитет на английском и вообще может быть лучше всего использовать для приготовления раствора для этого нужно сделать чтобы девушка с ним мена была бы не было",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "тысячи рублей пересмотри все хорошо ну понятно почему ты такой красивый город и муниципалитет на английском и вообще может быть лучше всего использовать для приготовления раствора для этого нужно сделать чтобы девушка с ним мена была бы не было"
+    }
+   ]
+  }
+ ]
+}

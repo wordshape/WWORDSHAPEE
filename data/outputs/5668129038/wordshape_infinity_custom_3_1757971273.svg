@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="4096">
+<style>@font-face{font-family:'Rubik Mono One';font-weight:normal;font-style:normal;src:url("data:application/font-woff;charset=utf-8;base64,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")format("woff");}</style>
+<style>text{font-family:'Rubik Mono One';font-weight:normal;font-style:normal;}</style>
+<text transform="translate(1061,2505)" font-size="110" style="fill:#ff0303">привет</text>
+<text transform="translate(2547,1651)" font-size="110" style="fill:#ff0303">дела</text>
+<text transform="translate(2475,2506)" font-size="109" style="fill:#8840c1">хорошо</text>
+<text transform="translate(1219,1630)" font-size="91" style="fill:#ff0303">это</text>
+<text transform="translate(935,2248) rotate(-90)" font-size="80" style="fill:#ff0303">делаешь</text>
+<text transform="translate(1010,1665)" font-size="49" style="fill:#ff0303">занимаешься</text>
+<text transform="translate(2126,2226)" font-size="49" style="fill:#ff0303">дома</text>
+<text transform="translate(2662,1563)" font-size="49" style="fill:#8840c1">очень</text>
+<text transform="translate(1970,2001)" font-size="49" style="fill:#8840c1">круто</text>
+<text transform="translate(1264,1558)" font-size="41" style="fill:#ff0303">языки</text>
+<text transform="translate(1565,1721)" font-size="41" style="fill:#ff0303">вообще</text>
+<text transform="translate(1009,2449)" font-size="31" style="fill:#ff0303">ем</text>
+<text transform="translate(957,1782)" font-size="31" style="fill:#ff0303">иду</text>
+<text transform="translate(2236,1796)" font-size="31" style="fill:#ff0303">зал</text>
+<text transform="translate(2628,2559)" font-size="31" style="fill:#ff0303">упражнения</text>
+<text transform="translate(1196,2529)" font-size="31" style="fill:#ff0303">выполняю</text>
+<text transform="translate(2869,1677)" font-size="31" style="fill:#ff0303">занимаюсь</text>
+<text transform="translate(1298,2555)" font-size="31" style="fill:#ff0303">спортом</text>
+<text transform="translate(1750,1824)" font-size="31" style="fill:#ff0303">изучаю</text>
+<text transform="translate(1930,2154)" font-size="31" style="fill:#ff0303">инострпнные</text>
+<text transform="translate(2768,2532)" font-size="31" style="fill:#ff0303">основном</text>
+<text transform="translate(1930,1959)" font-size="31" style="fill:#ff0303">предпочитаю</text>
+<text transform="translate(1936,2126)" font-size="31" style="fill:#ff0303">английский</text>
+<text transform="translate(1761,2283)" font-size="31" style="fill:#ff0303">могу</text>
+<text transform="translate(1471,1682)" font-size="31" style="fill:#ff0303">подучить</text>
+<text transform="translate(3226,2232) rotate(-90)" font-size="31" style="fill:#ff0303">французский</text>
+<text transform="translate(2330,2417)" font-size="31" style="fill:#ff0303">нравится</text>
+<text transform="translate(1628,2373)" font-size="31" style="fill:#ff0303">понимаю</text>
+<text transform="translate(1929,1989) rotate(-90)" font-size="31" style="fill:#ff0303">можно</text>
+<text transform="translate(2379,1673)" font-size="31" style="fill:#ff0303">больше</text>
+<text transform="translate(1921,2267) rotate(-90)" font-size="31" style="fill:#ff0303">людей</text>
+<text transform="translate(1654,2349)" font-size="31" style="fill:#ff0303">которые</text>
+<text transform="translate(948,2416)" font-size="31" style="fill:#ff0303">говорят</text>
+<text transform="translate(1784,2249)" font-size="31" style="fill:#ff0303">том</text>
+<text transform="translate(1501,1631)" font-size="31" style="fill:#ff0303">врядли</text>
+<text transform="translate(3185,2333) rotate(-90)" font-size="31" style="fill:#ff0303">программирование</text>
+<text transform="translate(2165,2265)" font-size="31" style="fill:#8840c1">молодец</text>
+<text transform="translate(1614,2415)" font-size="31" style="fill:#8840c1">хотел</text>
+<text transform="translate(2953,2423)" font-size="31" style="fill:#8840c1">изучать</text>
+<text transform="translate(1984,2025)" font-size="31" style="fill:#8840c1">тысячи</text>
+<text transform="translate(2310,2384)" font-size="31" style="fill:#8840c1">рублей</text>
+<text transform="translate(2336,1695)" font-size="31" style="fill:#8840c1">пересмотри</text>
+<text transform="translate(3161,2391) rotate(-90)" font-size="31" style="fill:#8840c1">понятно</text>
+<text transform="translate(1005,1699)" font-size="31" style="fill:#8840c1">почему</text>
+<text transform="translate(2296,2356)" font-size="31" style="fill:#8840c1">такой</text>
+<text transform="translate(870,2056) rotate(-90)" font-size="31" style="fill:#8840c1">красивый</text>
+<text transform="translate(2318,1723)" font-size="31" style="fill:#8840c1">город</text>
+<text transform="translate(3259,2226) rotate(-90)" font-size="31" style="fill:#8840c1">муниципалитет</text>
+<text transform="translate(843,2188) rotate(-90)" font-size="31" style="fill:#8840c1">английском</text>
+<text transform="translate(1995,2047)" font-size="31" style="fill:#8840c1">лучше</text>
+<text transform="translate(949,2377)" font-size="31" style="fill:#8840c1">всего</text>
+<text transform="translate(1915,2097)" font-size="26" style="fill:#8840c1">использовать</text>
+<text transform="translate(3161,1982) rotate(-90)" font-size="26" style="fill:#8840c1">приготовления</text>
+<text transform="translate(1707,2315)" font-size="26" style="fill:#8840c1">раствора</text>
+<text transform="translate(3008,2383)" font-size="26" style="fill:#8840c1">этого</text>
+<text transform="translate(3022,1763)" font-size="26" style="fill:#8840c1">нужно</text>
+<text transform="translate(942,1735)" font-size="26" style="fill:#8840c1">сделать</text>
+<text transform="translate(2906,1603)" font-size="26" style="fill:#8840c1">чтобы</text>
+<text transform="translate(2251,1769)" font-size="26" style="fill:#8840c1">девушка</text>
+<text transform="translate(2945,1653)" font-size="26" style="fill:#8840c1">ним</text>
+<text transform="translate(1458,1605)" font-size="26" style="fill:#8840c1">мена</text>
+</svg>
